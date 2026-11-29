@@ -38,14 +38,9 @@ struct ParentDashboardView: View {
     /// 부모가 건넨 용돈 기록(`TxKind.allowance`). 응원 부탁의 숫자로 쓴다.
     @Query(filter: #Predicate<MoneyTransaction> { $0.kindRaw == "용돈" }) private var allowances: [MoneyTransaction]
 
-    @State private var showAddMember = false
     @State private var showAddProduct = false
-    @State private var showAddItem = false
     @State private var showResetConfirm = false
     @State private var newPIN = ""
-    @State private var inviteTarget: FamilyMember?
-    @State private var kidModeCandidate: FamilyMember?
-    @AppStorage(KidModeStorage.key) private var kidModeUID = ""
 
     @State private var purchases = PurchaseManager.shared
     /// 잠긴 자리를 눌렀을 때 띄울 페이월 (그 기능의 칸을 앞에).
@@ -54,8 +49,6 @@ struct ParentDashboardView: View {
     @State private var showLifetimePlans = false
     @State private var showGraduation = false
     @State private var managingSubscription = false
-
-    private var children: [FamilyMember] { members.filter { $0.isChild } }
 
     var body: some View {
         Form {
@@ -71,15 +64,6 @@ struct ParentDashboardView: View {
             // 첫 이자가 붙은 주에 한 번, 닫기 쉬운 작은 카드로.
             FirstInterestNudge { showPlans = true }
 
-            // 용돈 주기 / 차감
-            Section("💸 돈 관리") {
-                NavigationLink {
-                    GiveMoneyView(settings: settings)
-                } label: {
-                    Label("용돈 주기 / 차감하기", systemImage: "gift.fill")
-                }
-            }
-
             // 구성원 관리
             Section("👨‍👩‍👧‍👦 가족 구성원") {
                 ForEach(members) { member in
@@ -91,17 +75,6 @@ struct ParentDashboardView: View {
                         Text(LocalizedStringKey(member.role.rawValue))
                             .font(.caption)
                             .foregroundStyle(.secondary)
-                        if member.isChild {
-                            Button {
-                                inviteTarget = member
-                            } label: {
-                                Image(systemName: "paperplane.circle.fill")
-                                    .font(.title3)
-                                    .foregroundStyle(.tint)
-                            }
-                            .buttonStyle(.borderless)
-                            .accessibilityLabel(Text("초대장 보내기"))
-                        }
                     }
                 }
                 .onDelete { offsets in
@@ -109,11 +82,6 @@ struct ParentDashboardView: View {
                         context.delete(members[i])
                     }
                     try? context.save()
-                }
-                Button {
-                    showAddMember = true
-                } label: {
-                    Label("구성원 추가", systemImage: "person.badge.plus")
                 }
             }
 
@@ -158,26 +126,6 @@ struct ParentDashboardView: View {
                 }
             }
 
-            // 자녀 폰 모드
-            Section {
-                if children.isEmpty {
-                    Text("등록된 자녀가 없어요")
-                        .foregroundStyle(.secondary)
-                } else {
-                    ForEach(children) { child in
-                        Button {
-                            kidModeCandidate = child
-                        } label: {
-                            Label("\(child.emoji) \(child.name)의 폰으로 만들기", systemImage: "iphone")
-                        }
-                    }
-                }
-            } header: {
-                Text("📱 자녀 폰 모드")
-            } footer: {
-                Text("이 기기가 선택한 자녀의 전용 화면으로 바뀌어요. 자녀는 자기 지갑·가게·투자·기록·배우기만 볼 수 있어요. 폰이 없는 자녀에게 부모 폰을 건네줄 때 좋아요. 되돌아오려면 자물쇠 버튼을 누르고 부모 PIN을 입력하면 돼요.")
-            }
-
             // 우리집 가게 관리
             Section("🏪 우리집 가게") {
                 ForEach(storeItems) { item in
@@ -205,17 +153,6 @@ struct ParentDashboardView: View {
                         context.delete(storeItems[i])
                     }
                     try? context.save()
-                }
-                Button {
-                    if canAddItem { showAddItem = true } else { paywallFeature = .moreItems }
-                } label: {
-                    HStack {
-                        Label("물품 추가", systemImage: "tag.fill")
-                        if !canAddItem {
-                            Spacer()
-                            ProLockBadge(feature: .moreItems)
-                        }
-                    }
                 }
             }
 
@@ -349,17 +286,8 @@ struct ParentDashboardView: View {
                 }
             }
         }
-        .sheet(isPresented: $showAddMember) {
-            AddMemberSheet(settings: settings)
-        }
         .sheet(isPresented: $showAddProduct) {
             AddProductSheet()
-        }
-        .sheet(isPresented: $showAddItem) {
-            AddStoreItemSheet(settings: settings)
-        }
-        .sheet(item: $inviteTarget) { member in
-            InviteSheet(member: member, settings: settings)
         }
         .sheet(item: $paywallFeature) { feature in
             PaywallView(highlight: feature)
@@ -388,18 +316,6 @@ struct ParentDashboardView: View {
             Button("전부 삭제", role: .destructive) { resetAll() }
             Button("취소", role: .cancel) {}
         }
-        .confirmationDialog(kidModeConfirmTitle, isPresented: Binding(
-            get: { kidModeCandidate != nil },
-            set: { if !$0 { kidModeCandidate = nil } }
-        ), titleVisibility: .visible) {
-            Button("자녀 폰으로 전환") { activateKidMode() }
-            Button("취소", role: .cancel) { kidModeCandidate = nil }
-        }
-    }
-
-    /// 무료로는 가게 물품 10개까지. 한도를 넘은 옛 물품은 그대로 쓴다(새로 만드는 것만 본다).
-    private var canAddItem: Bool {
-        purchases.allows(.moreItems) || storeItems.count < ProEntitlement.freeItemLimit
     }
 
     // MARK: 요금제
@@ -457,22 +373,6 @@ struct ParentDashboardView: View {
         } footer: {
             Text("iCloud 동기화는 아이폰과 아이패드의 기록을 맞춰요. 꺼져 있어도 이 기기의 기록은 그대로예요.")
         }
-    }
-
-    private var kidModeConfirmTitle: String {
-        guard let child = kidModeCandidate else { return "" }
-        return String(localized: "이 기기를 \(child.emoji) \(child.name)의 폰으로 만들까요? 되돌리려면 부모 PIN이 필요해요.")
-    }
-
-    private func activateKidMode() {
-        guard let child = kidModeCandidate else { return }
-        // 예전 데이터에는 uid가 없을 수 있으니 이때 발급
-        if child.uid.isEmpty {
-            child.uid = UUID().uuidString
-            try? context.save()
-        }
-        kidModeUID = child.uid
-        kidModeCandidate = nil
     }
 
     private func resetAll() {

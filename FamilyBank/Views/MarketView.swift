@@ -81,11 +81,6 @@ struct MarketView: View {
                         .card()
                     }
 
-                    // 인플레이션 안내
-                    if settings.activeInflationRate > 0 {
-                        InflationCard(settings: settings)
-                    }
-
                     // 통화량
                     VStack(alignment: .leading, spacing: 10) {
                         HStack {
