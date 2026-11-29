@@ -301,8 +301,6 @@ struct PaywallView: View {
             Button("이용약관") { openURL(terms) }
         }
         Button("개인정보 처리방침") { openURL(FamilyBankSpec.legal.privacyURL) }
-        Button("구매 복원") { Task { await restore() } }
-            .disabled(purchases.isWorking)
         Button("코드 사용") { redeemingCode = true }
             .disabled(purchases.isWorking)
     }

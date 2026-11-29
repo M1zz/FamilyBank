@@ -40,7 +40,6 @@ struct OnboardingView: View {
             .onChange(of: errorMessage) { _, message in
                 if let message { AccessibilityNotification.Announcement(message).post() }
             }
-            .navigationTitle("쑥쑥용돈 시작하기")
             .navigationBarTitleDisplayMode(.inline)
         }
     }
