@@ -63,7 +63,7 @@ struct SavingsView: View {
                     }
                 }
 
-                Section("입금 / 출금") {
+                Section {
                     Picker("종류", selection: $mode) {
                         ForEach(Mode.allCases, id: \.self) { m in
                             Text(LocalizedStringKey(m.rawValue)).tag(m)
@@ -108,9 +108,6 @@ struct SavingsView: View {
                                 .font(.subheadline.weight(.semibold))
                                 .foregroundStyle(.purple)
                         }
-                        Text("이자가 이자를 낳는 것을 '복리'라고 해요. 오래 저축할수록 돈이 눈덩이처럼 불어나요! ⛄️")
-                            .font(.caption)
-                            .foregroundStyle(.secondary)
                     }
                 }
             }

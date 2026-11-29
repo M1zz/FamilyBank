@@ -64,9 +64,6 @@ struct HistoryView: View {
                             .accessibilityHidden(true)
                         Text("거래 기록이 없어요")
                             .font(.headline)
-                        Text("용돈을 주거나 결제하면 여기에 기록돼요")
-                            .font(.subheadline)
-                            .foregroundStyle(.secondary)
                     }
                     .frame(maxWidth: .infinity, maxHeight: .infinity)
                 } else {

@@ -557,7 +557,7 @@ struct AddMemberSheet: View {
 
     private var addForm: some View {
         Form {
-            Section("이름") {
+            Section {
                 TextField("이름", text: $name)
             }
             Section("이모지") {

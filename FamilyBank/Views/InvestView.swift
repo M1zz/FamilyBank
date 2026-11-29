@@ -60,9 +60,6 @@ struct InvestSectionView: View {
                         .card()
                     } else if !children.isEmpty {
                         VStack(alignment: .leading, spacing: 8) {
-                            Text("투자자 선택")
-                                .font(.subheadline.weight(.semibold))
-                                .foregroundStyle(.secondary)
                             Picker("투자자", selection: $selectedMemberIndex) {
                                 ForEach(children.indices, id: \.self) { i in
                                     Text("\(children[i].emoji) \(children[i].name)").tag(i)
