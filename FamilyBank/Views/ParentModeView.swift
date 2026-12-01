@@ -52,6 +52,9 @@ struct ParentDashboardView: View {
 
     var body: some View {
         Form {
+            // 요금제 · 구독 관리. 설정 화면에서 Pro 묶음은 언제나 맨 위다.
+            planSection
+
             // 용돈을 건네고 돌아온 자리. 쌓인 횟수가 숫자로 보일 때만, 드물게 응원을 부탁한다(부모만 보는 화면).
             // 응원 부탁은 이미 Pro 를 가진 가족에게만.
             if purchases.tier == .pro, let tipJar = FamilyBankSpec.tipJar {
@@ -248,9 +251,6 @@ struct ParentDashboardView: View {
                     .disabled(newPIN.count != 4)
                 }
             }
-
-            // 요금제 · 구독 관리
-            planSection
 
             // 지원
             Section {
