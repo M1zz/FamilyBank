@@ -24,7 +24,7 @@ https://m1zz.github.io/FamilyBank/
 
 ### 키워드
 
-은행놀이,어린이은행,저축통장,금융교육,돈공부,용돈카드,경제공부,어린이경제,경제놀이,금융놀이,어린이저축,아이용돈,어린이금융,용돈주기,주간용돈,돈관리,저축습관,용돈기록
+은행놀이,어린이은행,저축통장,금융교육,돈공부,용돈카드,경제공부,어린이경제,경제놀이,금융놀이,어린이저축,아이용돈,어린이금융,용돈주기,주간용돈,돈관리,저축습관,용돈기록,세뱃돈,복리
 
 ### 프로모션 텍스트
 
@@ -91,7 +91,7 @@ Teach saving and investing
 
 ### 키워드
 
-financial literacy,savings jar,spend,chores,piggy bank,compound,chore chart,bank game,child,pocket
+financial literacy,savings jar,spend,chores,piggy,compound,chore chart,game,child,pocket,kids,money
 
 ### 프로모션 텍스트
 
@@ -493,7 +493,7 @@ Sparen und Anlegen lernen
 
 ### 키워드
 
-Finanzbildung,Kinderbank,Zinsen,Zinseszins,Haushaltsbuch,Budget,Familie,Wirtschaft,Börse,Sparschwein
+Finanzbildung,Kinderbank,Zinsen,Zinseszins,Haushaltsbuch,Budget,Kinder,Wirtschaft,Börse,Sparschwein
 
 ### 프로모션 텍스트
 
@@ -560,7 +560,7 @@ SukSuk Argent de poche
 
 ### 키워드
 
-éducation financière,tirelire,banque,enfant,intérêts,composés,budget,famille,économie,bourse,pièces
+éducation financière,tirelire,banque,enfant,intérêts,composés,budget,corvées,économie,bourse,pièces
 
 ### 프로모션 텍스트
 
@@ -694,7 +694,7 @@ Ensine a poupar e investir
 
 ### 키워드
 
-educação financeira,cofrinho,banco,juros,compostos,orçamento,família,economia,moedas,bolsa,filhos
+educação financeira,cofrinho,tarefas,juros,compostos,orçamento,família,economia,moedas,bolsa,filhos
 
 ### 프로모션 텍스트
 
@@ -761,7 +761,7 @@ https://m1zz.github.io/FamilyBank/ru/
 
 ### 키워드
 
-финансовая грамотность,копилка,банк,проценты,сложные,бюджет,семья,экономика,монеты,биржа,деньги
+финансовая грамотность,копилка,дети,проценты,сложные,бюджет,семья,экономика,монеты,биржа,деньги
 
 ### 프로모션 텍스트
 
@@ -828,7 +828,7 @@ https://m1zz.github.io/FamilyBank/th/
 
 ### 키워드
 
-การเงินเด็ก,กระปุกออมสิน,ดอกเบี้ย,ดอกเบี้ยทบต้น,งบประมาณ,ครอบครัว,เศรษฐกิจ,หุ้น,เหรียญ
+การเงินเด็ก,กระปุกออมสิน,ดอกเบี้ย,ดอกเบี้ยทบต้น,งบประมาณ,เศรษฐกิจ,หุ้น,เหรียญ,ประหยัด,งานบ้าน,ลูก
 
 ### 프로모션 텍스트
 
@@ -895,7 +895,7 @@ Dạy tiết kiệm và đầu tư
 
 ### 키워드
 
-giáo dục tài chính,heo đất,ngân hàng,lãi suất,lãi kép,ngân sách,gia đình,kinh tế,xu,trẻ em,cổ phiếu
+giáo dục tài chính,heo đất,ngân hàng,lãi suất,lãi kép,ngân sách,con cái,kinh tế,xu,trẻ em,cổ phiếu
 
 ### 프로모션 텍스트
 
@@ -962,7 +962,7 @@ Spoření a investice v rodině
 
 ### 키워드
 
-finanční gramotnost,prasátko,banka,úrok,složený,rozpočet,rodina,ekonomika,mince,akcie
+finanční gramotnost,prasátko,banka,úrok,složený,rozpočet,rodina,ekonomika,mince,akcie,děti,odměny
 
 ### 프로모션 텍스트
 
@@ -1029,7 +1029,7 @@ Lær at spare og investere
 
 ### 키워드
 
-økonomi,sparegris,bank,renters rente,budget,familie,mønter,aktier,børnebank,pengeforståelse
+økonomi,sparegris,bank,renters rente,budget,familie,mønter,aktier,børnebank,pengeforståelse,børn
 
 ### 프로모션 텍스트
 
@@ -1096,7 +1096,7 @@ SukSuk Χαρτζιλίκι: Οικογένεια
 
 ### 키워드
 
-οικονομική παιδεία,κουμπαράς,τράπεζα,τόκος,ανατοκισμός,προϋπολογισμός,οικογένεια,οικονομία,μετοχές
+οικονομική παιδεία,κουμπαράς,τράπεζα,τόκος,ανατοκισμός,προϋπολογισμός,παιδιά,οικονομία,μετοχές,χρήμα
 
 ### 프로모션 텍스트
 
@@ -1163,7 +1163,7 @@ Opi säästämään ja sijoittamaan
 
 ### 키워드
 
-talousosaaminen,säästöpossu,pankki,korko,korkoa korolle,budjetti,perhe,talous,kolikot,osakkeet
+talousosaaminen,säästöpossu,pankki,korko,korkoa korolle,budjetti,perhe,talous,kolikot,osakkeet,lapsi
 
 ### 프로모션 텍스트
 
@@ -1230,7 +1230,7 @@ Belajar menabung dan investasi
 
 ### 키워드
 
-literasi keuangan,celengan,bank,bunga,majemuk,anggaran,keluarga,ekonomi,koin,saham,edukasi
+literasi keuangan,celengan,bank,bunga,majemuk,anggaran,ekonomi,koin,saham,edukasi,anak,tabungan
 
 ### 프로모션 텍스트
 
@@ -1297,7 +1297,7 @@ Lær å spare og investere
 
 ### 키워드
 
-økonomi,sparegris,bank,renter,rentes rente,budsjett,familie,mynter,aksjer,barnebank,pengeforståelse
+økonomi,sparegris,bank,renter,rentes rente,budsjett,barn,mynter,aksjer,barnebank,pengeforståelse
 
 ### 프로모션 텍스트
 
@@ -1364,7 +1364,7 @@ Leer sparen en beleggen
 
 ### 키워드
 
-financiële educatie,spaarpot,bank,rente,rente op rente,budget,gezin,economie,munten,aandelen
+financiële educatie,spaarpot,bank,rente,rente op rente,budget,gezin,economie,munten,aandelen,kids
 
 ### 프로모션 텍스트
 
@@ -1431,7 +1431,7 @@ Oszczędzanie i inwestowanie
 
 ### 키워드
 
-edukacja finansowa,skarbonka,bank,odsetki,procent składany,budżet,rodzina,ekonomia,monety,akcje
+edukacja finansowa,skarbonka,bank,odsetki,procent składany,budżet,dzieci,ekonomia,monety,akcje,gra
 
 ### 프로모션 텍스트
 
@@ -1498,7 +1498,7 @@ Lär dig spara och investera
 
 ### 키워드
 
-ekonomi,sparbössa,bank,ränta,ränta på ränta,budget,familj,mynt,aktier,barnbank,finansiell kunskap
+ekonomi,sparbössa,bank,ränta,ränta på ränta,budget,barn,mynt,aktier,barnbank,finansiell kunskap
 
 ### 프로모션 텍스트
 
@@ -1565,7 +1565,7 @@ Birikim ve yatırımı öğren
 
 ### 키워드
 
-finansal eğitim,kumbara,banka,faiz,bileşik faiz,bütçe,aile,ekonomi,madeni para,hisse,çocuk bankası
+finansal eğitim,kumbara,banka,faiz,bileşik faiz,bütçe,görev,ekonomi,madeni para,hisse,çocuk bankası
 
 ### 프로모션 텍스트
 
