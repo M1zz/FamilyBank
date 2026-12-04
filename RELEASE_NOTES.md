@@ -3,6 +3,183 @@
 App Store 의 "이 버전의 새로운 기능" 에 그대로 올라가는 글이다.
 평문만 쓴다. 한 줄에 한 문장, 3~5줄, 한 줄 40자 이내.
 
+## 2026.49.1
+
+### 앱스토어 (한국어)
+
+새싹 초록과 돈마다 다른 색으로 새 단장했어요
+어두운 화면과 고대비에서도 또렷해요
+겹치는 안내를 덜어 화면이 깔끔해졌어요
+요금제를 설정 맨 위에서 바로 볼 수 있어요
+
+### App Store (English)
+
+A fresh green look with a colour for each pot
+Clearer in Dark Mode and Increase Contrast
+Cleaner screens with less repeated text
+Plans now sit at the top of Settings
+
+### App Store (en-GB)
+
+A fresh green look with a colour for each pot
+Clearer in Dark Mode and Increase Contrast
+Cleaner screens with less repeated text
+Plans now sit at the top of Settings
+
+### 앱스토어 (日本語)
+
+若葉の緑とお金ごとの色で新しい見た目に
+ダークモードや高コントラストでも見やすく
+重なる案内を減らして画面がすっきり
+プランを設定のいちばん上で確認できます
+
+### 앱스토어 (중국어 간체 zh-Hans)
+
+嫩芽绿配上各类钱的专属颜色，焕然一新
+深色模式和高对比度下也更清晰
+减少重复提示，界面更清爽
+方案移到了设置最上方
+
+### 앱스토어 (중국어 번체 zh-Hant)
+
+嫩芽綠配上各類錢的專屬顏色，煥然一新
+深色模式和高對比下也更清楚
+減少重複提示，畫面更清爽
+方案移到了設定最上方
+
+### 앱스토어 (스페인어 es)
+
+Nuevo look verde con un color por cada bote
+Más claro en modo oscuro y alto contraste
+Pantallas más limpias, sin repeticiones
+Los planes están arriba en Ajustes
+
+### 앱스토어 (독일어 de)
+
+Frisches Grün und eine Farbe für jeden Topf
+Klarer im Dunkelmodus und bei Kontrast
+Aufgeräumtere Ansichten ohne Doppeltes
+Abos stehen jetzt oben in den Einstellungen
+
+### 앱스토어 (프랑스어 fr)
+
+Un vert tout neuf et une couleur par pot
+Plus net en mode sombre et contraste élevé
+Des écrans plus épurés, sans répétitions
+Les formules sont en haut des réglages
+
+### 앱스토어 (이탈리아어 it)
+
+Nuovo look verde e un colore per ogni fondo
+Più chiaro in modalità scura e contrasto
+Schermate più pulite, senza ripetizioni
+I piani sono in cima alle impostazioni
+
+### 앱스토어 (포르투갈어 pt-BR)
+
+Novo visual verde e uma cor para cada pote
+Mais nítido no modo escuro e alto contraste
+Telas mais limpas, sem textos repetidos
+Os planos ficam no topo dos Ajustes
+
+### 앱스토어 (러시아어 ru)
+
+Свежий зелёный вид и свой цвет у каждой копилки
+Чётче в тёмной теме и при контрасте
+Экраны стали чище, меньше повторов
+Тарифы теперь вверху настроек
+
+### 앱스토어 (태국어 th)
+
+โฉมใหม่สีเขียวต้นอ่อน เงินแต่ละส่วนมีสีของตัวเอง
+ชัดขึ้นในโหมดมืดและคอนทราสต์สูง
+หน้าจอสะอาดตาขึ้น ลดข้อความซ้ำ
+แพ็กเกจอยู่บนสุดของการตั้งค่า
+
+### 앱스토어 (베트남어 vi)
+
+Diện mạo xanh mới, mỗi khoản tiền một màu
+Rõ hơn ở chế độ tối và tương phản cao
+Màn hình gọn hơn, bớt nội dung lặp
+Các gói nằm ngay đầu phần Cài đặt
+
+### 앱스토어 (체코어 cs)
+
+Nový zelený vzhled a barva pro každou kasičku
+Čitelnější v tmavém režimu i s kontrastem
+Přehlednější obrazovky bez opakování
+Tarify jsou nahoře v Nastavení
+
+### 앱스토어 (덴마크어 da)
+
+Nyt grønt udseende og en farve til hver pulje
+Tydeligere i mørk tilstand og høj kontrast
+Renere skærme uden gentagelser
+Abonnementer står øverst i Indstillinger
+
+### 앱스토어 (그리스어 el)
+
+Νέα πράσινη όψη και χρώμα για κάθε κουμπαρά
+Πιο καθαρό σε σκούρο και υψηλή αντίθεση
+Πιο καθαρές οθόνες χωρίς επαναλήψεις
+Τα πλάνα είναι στην κορυφή των Ρυθμίσεων
+
+### 앱스토어 (핀란드어 fi)
+
+Uusi vihreä ilme ja oma väri joka rahalle
+Selkeämpi tummassa tilassa ja kontrastilla
+Selkeämmät näkymät ilman toistoa
+Tilaukset ovat asetusten yläosassa
+
+### 앱스토어 (인도네시아어 id)
+
+Tampilan hijau baru, tiap pos uang punya warna
+Lebih jelas di mode gelap dan kontras tinggi
+Layar lebih rapi tanpa teks berulang
+Paket kini ada di bagian atas Pengaturan
+
+### 앱스토어 (노르웨이어 nb)
+
+Nytt grønt utseende og en farge per pott
+Tydeligere i mørk modus og høy kontrast
+Ryddigere skjermer uten gjentakelser
+Abonnementer står øverst i Innstillinger
+
+### 앱스토어 (네덜란드어 nl)
+
+Frisse groene look en een kleur per potje
+Duidelijker in donkere modus en contrast
+Rustigere schermen zonder herhaling
+Abonnementen staan bovenaan in Instellingen
+
+### 앱스토어 (폴란드어 pl)
+
+Nowy zielony wygląd i kolor dla każdej puli
+Wyraźniej w trybie ciemnym i z kontrastem
+Czytelniejsze ekrany bez powtórzeń
+Plany są teraz na górze Ustawień
+
+### 앱스토어 (스웨덴어 sv)
+
+Ny grön stil och en färg för varje pott
+Tydligare i mörkt läge och hög kontrast
+Renare skärmar utan upprepningar
+Planerna ligger överst i Inställningar
+
+### 앱스토어 (터키어 tr)
+
+Yeni yeşil görünüm, her kumbaraya ayrı renk
+Koyu modda ve yüksek kontrastta daha net
+Tekrarsız, daha sade ekranlar
+Planlar artık Ayarlar’ın en üstünde
+
+### 앱스토어 (아랍어 ar)
+
+مظهر أخضر جديد ولون لكل حصّالة
+أوضح في الوضع الداكن والتباين العالي
+شاشات أنظف دون تكرار
+الخطط الآن في أعلى الإعدادات
+
 ## 1.0.5
 
 ### 앱스토어 (한국어)
