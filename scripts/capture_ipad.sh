@@ -62,7 +62,7 @@ for lang in $LANGS; do
     for try in 1 2 3 4; do
       t 180 xcrun simctl launch --terminate-running-process $DEV $BUNDLE \
         -ScreenshotDemo YES -DemoScreen $scene -AppleLanguages "($lang)" -AppleLocale $(locale_of $lang) \
-        -leeo.celebration.done "(welcome)" >/dev/null 2>&1 || continue
+        -leeo.celebration.done "(welcome)" -LeeoSaleOff YES >/dev/null 2>&1 || continue
       sleep 8
       # 시뮬레이터는 Documents 아래에 직접 못 쓸 때가 있다 → 임시 파일로 찍고 옮긴다
       tmp=${TMPDIR:-/tmp}/familybank-shot-$$.png
