@@ -94,6 +94,7 @@ struct InviteCardView: View {
                         .padding(.vertical, 6)
                 }
                 .buttonStyle(.borderedProminent)
+                .foregroundStyle(Color("OnFill"))
 
                 Text("💡 메시지, 카카오톡 등으로 초대장을 보낼 수 있어요.\n같은 iCloud 계정으로 로그인한 기기라면 데이터가 자동으로 함께 보여요.")
                     .font(.caption)

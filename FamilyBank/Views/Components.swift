@@ -120,15 +120,15 @@ func chartPoints(_ values: [Int]) -> [ChartPoint] {
 extension TxKind {
     var color: Color {
         switch self {
-        case .allowance: return .pink
-        case .payment: return .orange
-        case .receive: return .green
-        case .deposit: return .blue
-        case .withdraw: return .cyan
-        case .interest: return .purple
-        case .buy: return .indigo
-        case .sell: return .teal
-        case .deduct: return .red
+        case .allowance: return Color("AccentColor")
+        case .payment: return Color("Coin")
+        case .receive: return Color("Leaf")
+        case .deposit: return Color("Piggy")
+        case .withdraw: return Color("Piggy")
+        case .interest: return Color("Plum")
+        case .buy: return Color("Grape")
+        case .sell: return Color("Grape")
+        case .deduct: return Color("Berry")
         }
     }
 }
@@ -218,7 +218,7 @@ struct TransactionRow: View {
         HStack(spacing: 12) {
             Image(systemName: tx.kind.icon)
                 .font(.callout)
-                .foregroundStyle(.white)
+                .foregroundStyle(Color("OnFill"))
                 .frame(width: 34, height: 34)
                 .background(tx.kind.color.gradient, in: Circle())
                 .accessibilityLabel(Text(LocalizedStringKey(tx.kind.rawValue)))
@@ -242,7 +242,7 @@ struct TransactionRow: View {
             Text(verbatim: "\(tx.kind.isIncome ? "+" : "-")\(tx.amount.comma)".ltr)
                 .font(.subheadline.weight(.bold))
                 .monospacedDigit()
-                .foregroundStyle(tx.kind.isIncome ? Color.green : Color.red)
+                .foregroundStyle(tx.kind.isIncome ? Color("Leaf") : Color("Berry"))
         }
         .padding(.vertical, 2)
         .accessibilityElement(children: .combine)

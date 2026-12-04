@@ -83,6 +83,7 @@ struct OnboardingView: View {
                     .frame(maxWidth: .infinity)
             }
             .buttonStyle(.borderedProminent)
+            .foregroundStyle(Color("OnFill"))
             .controlSize(.large)
         }
     }
@@ -119,7 +120,7 @@ struct OnboardingView: View {
             if let errorMessage {
                 Text(errorMessage)
                     .font(.caption)
-                    .foregroundStyle(.red)
+                    .foregroundStyle(Color("Berry"))
             }
 
             Spacer()
@@ -142,6 +143,7 @@ struct OnboardingView: View {
                     Text("다음").frame(maxWidth: .infinity)
                 }
                 .buttonStyle(.borderedProminent)
+                .foregroundStyle(Color("OnFill"))
                 .controlSize(.large)
             }
         }
@@ -187,7 +189,7 @@ struct OnboardingView: View {
             if let errorMessage {
                 Text(errorMessage)
                     .font(.caption)
-                    .foregroundStyle(.red)
+                    .foregroundStyle(Color("Berry"))
             }
 
             HStack {
@@ -200,6 +202,7 @@ struct OnboardingView: View {
                     Text("시작하기 🎉").frame(maxWidth: .infinity)
                 }
                 .buttonStyle(.borderedProminent)
+                .foregroundStyle(Color("OnFill"))
                 .controlSize(.large)
             }
         }

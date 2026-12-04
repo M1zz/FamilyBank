@@ -228,7 +228,7 @@ struct LessonDetailView: View {
                 }
 
                 // 함께 해보기
-                guideCard(icon: "🙌", title: String(localized: "앱으로 함께 해보기"), tint: .green) {
+                guideCard(icon: "🙌", title: String(localized: "앱으로 함께 해보기"), tint: Color("Leaf")) {
                     Text(lesson.activity)
                         .font(.subheadline)
                         .lineSpacing(4)
@@ -326,14 +326,14 @@ struct CompoundCalculatorView: View {
                     x: .value("주", point.id),
                     y: .value("금액", point.value)
                 )
-                .foregroundStyle(Color.purple.gradient)
+                .foregroundStyle(Color("Plum").gradient)
                 .interpolationMethod(.catmullRom)
 
                 AreaMark(
                     x: .value("주", point.id),
                     y: .value("금액", point.value)
                 )
-                .foregroundStyle(Color.purple.opacity(0.12).gradient)
+                .foregroundStyle(Color("Plum").opacity(0.12).gradient)
                 .interpolationMethod(.catmullRom)
             }
             .timeChart()
@@ -342,7 +342,7 @@ struct CompoundCalculatorView: View {
             VStack(alignment: .leading, spacing: 4) {
                 Text("\(Int(weeks))주 뒤: \(finalAmount.comma) \(settings.currencyName)")
                     .font(.headline)
-                    .foregroundStyle(.purple)
+                    .foregroundStyle(Color("Plum"))
                 Text("이자로만 \((finalAmount - Int(principal)).comma) \(settings.currencyName)을(를) 벌었어요!")
                     .font(.caption)
                     .foregroundStyle(.secondary)
@@ -441,8 +441,8 @@ struct InflationSimulatorView: View {
             }
             .timeChart()
             .chartForegroundStyleScale([
-                String(localized: "지갑에 둔 돈"): Color.orange,
-                String(localized: "저축한 돈"): Color.blue
+                String(localized: "지갑에 둔 돈"): Color("Coin"),
+                String(localized: "저축한 돈"): Color("Piggy")
             ])
             .chartLineStyleScale([
                 String(localized: "지갑에 둔 돈"): StrokeStyle(lineWidth: 2, dash: [5, 4]),
@@ -457,10 +457,10 @@ struct InflationSimulatorView: View {
                 AdaptiveStack(alignment: .leading, spacing: 16) {
                     Label("지갑: \(walletFinal.comma)", systemImage: "wallet.pass.fill")
                         .font(.subheadline.weight(.bold))
-                        .foregroundStyle(.orange)
+                        .foregroundStyle(Color("Coin"))
                     Label("저축: \(savedFinal.comma)", systemImage: "building.columns.fill")
                         .font(.subheadline.weight(.bold))
-                        .foregroundStyle(.blue)
+                        .foregroundStyle(Color("Piggy"))
                 }
                 Text(savedFinal > walletFinal
                      ? String(localized: "지갑에 그냥 둔 돈은 힘이 줄었지만, 저축한 돈은 지켜냈어요! 💪")

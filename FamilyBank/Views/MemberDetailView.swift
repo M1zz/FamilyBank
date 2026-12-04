@@ -58,7 +58,8 @@ struct MemberDetailView: View {
                     }
                     .buttonStyle(.borderedProminent)
                     .controlSize(.large)
-                    .tint(.orange)
+                    .tint(Color("Coin"))
+                    .foregroundStyle(Color("OnFill"))
                 }
 
                 // 액션 버튼
@@ -69,6 +70,7 @@ struct MemberDetailView: View {
                         actionLabel("가게", systemImage: "storefront.fill")
                     }
                     .buttonStyle(.borderedProminent)
+                    .foregroundStyle(Color("OnFill"))
                     .controlSize(.large)
 
                     Button {
@@ -112,7 +114,7 @@ struct MemberDetailView: View {
                                         .monospacedDigit()
                                     Text(verbatim: "\(holding.profit >= 0 ? "+" : "")\(holding.profit.comma) (\(String(format: "%.1f", holding.profitRate))%)".ltr)
                                         .font(.caption.weight(.semibold))
-                                        .foregroundStyle(holding.profit >= 0 ? Color.red : Color.blue)
+                                        .foregroundStyle(holding.profit >= 0 ? Color("Berry") : Color("Piggy"))
                                 }
                             }
                             .padding(.vertical, 4)

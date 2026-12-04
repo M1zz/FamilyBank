@@ -74,6 +74,7 @@ struct StoreListView: View {
                                 if payer != nil {
                                     Button("사기") { buyTarget = item }
                                         .buttonStyle(.borderedProminent)
+                                        .foregroundStyle(Color("OnFill"))
                                         .controlSize(.mini)
                                 }
                             }

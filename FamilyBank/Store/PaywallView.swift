@@ -41,7 +41,7 @@ struct PaywallView: View {
                     PlanComparisonTable()
                     if let message = purchases.failureMessage, !purchases.products.isEmpty {
                         Label(message, systemImage: "exclamationmark.triangle")
-                            .foregroundStyle(.orange)
+                            .foregroundStyle(Color("Coin"))
                     }
                     legal
                 }
@@ -194,7 +194,7 @@ struct PaywallView: View {
         } label: {
             Group {
                 if purchases.isWorking {
-                    ProgressView().tint(.white)
+                    ProgressView().tint(Color("OnFill"))
                 } else {
                     Text(title).font(.headline)
                 }
@@ -202,6 +202,7 @@ struct PaywallView: View {
             .frame(maxWidth: .infinity, minHeight: 32)
         }
         .buttonStyle(.borderedProminent)
+        .foregroundStyle(Color("OnFill"))
         .controlSize(.large)
         .disabled(purchases.isWorking || product.map { purchases.owns($0.id) } ?? true)
     }
@@ -420,7 +421,7 @@ struct PlanComparisonTable: View {
         case .yes:
             Image(systemName: "checkmark")
                 .font(.body.weight(.bold))
-                .foregroundStyle(.green)
+                .foregroundStyle(Color("Leaf"))
         case .no:
             Text(verbatim: "–").foregroundStyle(.secondary)
         case .text(let value):

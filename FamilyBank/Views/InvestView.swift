@@ -145,7 +145,7 @@ struct ProductCard: View {
                         .monospacedDigit()
                     Text("\(product.changeRate >= 0 ? "▲" : "▼") \(String(format: "%.1f", abs(product.changeRate)))%")
                         .font(.caption.weight(.bold))
-                        .foregroundStyle(product.changeRate >= 0 ? Color.red : Color.blue)
+                        .foregroundStyle(product.changeRate >= 0 ? Color("Berry") : Color("Piggy"))
                 }
             }
 
@@ -156,7 +156,7 @@ struct ProductCard: View {
                         x: .value("일", point.id),
                         y: .value("가격", point.value)
                     )
-                    .foregroundStyle((product.changeRate >= 0 ? Color.red : Color.blue).gradient)
+                    .foregroundStyle((product.changeRate >= 0 ? Color("Berry") : Color("Piggy")).gradient)
                 }
                 // 가로축은 시간이다. 아랍어(RTL)에서도 왼쪽이 과거, 오른쪽이 지금이다.
                 .environment(\.layoutDirection, .leftToRight)
@@ -228,7 +228,7 @@ struct ProductDetailView: View {
                                 .monospacedDigit()
                             Text("\(product.changeRate >= 0 ? "▲" : "▼") \(String(format: "%.1f", abs(product.changeRate)))%")
                                 .font(.caption.weight(.bold))
-                                .foregroundStyle(product.changeRate >= 0 ? Color.red : Color.blue)
+                                .foregroundStyle(product.changeRate >= 0 ? Color("Berry") : Color("Piggy"))
                         }
 
                         if product.priceHistory.count >= 2 {
@@ -263,7 +263,7 @@ struct ProductDetailView: View {
                                     Spacer(minLength: 8)
                                     Text(verbatim: "\(holding.profit >= 0 ? "+" : "")\(holding.profit.comma) (\(String(format: "%.1f", holding.profitRate))%)".ltr)
                                         .font(.subheadline.weight(.bold))
-                                        .foregroundStyle(holding.profit >= 0 ? Color.red : Color.blue)
+                                        .foregroundStyle(holding.profit >= 0 ? Color("Berry") : Color("Piggy"))
                                 }
                             } else {
                                 Text("아직 보유하고 있지 않아요")
@@ -301,7 +301,8 @@ struct ProductDetailView: View {
                                         .frame(maxWidth: .infinity)
                                 }
                                 .buttonStyle(.borderedProminent)
-                                .tint(.red)
+                                .tint(Color("Berry"))
+                                .foregroundStyle(Color("OnFill"))
 
                                 Button {
                                     sell(investor)
@@ -310,7 +311,8 @@ struct ProductDetailView: View {
                                         .frame(maxWidth: .infinity)
                                 }
                                 .buttonStyle(.borderedProminent)
-                                .tint(.blue)
+                                .tint(Color("Piggy"))
+                                .foregroundStyle(Color("OnFill"))
                                 .disabled((holding?.quantity ?? 0) < quantity)
                             }
                         }

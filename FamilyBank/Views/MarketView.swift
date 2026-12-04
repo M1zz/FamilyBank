@@ -36,19 +36,19 @@ struct MarketView: View {
                                       settings.inflationSinceStart >= 0.5
                                       ? String(localized: "시작보다 +\(settings.inflationSinceStart.cleanPercent)%")
                                       : String(localized: "시작 100 기준"),
-                                      .orange)
+                                      Color("Coin"))
                         indicatorCard("🎈", String(localized: "물가 상승률"),
                                       String(localized: "주 \(settings.activeInflationRate.cleanPercent)%"),
                                       settings.activeInflationRate > 0 ? String(localized: "매주 물가가 올라요") : String(localized: "인플레이션 없음"),
-                                      .red)
+                                      Color("Berry"))
                         indicatorCard("💱", String(localized: "환율"),
                                       String(localized: "1 = \(Int(settings.wonPerCoin).comma)원"),
                                       String(localized: "1 \(settings.currencyName)의 실제 가치"),
-                                      .green)
+                                      Color("Leaf"))
                         indicatorCard("🏦", String(localized: "저축 이자율"),
                                       String(localized: "주 \(settings.weeklyInterestRate.cleanPercent)%"),
                                       String(localized: "저축통장에 매주 복리"),
-                                      .blue)
+                                      Color("Piggy"))
                     }
 
                     // 물가 추이
@@ -62,13 +62,13 @@ struct MarketView: View {
                                     x: .value("주", point.id),
                                     y: .value("물가지수", point.value)
                                 )
-                                .foregroundStyle(Color.orange.gradient)
+                                .foregroundStyle(Color("Coin").gradient)
                                 .interpolationMethod(.catmullRom)
                                 AreaMark(
                                     x: .value("주", point.id),
                                     y: .value("물가지수", point.value)
                                 )
-                                .foregroundStyle(Color.orange.opacity(0.12).gradient)
+                                .foregroundStyle(Color("Coin").opacity(0.12).gradient)
                                 .interpolationMethod(.catmullRom)
                             }
                             .timeChart()
@@ -94,9 +94,9 @@ struct MarketView: View {
                         }
                         MoneyText(amount: totalCirculation, currencyName: settings.currencyName, font: .title2)
                         AdaptiveStack(spacing: 8) {
-                            supplyChip(String(localized: "지갑"), totalWallet, .green)
-                            supplyChip(String(localized: "저축"), totalSavings, .blue)
-                            supplyChip(String(localized: "투자"), totalInvest, .indigo)
+                            supplyChip(String(localized: "지갑"), totalWallet, Color("Leaf"))
+                            supplyChip(String(localized: "저축"), totalSavings, Color("Piggy"))
+                            supplyChip(String(localized: "투자"), totalInvest, Color("Grape"))
                         }
                     }
                     .card()

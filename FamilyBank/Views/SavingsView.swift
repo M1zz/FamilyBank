@@ -52,7 +52,7 @@ struct SavingsView: View {
                         Text("주간 이자율")
                         Spacer()
                         Text("\(settings.weeklyInterestRate.cleanPercent)% (복리)")
-                            .foregroundStyle(.purple)
+                            .foregroundStyle(Color("Plum"))
                             .fontWeight(.semibold)
                     }
                     HStack {
@@ -90,14 +90,14 @@ struct SavingsView: View {
                                 x: .value("주", point.id),
                                 y: .value("금액", point.value)
                             )
-                            .foregroundStyle(Color.purple.gradient)
+                            .foregroundStyle(Color("Plum").gradient)
                             .interpolationMethod(.catmullRom)
 
                             AreaMark(
                                 x: .value("주", point.id),
                                 y: .value("금액", point.value)
                             )
-                            .foregroundStyle(Color.purple.opacity(0.12).gradient)
+                            .foregroundStyle(Color("Plum").opacity(0.12).gradient)
                             .interpolationMethod(.catmullRom)
                         }
                         .timeChart()
@@ -106,7 +106,7 @@ struct SavingsView: View {
                         if let last = projection.last {
                             Text("12주 뒤 예상: \(last.value.comma) \(settings.currencyName) (+\((last.value - member.savings).comma))")
                                 .font(.subheadline.weight(.semibold))
-                                .foregroundStyle(.purple)
+                                .foregroundStyle(Color("Plum"))
                         }
                     }
                 }

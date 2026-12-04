@@ -90,9 +90,9 @@ struct MemberCard: View {
             }
 
             AdaptiveStack(spacing: 8) {
-                assetChip(String(localized: "지갑"), member.balance, .green)
-                assetChip(String(localized: "저축"), member.savings, .blue)
-                assetChip(String(localized: "투자"), member.investValue, .indigo)
+                assetChip(String(localized: "지갑"), member.balance, Color("Leaf"))
+                assetChip(String(localized: "저축"), member.savings, Color("Piggy"))
+                assetChip(String(localized: "투자"), member.investValue, Color("Grape"))
             }
         }
         .card()
