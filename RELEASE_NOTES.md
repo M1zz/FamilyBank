@@ -166,7 +166,7 @@ Tydligare i mörkt läge och hög kontrast
 Renare skärmar utan upprepningar
 Planerna ligger överst i Inställningar
 
-### 앱스토어 (터키어 tr)
+### 앱스토어 (Türkçe)
 
 Yeni yeşil görünüm, her kumbaraya ayrı renk
 Koyu modda ve yüksek kontrastta daha net
