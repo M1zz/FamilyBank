@@ -20,7 +20,7 @@ W, H = 1242, 2688   # 이 계정의 iPhone 제출 규격
 # 앱 언어 → App Store 로케일 (스토어 폴더 이름)
 STORE = {"ko": "ko", "en": "en-US", "en-GB": "en-GB", "ja": "ja", "zh-Hans": "zh-Hans", "zh-Hant": "zh-Hant", "es": "es-ES", "de": "de-DE", "fr": "fr-FR", "it": "it-IT", "pt-BR": "pt-BR", "ru": "ru", "th": "th", "vi": "vi", "cs": "cs-CZ", "da": "da-DK", "el": "el-GR", "fi": "fi-FI", "id": "id-ID", "nb": "nb-NO", "nl": "nl-NL", "pl": "pl-PL", "sv": "sv-SE", "tr": "tr-TR", "ar": "ar"}
 # 바탕 · 포인트 색 (헤더·검색 결과 그림과 맞춘다)
-BG, ACCENT, INK, SUB = "#EEF5EC", "#2F9E4F", "#12281C", "#5E6B62"
+BG, ACCENT, INK, SUB = "#EEF5EC", "#1A774B", "#12281C", "#5E6B62"
 # 언어 → [(원본 파일, 레이아웃, 헤드라인, 서브카피)]
 SHOTS = {
     "ko": [
@@ -334,7 +334,7 @@ def chrome_shot(html, png, tmp):
 def render(lang):
     out_dir = OUT / STORE[lang]
     out_dir.mkdir(parents=True, exist_ok=True)
-    for old in out_dir.glob("*.png"):
+    for old in out_dir.glob("[0-9]*.png"):
         old.unlink()
     with tempfile.TemporaryDirectory() as tmp:
         for fname, layout, headline, sub in SHOTS[lang]:
