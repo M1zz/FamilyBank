@@ -36,7 +36,7 @@ struct HistoryView: View {
     }
 
     /// 날짜별 그룹
-    private var grouped: [DayGroup] {
+    private func grouped(_ filtered: [MoneyTransaction]) -> [DayGroup] {
         let formatter = DateFormatter()
         formatter.locale = AppLocale.current
         formatter.calendar = AppLocale.current.calendar
@@ -55,6 +55,8 @@ struct HistoryView: View {
     }
 
     var body: some View {
+        // 거래가 쌓이면 거르기가 무겁다. 한 번 그린 동안 한 번만 거른다(예전엔 세 번).
+        let filtered = self.filtered
         NavigationStack {
             Group {
                 if filtered.isEmpty {
@@ -68,7 +70,7 @@ struct HistoryView: View {
                     .frame(maxWidth: .infinity, maxHeight: .infinity)
                 } else {
                     List {
-                        ForEach(grouped) { group in
+                        ForEach(grouped(filtered)) { group in
                             Section(group.day) {
                                 ForEach(group.items) { tx in
                                     TransactionRow(tx: tx, currencyName: settings.currencyName, showMemberName: fixedMember == nil)

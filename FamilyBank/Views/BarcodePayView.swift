@@ -266,6 +266,8 @@ final class ScannerPreviewView: UIView, AVCaptureMetadataOutputObjectsDelegate {
     var onCode: ((String) -> Void)?
 
     private let session = AVCaptureSession()
+    /// 켜기 · 끄기는 한 줄로 차례대로. 동시 큐에서는 둘이 겹쳐 세션이 엉킬 수 있다.
+    private let sessionQueue = DispatchQueue(label: "FamilyBank.scanner.session")
     private var isConfigured = false
     private var lastCode: String?
     private var lastCodeAt = Date.distantPast
@@ -290,7 +292,7 @@ final class ScannerPreviewView: UIView, AVCaptureMetadataOutputObjectsDelegate {
 
     func stop() {
         let session = self.session
-        DispatchQueue.global(qos: .userInitiated).async {
+        sessionQueue.async {
             if session.isRunning { session.stopRunning() }
         }
     }
@@ -313,7 +315,7 @@ final class ScannerPreviewView: UIView, AVCaptureMetadataOutputObjectsDelegate {
             isConfigured = true
         }
         let session = self.session
-        DispatchQueue.global(qos: .userInitiated).async {
+        sessionQueue.async {
             if !session.isRunning { session.startRunning() }
         }
     }
