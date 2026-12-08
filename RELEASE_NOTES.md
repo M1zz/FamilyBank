@@ -3,6 +3,183 @@
 App Store 의 "이 버전의 새로운 기능" 에 그대로 올라가는 글이다.
 평문만 쓴다. 한 줄에 한 문장, 3~5줄, 한 줄 40자 이내.
 
+## 2026.50.1
+
+### 앱스토어 (한국어, ko)
+
+Siri로 용돈을 줄 때 메모를 남길 수 있어요
+단축어에서 잔액을 다른 동작에 이어 써요
+기록 화면이 더 빠르게 열려요
+바코드 스캐너가 더 안정적이에요
+
+### App Store (English, en)
+
+Add a note when Siri gives allowance
+Use the balance in your own shortcuts
+History opens faster
+A more reliable barcode scanner
+
+### App Store (en-GB)
+
+Add a note when Siri gives pocket money
+Use the balance in your own shortcuts
+History opens faster
+A more reliable barcode scanner
+
+### App Store (Japanese, ja)
+
+Siriでおこづかいを渡すときメモを残せます
+残高をショートカットの次の操作に使えます
+履歴画面がより速く開きます
+バーコードスキャナが安定しました
+
+### App Store (Chinese Simplified, zh-Hans)
+
+用 Siri 发零花钱时可以加备注
+余额可以接到快捷指令的后续操作
+记录页面打开更快了
+条码扫描更稳定了
+
+### App Store (Chinese Traditional, zh-Hant)
+
+用 Siri 發零用錢時可以加備註
+餘額可以接到捷徑的後續動作
+紀錄頁面開啟更快了
+條碼掃描更穩定了
+
+### App Store (Spanish, es)
+
+Añade una nota al dar la paga con Siri
+Usa el saldo en tus propios atajos
+El historial se abre más rápido
+Escáner de códigos más estable
+
+### App Store (German, de)
+
+Taschengeld per Siri mit Notiz geben
+Guthaben in eigenen Kurzbefehlen nutzen
+Der Verlauf öffnet sich schneller
+Barcode-Scanner läuft stabiler
+
+### App Store (French, fr)
+
+Argent de poche via Siri, avec une note
+Utilisez le solde dans vos raccourcis
+L’historique s’ouvre plus vite
+Lecteur de codes-barres plus fiable
+
+### App Store (Italian, it)
+
+Aggiungi una nota alla paghetta con Siri
+Usa il saldo nei tuoi comandi rapidi
+La cronologia si apre più in fretta
+Scanner di codici a barre più stabile
+
+### App Store (Portuguese Brazil, pt-BR)
+
+Adicione uma nota à mesada com a Siri
+Use o saldo nos seus próprios atalhos
+O histórico abre mais rápido
+Leitor de código de barras mais estável
+
+### App Store (Russian, ru)
+
+Заметка при выдаче денег через Siri
+Используйте баланс в своих командах
+История открывается быстрее
+Сканер штрихкодов стал надёжнее
+
+### App Store (Thai, th)
+
+เพิ่มโน้ตตอนให้ค่าขนมผ่าน Siri ได้
+นำยอดคงเหลือไปใช้ต่อในคำสั่งลัดได้
+หน้าประวัติเปิดได้เร็วขึ้น
+สแกนบาร์โค้ดเสถียรขึ้น
+
+### App Store (Vietnamese, vi)
+
+Thêm ghi chú khi cho tiền qua Siri
+Dùng số dư trong phím tắt của riêng bạn
+Trang lịch sử mở nhanh hơn
+Quét mã vạch ổn định hơn
+
+### App Store (Czech, cs)
+
+Poznámka ke kapesnému přes Siri
+Zůstatek využijete i ve svých zkratkách
+Historie se otevírá rychleji
+Spolehlivější čtečka čárových kódů
+
+### App Store (Danish, da)
+
+Tilføj en note til lommepenge via Siri
+Brug saldoen i dine egne genveje
+Historikken åbner hurtigere
+Mere stabil stregkodescanner
+
+### App Store (Greek, el)
+
+Χαρτζιλίκι με το Siri και σημείωση
+Το υπόλοιπο και στις συντομεύσεις σας
+Το ιστορικό ανοίγει πιο γρήγορα
+Πιο σταθερή σάρωση barcode
+
+### App Store (Finnish, fi)
+
+Lisää muistiinpano Sirin viikkorahaan
+Käytä saldoa omissa pikakomennoissasi
+Historia avautuu nopeammin
+Viivakoodinlukija toimii vakaammin
+
+### App Store (Indonesian, id)
+
+Beri catatan pada uang saku lewat Siri
+Pakai saldo di pintasan buatan Anda
+Riwayat terbuka lebih cepat
+Pemindai kode batang lebih stabil
+
+### App Store (Norwegian, nb)
+
+Notat når Siri gir lommepenger
+Bruk saldoen i dine egne snarveier
+Historikken åpnes raskere
+Mer stabil strekkodeskanner
+
+### App Store (Dutch, nl)
+
+Zet een notitie bij zakgeld via Siri
+Gebruik het saldo in je eigen opdrachten
+De geschiedenis opent sneller
+Stabielere barcodescanner
+
+### App Store (Polish, pl)
+
+Notatka do kieszonkowego przez Siri
+Użyj salda we własnych skrótach
+Historia otwiera się szybciej
+Stabilniejszy skaner kodów kreskowych
+
+### App Store (Swedish, sv)
+
+Anteckning när Siri ger veckopeng
+Använd saldot i dina egna genvägar
+Historiken öppnas snabbare
+Stabilare streckkodsläsare
+
+### App Store (Turkish, tr)
+
+Siri ile harçlık verirken not ekleyin
+Bakiye artık kestirmelerinizde de var
+Geçmiş daha hızlı açılıyor
+Barkod tarayıcı daha kararlı
+
+### App Store (Arabic, ar)
+
+أضف ملاحظة عند إعطاء المصروف عبر Siri
+استخدم الرصيد في اختصاراتك الخاصة
+سجل العمليات يفتح أسرع
+ماسح الباركود أكثر ثباتًا
+
 ## 2026.49.1
 
 ### 앱스토어 (한국어)
