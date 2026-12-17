@@ -257,9 +257,6 @@ struct ParentDashboardView: View {
                 LeeoSupportSection<FamilyBankSpec>()
                 NavigationLink(LeeoRoadmapText.entry) { RoadmapScreen() }
                 LeeoShareAppLink<FamilyBankSpec>()
-                if let tipJar = FamilyBankSpec.tipJar {
-                    LeeoTipJarLink<FamilyBankSpec>(tipJar: tipJar)
-                }
             } header: {
                 Text("지원")
             }
@@ -318,7 +315,7 @@ struct ParentDashboardView: View {
         }
     }
 
-    // MARK: 요금제
+    // MARK: 요금제와 응원
 
     private var planSection: some View {
         Section {
@@ -340,13 +337,6 @@ struct ParentDashboardView: View {
             if purchases.hasSubscription {
                 Button("구독 관리") { managingSubscription = true }
             }
-            Button("구매 복원") { Task { await purchases.restore() } }
-                .disabled(purchases.isWorking)
-            if let message = purchases.failureMessage {
-                Text(message)
-                    .foregroundStyle(.secondary)
-            }
-
             // iCloud 동기화 (Pro). 꺼져 있어도 이 기기의 기록은 그대로다.
             if purchases.allows(.iCloudSync) {
                 HStack {
@@ -368,8 +358,21 @@ struct ParentDashboardView: View {
                     }
                 }
             }
+
+            // 개발자 응원하기: 판매 중인 팁이 있어야 선다
+            if let tipJar = FamilyBankSpec.tipJar {
+                LeeoTipJarLink<FamilyBankSpec>(tipJar: tipJar)
+            }
+
+            // 구매 복원은 칸 끝에
+            Button("구매 복원") { Task { await purchases.restore() } }
+                .disabled(purchases.isWorking)
+            if let message = purchases.failureMessage {
+                Text(message)
+                    .foregroundStyle(.secondary)
+            }
         } header: {
-            Text("💎 요금제")
+            Text(LeeoTipText.planSection)
         } footer: {
             Text("iCloud 동기화는 아이폰과 아이패드의 기록을 맞춰요. 꺼져 있어도 이 기기의 기록은 그대로예요.")
         }
