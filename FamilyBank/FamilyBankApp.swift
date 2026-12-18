@@ -9,6 +9,7 @@ import SwiftUI
 import SwiftData
 import AppIntents
 import LeeoKit
+import UserNotifications
 
 @main
 struct FamilyBankApp: App {
@@ -55,6 +56,9 @@ struct FamilyBankApp: App {
         AppDependencyManager.shared.add(dependency: shared)
         // 스토어 스크린샷용 가상 장부 (DEBUG 빌드 + -ScreenshotDemo 일 때만)
         ScreenshotDemo.seedIfNeeded(context: container.mainContext)
+        // 용돈 주는 날 알림이 아이 이름을 읽는 장부 (→ ComebackReminder.swift)
+        ComebackReminder.container = container
+        UNUserNotificationCenter.current().delegate = ComebackReminderDelegate.shared
     }
 
     var body: some Scene {
@@ -73,6 +77,8 @@ struct FamilyBankApp: App {
                 .task { await FamilyBankLibrary.reindex(container) }
                 .onChange(of: scenePhase) { _, phase in
                     if phase == .background { Task { await FamilyBankLibrary.reindex(container) } }
+                    // 용돈 주는 날 알림의 아이 이름을 지금 장부로 다시 쓴다.
+                    if phase == .background { ComebackReminder.refresh() }
                     if phase == .active { Task { await PurchaseManager.shared.refresh() } }
                 }
         }

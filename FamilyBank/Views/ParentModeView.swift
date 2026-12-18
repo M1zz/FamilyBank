@@ -159,6 +159,11 @@ struct ParentDashboardView: View {
                 }
             }
 
+            // 정한 요일에 용돈 줄 날을 알린다 — 무료 (→ ComebackReminder.swift)
+            Section("🔔 용돈 주는 날") {
+                ComebackReminderRows(title: "용돈 주는 날 알림")
+            }
+
             // 은행 설정
             Section("⚙️ 은행 설정") {
                 VStack(alignment: .leading, spacing: 4) {
