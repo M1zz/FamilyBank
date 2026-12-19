@@ -3,6 +3,158 @@
 App Store 의 "이 버전의 새로운 기능" 에 그대로 올라가는 글이다.
 평문만 쓴다. 한 줄에 한 문장, 3~5줄, 한 줄 40자 이내.
 
+## 2026.51.1
+
+### 앱스토어 (한국어, ko)
+
+용돈 주는 날을 요일과 시각으로 알려 드려요
+앱 아이콘이 새로워졌어요
+설정 화면을 보기 쉽게 정리했어요
+
+### App Store (English, en)
+
+Get a reminder on allowance day
+A fresh new app icon
+Settings are tidier and easier to scan
+
+### App Store (en-GB)
+
+Get a reminder on pocket money day
+A fresh new app icon
+Settings are tidier and easier to scan
+
+### App Store (Japanese, ja)
+
+おこづかいの日を曜日と時刻でお知らせ
+アプリのアイコンが新しくなりました
+設定画面を見やすく整理しました
+
+### App Store (Chinese Simplified, zh-Hans)
+
+到了发零花钱的日子会提醒你
+App 图标焕然一新
+设置页面整理得更清晰
+
+### App Store (Chinese Traditional, zh-Hant)
+
+到了發零用錢的日子會提醒你
+App 圖像煥然一新
+設定頁面整理得更清楚
+
+### App Store (Spanish, es)
+
+Recordatorio el día de la paga
+Nuevo icono de la app
+Ajustes más ordenados y claros
+
+### App Store (German, de)
+
+Erinnerung am Taschengeldtag
+Neues App-Symbol
+Einstellungen sind übersichtlicher
+
+### App Store (French, fr)
+
+Un rappel le jour de l'argent de poche
+Nouvelle icône de l'app
+Des réglages plus clairs et mieux rangés
+
+### App Store (Italian, it)
+
+Promemoria nel giorno della paghetta
+Nuova icona dell'app
+Impostazioni più ordinate e chiare
+
+### App Store (Portuguese Brazil, pt-BR)
+
+Lembrete no dia da mesada
+Novo ícone do app
+Ajustes mais organizados e claros
+
+### App Store (Russian, ru)
+
+Напомним в день выдачи карманных денег
+Новая иконка приложения
+Настройки стали понятнее
+
+### App Store (Thai, th)
+
+เตือนเมื่อถึงวันให้ค่าขนม
+ไอคอนแอปโฉมใหม่
+จัดหน้าการตั้งค่าให้ดูง่ายขึ้น
+
+### App Store (Vietnamese, vi)
+
+Nhắc bạn vào ngày phát tiền tiêu vặt
+Biểu tượng ứng dụng mới
+Màn hình Cài đặt gọn và dễ xem hơn
+
+### App Store (Czech, cs)
+
+Připomenutí v den kapesného
+Nová ikona aplikace
+Přehlednější Nastavení
+
+### App Store (Danish, da)
+
+Få en påmindelse på lommepengedagen
+Nyt appsymbol
+Indstillinger er blevet mere overskuelige
+
+### App Store (Greek, el)
+
+Υπενθύμιση τη μέρα του χαρτζιλικιού
+Νέο εικονίδιο εφαρμογής
+Πιο τακτοποιημένες ρυθμίσεις
+
+### App Store (Finnish, fi)
+
+Muistutus viikkorahapäivänä
+Uusi sovelluskuvake
+Asetukset ovat nyt selkeämmät
+
+### App Store (Indonesian, id)
+
+Pengingat di hari uang saku
+Ikon app baru
+Pengaturan kini lebih rapi
+
+### App Store (Norwegian, nb)
+
+Få en påminnelse på lommepengedagen
+Nytt appsymbol
+Innstillinger er blitt mer oversiktlige
+
+### App Store (Dutch, nl)
+
+Herinnering op zakgelddag
+Nieuw appsymbool
+Instellingen zijn overzichtelijker
+
+### App Store (Polish, pl)
+
+Przypomnienie w dniu kieszonkowego
+Nowa ikona aplikacji
+Bardziej przejrzyste Ustawienia
+
+### App Store (Swedish, sv)
+
+Få en påminnelse på veckopengsdagen
+Ny appsymbol
+Inställningarna är mer överskådliga
+
+### App Store (Turkish, tr)
+
+Harçlık gününde hatırlatma al
+Yeni uygulama simgesi
+Ayarlar artık daha düzenli
+
+### App Store (Arabic, ar)
+
+تذكير في يوم المصروف
+أيقونة جديدة للتطبيق
+إعدادات أكثر ترتيبًا ووضوحًا
+
 ## 2026.50.1
 
 ### 앱스토어 (한국어, ko)
