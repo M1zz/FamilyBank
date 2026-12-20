@@ -170,6 +170,29 @@ enum FamilyBankLibrary {
         return ((try? context.fetch(FetchDescriptor<FamilyMember>())) ?? []).filter(\.isChild)
     }
 
+    /// 홈 화면 위젯에 아이들 잔액을 넘긴다 (→ WidgetRow.swift). 자녀 폰이면 그 아이 것만.
+    @MainActor static func refreshWidget(_ container: ModelContainer) {
+        let context = container.mainContext
+        let kid = UserDefaults.standard.string(forKey: KidModeStorage.key) ?? ""
+        let children = children(in: container, context: context)
+            .filter { kid.isEmpty || $0.uid == kid }
+            .sorted { $0.createdAt < $1.createdAt }
+        let settings = try? context.fetch(FetchDescriptor<FamilySettings>(sortBy: [SortDescriptor(\.createdAt)])).first
+        WidgetRow.save(widgetRows(children, settings: settings))
+    }
+
+    static func widgetRows(_ children: [FamilyMember], settings: FamilySettings?) -> [WidgetRow] {
+        children.prefix(3).map { child in
+            let interest = Int((Double(child.savings) * (settings?.weeklyInterestRate ?? 0) / 100).rounded())
+            let payday = child.lastInterestDate.addingTimeInterval(7 * 24 * 60 * 60)
+                .formatted(Date.FormatStyle(locale: AppLocale.current, calendar: AppLocale.current.calendar).month(.abbreviated).day())
+            return WidgetRow(id: child.uid, title: "\(child.emoji) \(child.name)",
+                             // 저축이 없으면 붙을 이자도 없다.
+                             detail: interest > 0 ? "\(String(localized: "이자")) \("+\(interest.comma)".ltr) · \(payday)" : "",
+                             value: "\(child.balance.comma) \(settings?.currencyName ?? "")")
+        }
+    }
+
     /// Spotlight 에 싣는 아이 목록을 지금 것에 맞춘다. 앱을 열 때와 뒤로 보낼 때 부른다.
     static func reindex(_ container: ModelContainer) async {
         guard #available(iOS 18.0, *) else { return }

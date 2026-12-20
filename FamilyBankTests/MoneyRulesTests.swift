@@ -145,4 +145,17 @@ final class MoneyRulesTests: XCTestCase {
         XCTAssertEqual(5.0.cleanPercent, "5")
         XCTAssertEqual(2.5.cleanPercent, "2.5")
     }
+
+    // MARK: - 홈 화면 위젯
+
+    func testWidgetShowsBalanceAndNextInterest() {
+        let settings = FamilySettings()
+        settings.currencyName = "콩"
+        let saver = FamilyMember(name: "지우", emoji: "👧", role: .child), spender = FamilyMember(name: "민수", emoji: "👦", role: .child)
+        (saver.balance, saver.savings, spender.balance) = (1200, 500, 30)
+        let rows = FamilyBankLibrary.widgetRows([saver, spender], settings: settings)
+        XCTAssertEqual(rows.map(\.value), ["\(1200.comma) 콩", "30 콩"])
+        XCTAssertTrue(rows[0].detail.contains("+25"), rows[0].detail)
+        XCTAssertEqual(rows[1].detail, "")
+    }
 }

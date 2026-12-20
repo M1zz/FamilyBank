@@ -45,7 +45,7 @@ extension FamilyBankSpec {
         .init(id: "haptics", status: .planned,
               title: NSLocalizedString("손끝으로 느끼는 반응", comment: "Roadmap item: haptic feedback"),
               detail: NSLocalizedString("용돈을 받거나 물건을 샀을 때 가볍게 떨려서 알려 줘요.", comment: "Roadmap item detail: haptic feedback")),
-        .init(id: "widgets", status: .planned,
+        .init(id: "widgets", status: .building,
               title: NSLocalizedString("홈 화면 위젯", comment: "Roadmap item: home screen widgets"),
               detail: NSLocalizedString("앱을 열지 않고 홈 화면에서 아이의 잔액을 바로 확인해요.", comment: "Roadmap item detail: home screen widgets")),
         .init(id: "shortcuts", status: .planned,

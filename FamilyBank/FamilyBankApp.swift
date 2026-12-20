@@ -80,6 +80,11 @@ struct FamilyBankApp: App {
                     // 용돈 주는 날 알림의 아이 이름을 지금 장부로 다시 쓴다.
                     if phase == .background { ComebackReminder.refresh() }
                     if phase == .active { Task { await PurchaseManager.shared.refresh() } }
+                    FamilyBankLibrary.refreshWidget(container)
+                }
+                // 용돈을 주거나 쓰면 홈 화면 위젯도 바로 바뀐다 (→ WidgetRow.swift).
+                .onReceive(NotificationCenter.default.publisher(for: ModelContext.didSave).receive(on: RunLoop.main)) { _ in
+                    FamilyBankLibrary.refreshWidget(container)
                 }
         }
         .modelContainer(container)
