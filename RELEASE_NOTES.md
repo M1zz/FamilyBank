@@ -3,6 +3,158 @@
 App Store 의 "이 버전의 새로운 기능" 에 그대로 올라가는 글이다.
 평문만 쓴다. 한 줄에 한 문장, 3~5줄, 한 줄 40자 이내.
 
+## 2026.52.1
+
+### 앱스토어 (한국어)
+
+아이 잔액과 다음 이자를 위젯으로 볼 수 있어요
+잠금 화면에서도 바로 확인할 수 있어요
+더 안정적이고 매끄럽게 다듬었어요
+
+### App Store (en)
+
+See your child's balance and next interest in a widget
+Check it right on the Lock Screen too
+Smoother and more reliable overall
+
+### App Store (en-GB)
+
+See your child's balance and next interest in a widget
+Check it right on the Lock Screen too
+Smoother and more reliable overall
+
+### App Store (ja)
+
+子どもの残高と次の利息をウィジェットで見られます
+ロック画面でもすぐ確認できます
+全体の安定性と動きを改善しました
+
+### App Store (zh-Hans)
+
+在小组件里查看孩子的余额和下次利息
+锁定屏幕上也能直接看
+整体更稳定、更流畅
+
+### App Store (zh-Hant)
+
+在小工具裡查看孩子的餘額和下次利息
+鎖定畫面上也能直接看
+整體更穩定、更流暢
+
+### App Store (es)
+
+El saldo y el próximo interés de tu hijo en un widget
+También en la pantalla bloqueada
+Más estable y fluida en general
+
+### App Store (de)
+
+Guthaben und nächste Zinsen des Kindes im Widget
+Auch direkt auf dem Sperrbildschirm
+Insgesamt stabiler und flüssiger
+
+### App Store (fr)
+
+Solde et prochains intérêts de l'enfant en widget
+Aussi sur l'écran verrouillé
+Plus stable et plus fluide
+
+### App Store (it)
+
+Saldo e prossimi interessi del bimbo in un widget
+Anche dalla schermata di blocco
+Più stabile e fluida in generale
+
+### App Store (pt-BR)
+
+Saldo e próximos juros da criança em um widget
+Também na tela bloqueada
+Mais estável e fluido no geral
+
+### App Store (ru)
+
+Баланс ребёнка и следующие проценты в виджете
+Видно и на экране блокировки
+Приложение стало стабильнее и плавнее
+
+### App Store (th)
+
+ดูยอดเงินและดอกเบี้ยรอบถัดไปของลูกในวิดเจ็ต
+ดูได้จากหน้าจอล็อกด้วย
+ทำงานเสถียรและลื่นไหลขึ้น
+
+### App Store (vi)
+
+Xem số dư và tiền lãi kế tiếp của con trên tiện ích
+Xem được cả trên màn hình khóa
+Ổn định và mượt mà hơn
+
+### App Store (cs)
+
+Zůstatek dítěte a další úrok ve widgetu
+Vidíte je i na zamčené obrazovce
+Celkově stabilnější a plynulejší
+
+### App Store (da)
+
+Barnets saldo og næste rente i en widget
+Kan også ses på låseskærmen
+Generelt mere stabil og smidig
+
+### App Store (el)
+
+Υπόλοιπο παιδιού και επόμενος τόκος σε widget
+Φαίνεται και στην οθόνη κλειδώματος
+Πιο σταθερή και ομαλή λειτουργία
+
+### App Store (fi)
+
+Lapsen saldo ja seuraava korko widgetissä
+Näkyy myös lukitulla näytöllä
+Vakaampi ja sujuvampi kokonaisuus
+
+### App Store (id)
+
+Saldo anak dan bunga berikutnya di widget
+Bisa dilihat juga di Layar Terkunci
+Lebih stabil dan lancar
+
+### App Store (nb)
+
+Barnets saldo og neste rente i en widget
+Vises også på låseskjermen
+Mer stabil og jevnere i bruk
+
+### App Store (nl)
+
+Saldo en volgende rente van je kind in een widget
+Ook direct op het toegangsscherm
+Stabieler en soepeler in gebruik
+
+### App Store (pl)
+
+Saldo dziecka i następne odsetki w widżecie
+Widoczne też na ekranie blokady
+Stabilniejsze i płynniejsze działanie
+
+### App Store (sv)
+
+Barnets saldo och nästa ränta i en widget
+Syns även på låsskärmen
+Stabilare och smidigare överlag
+
+### App Store (tr)
+
+Çocuğunuzun bakiyesi ve sonraki faizi widget'ta
+Kilit ekranında da görünür
+Daha kararlı ve akıcı çalışma
+
+### App Store (ar)
+
+رصيد طفلك والفائدة التالية في الأداة
+يظهر أيضًا على شاشة القفل
+أداء أكثر استقرارًا وسلاسة
+
 ## 2026.51.1
 
 ### 앱스토어 (한국어, ko)
