@@ -41,25 +41,25 @@ Smoother and more reliable overall
 鎖定畫面上也能直接看
 整體更穩定、更流暢
 
-### App Store (es)
+### App Store (Spanish)
 
 El saldo y el próximo interés de tu hijo en un widget
 También en la pantalla bloqueada
 Más estable y fluida en general
 
-### App Store (de)
+### App Store (German)
 
 Guthaben und nächste Zinsen des Kindes im Widget
 Auch direkt auf dem Sperrbildschirm
 Insgesamt stabiler und flüssiger
 
-### App Store (fr)
+### App Store (French)
 
 Solde et prochains intérêts de l'enfant en widget
 Aussi sur l'écran verrouillé
 Plus stable et plus fluide
 
-### App Store (it)
+### App Store (Italian)
 
 Saldo e prossimi interessi del bimbo in un widget
 Anche dalla schermata di blocco
@@ -71,85 +71,85 @@ Saldo e próximos juros da criança em um widget
 Também na tela bloqueada
 Mais estável e fluido no geral
 
-### App Store (ru)
+### App Store (Russian)
 
 Баланс ребёнка и следующие проценты в виджете
 Видно и на экране блокировки
 Приложение стало стабильнее и плавнее
 
-### App Store (th)
+### App Store (Thai)
 
 ดูยอดเงินและดอกเบี้ยรอบถัดไปของลูกในวิดเจ็ต
 ดูได้จากหน้าจอล็อกด้วย
 ทำงานเสถียรและลื่นไหลขึ้น
 
-### App Store (vi)
+### App Store (Vietnamese)
 
 Xem số dư và tiền lãi kế tiếp của con trên tiện ích
 Xem được cả trên màn hình khóa
 Ổn định và mượt mà hơn
 
-### App Store (cs)
+### App Store (Czech)
 
 Zůstatek dítěte a další úrok ve widgetu
 Vidíte je i na zamčené obrazovce
 Celkově stabilnější a plynulejší
 
-### App Store (da)
+### App Store (Danish)
 
 Barnets saldo og næste rente i en widget
 Kan også ses på låseskærmen
 Generelt mere stabil og smidig
 
-### App Store (el)
+### App Store (Greek)
 
 Υπόλοιπο παιδιού και επόμενος τόκος σε widget
 Φαίνεται και στην οθόνη κλειδώματος
 Πιο σταθερή και ομαλή λειτουργία
 
-### App Store (fi)
+### App Store (Finnish)
 
 Lapsen saldo ja seuraava korko widgetissä
 Näkyy myös lukitulla näytöllä
 Vakaampi ja sujuvampi kokonaisuus
 
-### App Store (id)
+### App Store (Indonesian)
 
 Saldo anak dan bunga berikutnya di widget
 Bisa dilihat juga di Layar Terkunci
 Lebih stabil dan lancar
 
-### App Store (nb)
+### App Store (Norwegian Bokmål)
 
 Barnets saldo og neste rente i en widget
 Vises også på låseskjermen
 Mer stabil og jevnere i bruk
 
-### App Store (nl)
+### App Store (Dutch)
 
 Saldo en volgende rente van je kind in een widget
 Ook direct op het toegangsscherm
 Stabieler en soepeler in gebruik
 
-### App Store (pl)
+### App Store (Polish)
 
 Saldo dziecka i następne odsetki w widżecie
 Widoczne też na ekranie blokady
 Stabilniejsze i płynniejsze działanie
 
-### App Store (sv)
+### App Store (Swedish)
 
 Barnets saldo och nästa ränta i en widget
 Syns även på låsskärmen
 Stabilare och smidigare överlag
 
-### App Store (tr)
+### App Store (Turkish)
 
 Çocuğunuzun bakiyesi ve sonraki faizi widget'ta
 Kilit ekranında da görünür
 Daha kararlı ve akıcı çalışma
 
-### App Store (ar)
+### App Store (Arabic)
 
 رصيد طفلك والفائدة التالية في الأداة
 يظهر أيضًا على شاشة القفل
