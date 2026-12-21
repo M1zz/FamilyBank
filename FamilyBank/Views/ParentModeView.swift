@@ -311,16 +311,10 @@ struct ParentDashboardView: View {
         }
         .manageSubscriptionsSheet(isPresented: $managingSubscription)
         // 선물이 안 되면 결제 번호 · 코드를 붙여 문의한다.
+        // LeeoFeedbackView 는 자기 NavigationStack 과 닫기 단추를 갖고 있다 — 감싸지 않는다.
         .sheet(isPresented: $showGiftSupport) {
-            NavigationStack {
-                LeeoFeedbackView<FamilyBankSpec>(initialType: .bug, extraInfo: purchases.gifts.flatMap(\.supportLines),
-                                                 initialCategory: .purchase)
-                    .toolbar {
-                        ToolbarItem(placement: .cancellationAction) {
-                            Button("닫기", systemImage: "xmark") { showGiftSupport = false }
-                        }
-                    }
-            }
+            LeeoFeedbackView<FamilyBankSpec>(initialType: .bug, extraInfo: purchases.gifts.flatMap(\.supportLines),
+                                             initialCategory: .purchase)
         }
         // 연 구독 6개월째와 갱신 7일 전에 한 번씩, 구독 졸업 평생가를 보인다(부모 모드 안에서만).
         .task {
