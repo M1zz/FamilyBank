@@ -364,6 +364,8 @@ struct ParentDashboardView: View {
                 }
             }
 
+            // 내 회원 카드 — 등급(요금제 · 응원)이 있을 때만 선다
+            LeeoMemberCardRow<FamilyBankSpec>()
             // 개발자 응원하기: 판매 중인 팁이 있어야 선다
             if let tipJar = FamilyBankSpec.tipJar {
                 LeeoTipJarLink<FamilyBankSpec>(tipJar: tipJar)
