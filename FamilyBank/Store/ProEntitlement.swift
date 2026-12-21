@@ -17,6 +17,7 @@
 //
 
 import Foundation
+import LeeoKit
 
 /// 칸. 값이 클수록 더 많이 연다. Pro 는 Plus 를 전부 포함한다.
 enum ProTier: Int, Comparable, CaseIterable {
@@ -130,6 +131,18 @@ enum ProEntitlement {
     static let upgradeID      = prefix + ".pro.upgrade"
     /// 구독 중인 사람의 졸업가 Pro 평생 (→ LeeoGraduation).
     static let graduateID     = prefix + ".pro.graduate"
+
+    /// Pro 선물 (소모성). 받는 사람은 `proLifetimeID` 를 산 것과 같아진다.
+    /// ⚠️ `productIDs` · `tierByProduct` 에 넣지 않는다. 넣으면 선물을 산 사람 자신이 Pro 가 된다.
+    static let giftID = prefix + ".gift.pro"
+    /// 구독 선물(소모성) — Plus · Pro × 1개월 · 1년. 받는 사람에게 그 구독의 무료 기간이 App Store 오퍼 코드로 열린다.
+    /// ⚠️ 이것도 productIDs · entitlementIDs 에 넣지 않는다.
+    static let subscriptionGifts: [(giftID: String, grantsID: String, tier: String, term: LeeoGiftTerm)] = [
+        (prefix + ".gift.plus.monthly", plusMonthlyID, "Plus", .month),
+        (prefix + ".gift.plus.yearly", plusYearlyID, "Plus", .year),
+        (prefix + ".gift.pro.monthly", proMonthlyID, "Pro", .month),
+        (prefix + ".gift.pro.yearly", proYearlyID, "Pro", .year),
+    ]
 
     /// 개발자 응원 팁 (소모성 셋, 작은 것부터). 아무것도 열지 않는다.
     static let tipProductIDs = [prefix + ".tip.small", prefix + ".tip.medium", prefix + ".tip.large"]

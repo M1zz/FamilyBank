@@ -51,6 +51,11 @@ final class PurchaseManager {
         }
     }
 
+    /// Pro 선물하기 엔진. 화면은 이 엔진을 따로 관찰한다(`ParentModeView` 의 `GiftRows`).
+    var gift: LeeoGiftStore? { store.gift }
+    /// 선물 엔진 전부(평생 Pro + 구독 선물), Spec 에 적은 순서.
+    var gifts: [LeeoGiftStore] { store.gifts }
+
     func allows(_ feature: ProFeature) -> Bool { !isSelling || tier >= feature.tier }
 
     func ownsLifetime(_ tier: ProTier) -> Bool { ProEntitlement.ownsLifetime(tier, in: ownedProductIDs) }

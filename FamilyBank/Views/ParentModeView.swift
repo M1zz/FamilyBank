@@ -49,6 +49,7 @@ struct ParentDashboardView: View {
     @State private var showLifetimePlans = false
     @State private var showGraduation = false
     @State private var managingSubscription = false
+    @State private var showGiftSupport = false
 
     var body: some View {
         Form {
@@ -309,6 +310,18 @@ struct ParentDashboardView: View {
             .onAppear { purchases.markGraduationOffered() }
         }
         .manageSubscriptionsSheet(isPresented: $managingSubscription)
+        // 선물이 안 되면 결제 번호 · 코드를 붙여 문의한다.
+        .sheet(isPresented: $showGiftSupport) {
+            NavigationStack {
+                LeeoFeedbackView<FamilyBankSpec>(initialType: .bug, extraInfo: purchases.gifts.flatMap(\.supportLines),
+                                                 initialCategory: .purchase)
+                    .toolbar {
+                        ToolbarItem(placement: .cancellationAction) {
+                            Button("닫기", systemImage: "xmark") { showGiftSupport = false }
+                        }
+                    }
+            }
+        }
         // 연 구독 6개월째와 갱신 7일 전에 한 번씩, 구독 졸업 평생가를 보인다(부모 모드 안에서만).
         .task {
             await purchases.refresh()
@@ -370,6 +383,11 @@ struct ParentDashboardView: View {
             if let tipJar = FamilyBankSpec.tipJar {
                 LeeoTipJarLink<FamilyBankSpec>(tipJar: tipJar)
             }
+            // 선물 보내기 · 받은 코드 넣기: 선물 상품이 와야 선다
+            if let gift = purchases.gift, let last = purchases.gifts.last {
+                GiftRows(gift: gift, last: last, gifts: purchases.gifts, isPro: purchases.tier == .pro,
+                         onContactSupport: { showGiftSupport = true })
+            }
 
             // 구매 복원은 칸 끝에
             Button("구매 복원") { Task { await purchases.restore() } }
@@ -393,6 +411,54 @@ struct ParentDashboardView: View {
         try? context.delete(model: FamilyMember.self)
         try? context.delete(model: FamilySettings.self)
         try? context.save()
+    }
+}
+
+// MARK: - 선물
+
+/// 요금제 칸 안, 응원 줄 아래의 **선물** 줄. Plus · Pro 를 다른 사람에게 보내고(보내는 사람은 소모성 선물 상품을 산다),
+/// 받은 코드는 여기서 넣는다.
+///
+/// ⚠️ 상품이 App Store 에서 와야 줄이 선다(`isAvailable`). 단, 이미 결제했거나 주고받은 선물이 있는 사람에게는 늘 보인다.
+/// ⚠️ 문구는 LeeoKit 카탈로그에 있다(`LeeoGiftText`).
+/// ⚠️ 엔진(`LeeoGiftStore`)은 따로 관찰한다. 상품은 앱이 뜬 뒤에 오는데 `PurchaseManager` 는 그 변화를 알리지 않는다.
+///    첫 선물과 마지막 선물을 지켜본다. 상품은 적힌 순서대로 불러오므로 마지막이 오면 다 온 것이다.
+private struct GiftRows: View {
+    @ObservedObject var gift: LeeoGiftStore
+    @ObservedObject var last: LeeoGiftStore
+    let gifts: [LeeoGiftStore]
+    let isPro: Bool
+    let onContactSupport: () -> Void
+
+    /// 보낼 수 있는 선물, 싼 것부터: Plus 1개월 · 1년, Pro 1개월 · 1년 · 평생.
+    private var senders: [LeeoGiftStore] {
+        let terms: [LeeoGiftTerm] = [.month, .year, .lifetime]
+        func rank(_ gift: LeeoGiftStore) -> Int {
+            (gift.config.tierName == "Plus" ? 0 : 10) + (terms.firstIndex(of: gift.config.term) ?? 0)
+        }
+        return gifts
+            .filter { $0.isAvailable || $0.pendingCount > 0 || !$0.sentGifts.isEmpty }
+            .sorted { rank($0) < rank($1) }
+    }
+
+    var body: some View {
+        let senders = self.senders
+        if !senders.isEmpty {
+            NavigationLink {
+                LeeoGiftPickerView<FamilyBankSpec>(gifts: senders, showsRedeemLink: false,
+                                                   onContactSupport: onContactSupport)
+            } label: {
+                Label(LeeoGiftText.sendEntry, systemImage: "gift.fill")
+            }
+        }
+        // 이미 Pro 인 사람은 받을 것이 없다. 받은 적이 있으면 그 기록을 볼 수 있게만 남긴다.
+        if (!senders.isEmpty || gift.redeemed != nil) && (!isPro || gift.redeemed != nil) {
+            NavigationLink {
+                LeeoGiftRedeemView<FamilyBankSpec>(gift: gift, onContactSupport: onContactSupport)
+            } label: {
+                Label(LeeoGiftText.redeemEntry, systemImage: "giftcard")
+            }
+        }
     }
 }
 

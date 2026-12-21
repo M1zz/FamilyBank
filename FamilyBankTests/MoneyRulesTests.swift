@@ -119,6 +119,18 @@ final class MoneyRulesTests: XCTestCase {
         XCTAssertEqual(ProEntitlement.tier(owning: ["com.family.FamilyBank.tip.small"]), .free, "팁은 칸을 열지 않는다")
     }
 
+    /// 선물 상품이 판매 · 권한 목록에 들어가면 선물을 산 사람 자신이 그 칸을 갖게 된다.
+    func testGiftProductsDoNotUnlockTheBuyer() throws {
+        let config = try XCTUnwrap(FamilyBankSpec.paywall)
+        let giftIDs = config.gifts.map(\.productID)
+        XCTAssertEqual(giftIDs.count, 5)
+        for id in giftIDs {
+            XCTAssertFalse(config.productIDs.contains(id), "\(id) 가 판매 목록에 있다")
+            XCTAssertFalse(config.entitlementIDs.contains(id), "\(id) 가 권한 목록에 있다")
+            XCTAssertEqual(ProEntitlement.tier(owning: [id]), .free, "\(id) 가 칸을 연다")
+        }
+    }
+
     func testLifetimeOwnershipIsPerTier() {
         XCTAssertTrue(ProEntitlement.ownsLifetime(.plus, in: [ProEntitlement.plusLifetimeID]))
         XCTAssertFalse(ProEntitlement.ownsLifetime(.pro, in: [ProEntitlement.plusLifetimeID]))

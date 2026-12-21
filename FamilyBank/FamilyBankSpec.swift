@@ -28,6 +28,20 @@ enum FamilyBankSpec: LeeoAppSpec {
             gate: LeeoGatePolicy(
                 freeLimits: [Gate.children: ProEntitlement.freeChildLimit, Gate.storeItems: ProEntitlement.freeItemLimit],
                 proOnly: Set([ProFeature.customInvest, .barcodePay, .inflation, .iCloudSync].map(\.rawValue))),
+            // Pro 선물하기. 보내는 사람은 소모성 선물 상품을 사고, 받는 사람은 Pro 평생을 산 것과 같아진다.
+            // 선물 기록은 피드백과 같은 허브 컨테이너의 공개 DB 에 둔다(entitlements 에 이미 있다).
+            // ⚠️ 선물 상품은 productIDs · entitlementIDs 에 넣지 않는다. 넣으면 선물을 산 사람이 Pro 가 된다.
+            gift: LeeoGiftConfig(
+                productID: ProEntitlement.giftID,
+                grantsProductID: ProEntitlement.proLifetimeID,
+                containerIdentifier: "iCloud.com.Ysoup.FeedbackHub"
+            ),
+            // 구독 선물(Plus · Pro × 1개월 · 1년).
+            moreGifts: ProEntitlement.subscriptionGifts.map {
+                LeeoGiftConfig(productID: $0.giftID, grantsProductID: $0.grantsID,
+                               containerIdentifier: "iCloud.com.Ysoup.FeedbackHub",
+                               sellsGifts: true, tierName: $0.tier, term: $0.term)
+            },
             // 개발자 응원 팁. 소모성 세 가지, 작은 것부터. 기능을 열지 않는다(→ `tipJar`).
             tipJar: LeeoTipJarConfig(productIDs: ProEntitlement.tipProductIDs)))
 
