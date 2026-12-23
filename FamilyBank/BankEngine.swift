@@ -18,8 +18,10 @@ enum BankEngine {
     static func processTick(members: [FamilyMember],
                             products: [InvestProduct],
                             settings: FamilySettings,
+                            paysAllowance: Bool = true,
                             context: ModelContext) {
         for member in members {
+            if paysAllowance { payAutoAllowance(to: member, context: context) }
             applyInterest(to: member, weeklyRate: settings.weeklyInterestRate, context: context)
         }
         for product in products {
@@ -103,6 +105,48 @@ enum BankEngine {
             product.priceHistory = Array(product.priceHistory.suffix(90))
         }
         product.lastUpdate = product.lastUpdate.addingTimeInterval(Double(days) * day)
+    }
+
+    // MARK: - 용돈 자동 지급 (매주 정한 요일)
+
+    /// 자동 지급을 정한다. 금액이 0이면 끈다. 오늘이 그 요일이어도 첫 지급은 다음 그 요일이다.
+    static func setAutoAllowance(for member: FamilyMember, amount: Int, weekday: Int,
+                                 now: Date = Date(), calendar: Calendar = .current) {
+        let changed = member.autoAllowanceWeekday != weekday || member.nextAutoAllowance == nil
+        member.autoAllowance = max(0, amount)
+        member.autoAllowanceWeekday = weekday
+        if member.autoAllowance == 0 {
+            member.nextAutoAllowance = nil
+        } else if changed {
+            member.nextAutoAllowance = nextDay(weekday, after: now, calendar: calendar)
+        }
+    }
+
+    /// 지난 지급일마다 한 번씩, 그날 날짜로 넣는다. Pro 가 아닌 동안 지난 날은 넣지 않고 넘긴다.
+    static func payAutoAllowance(to member: FamilyMember, now: Date = Date(), calendar: Calendar = .current,
+                                 context: ModelContext) {
+        // 칸을 아직 모르면 기다린다 (→ applyInflation).
+        guard member.autoAllowance > 0, var due = member.nextAutoAllowance, ProEntitlement.isKnown else { return }
+        let allowed = ProEntitlement.allows(.autoAllowance)
+        var paid = 0
+        while due <= now {
+            if allowed, paid < 52 {
+                member.balance += member.autoAllowance
+                let tx = MoneyTransaction(kind: .allowance, amount: member.autoAllowance,
+                                          memo: String(localized: "자동 용돈"), member: member)
+                tx.date = due
+                context.insert(tx)
+                paid += 1
+            }
+            guard let next = nextDay(member.autoAllowanceWeekday, after: due, calendar: calendar) else { break }
+            due = next
+        }
+        member.nextAutoAllowance = due
+    }
+
+    private static func nextDay(_ weekday: Int, after date: Date, calendar: Calendar) -> Date? {
+        calendar.nextDate(after: date, matching: DateComponents(hour: 0, minute: 0, second: 0, weekday: weekday),
+                          matchingPolicy: .nextTime)
     }
 
     // MARK: - 용돈 지급 / 차감 (부모 = 중앙은행)

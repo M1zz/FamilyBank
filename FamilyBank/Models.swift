@@ -71,6 +71,17 @@ final class FamilyMember {
     var lastInterestDate: Date = Date()
     var createdAt: Date = Date()
 
+    /// 매주 저절로 넣는 용돈 (0 = 끔). Pro.
+    var autoAllowance: Int = 0
+    /// 넣는 요일 (1 = 일요일 … 7 = 토요일)
+    var autoAllowanceWeekday: Int = 1
+    /// 다음에 넣을 날의 0시. 끄면 nil.
+    var nextAutoAllowance: Date? = nil
+
+    /// 저축 목표 (0 = 없음). 새로 정하는 것은 Pro, 정한 것은 언제나 보인다.
+    var goalName: String = ""
+    var goalAmount: Int = 0
+
     @Relationship(deleteRule: .cascade, inverse: \MoneyTransaction.member)
     var transactions: [MoneyTransaction]? = nil
 
@@ -96,6 +107,11 @@ final class FamilyMember {
 
     /// 총자산 = 지갑 + 저축 + 투자 평가액
     var totalAssets: Int { balance + savings + investValue }
+
+    /// 저축 목표까지 모은 만큼 (0...1). 목표가 없으면 nil.
+    var goalProgress: Double? {
+        goalAmount > 0 ? min(1, max(0, Double(savings) / Double(goalAmount))) : nil
+    }
 }
 
 // MARK: - 거래 내역

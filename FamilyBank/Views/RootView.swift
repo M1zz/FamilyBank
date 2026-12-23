@@ -49,7 +49,9 @@ struct RootView: View {
     /// 밀린 이자·시세를 반영
     private func tick() {
         guard let settings = settingsList.first, settings.isSetupComplete else { return }
-        BankEngine.processTick(members: members, products: products, settings: settings, context: context)
+        BankEngine.processTick(members: members, products: products, settings: settings,
+                               // 자동 용돈은 부모 쪽 기기만 넣는다 — 아이 폰과 함께 켜져 두 번 적히지 않게.
+                               paysAllowance: kidModeUID.isEmpty, context: context)
     }
 }
 

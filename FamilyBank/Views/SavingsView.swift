@@ -63,6 +63,13 @@ struct SavingsView: View {
                     }
                 }
 
+                // 아이 폰에서도 서는 화면이라 잠긴 자리를 보이지 않는다(페이월은 부모 모드에서만).
+                if member.goalAmount > 0 || PurchaseManager.shared.allows(.savingsGoal) {
+                    Section("저축 목표") {
+                        GoalRows(member: member, settings: settings, canEdit: PurchaseManager.shared.allows(.savingsGoal))
+                    }
+                }
+
                 Section {
                     Picker("종류", selection: $mode) {
                         ForEach(Mode.allCases, id: \.self) { m in

@@ -89,6 +89,25 @@ struct ParentDashboardView: View {
                 }
             }
 
+            // 아이마다 자동 용돈과 저축 목표 (Pro)
+            if members.contains(where: \.isChild) {
+                Section("🎯 자동 용돈 · 저축 목표") {
+                    ForEach(members.filter(\.isChild)) { child in
+                        if purchases.allows(.autoAllowance) {
+                            NavigationLink { KidPlanView(member: child, settings: settings) } label: { KidPlanRow(member: child) }
+                        } else {
+                            Button { paywallFeature = .autoAllowance } label: {
+                                HStack {
+                                    KidPlanRow(member: child)
+                                    ProLockBadge(feature: .autoAllowance)
+                                }
+                            }
+                            .buttonStyle(.plain)
+                        }
+                    }
+                }
+            }
+
             // 투자 상품 관리
             Section("📈 투자 상품") {
                 ForEach(products) { product in

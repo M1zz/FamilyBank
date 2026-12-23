@@ -49,6 +49,53 @@ final class BankEngineTests: XCTestCase {
         try context.fetch(FetchDescriptor<MoneyTransaction>()).filter { $0.member === member }
     }
 
+    // MARK: - 자동 용돈 · 저축 목표
+
+    private func withTier(_ tier: ProTier, _ body: () throws -> Void) rethrows {
+        let d = UserDefaults.standard, keys = ["pro.tier", "plans.onSale"]
+        let saved = keys.map { d.object(forKey: $0) }
+        ProEntitlement.setTier(tier)
+        ProEntitlement.markSelling()
+        defer { for (k, v) in zip(keys, saved) { if let v { d.set(v, forKey: k) } else { d.removeObject(forKey: k) } } }
+        try body()
+    }
+
+    func testAutoAllowancePaysEachMissedWeekOnce() throws {
+        try withTier(.pro) {
+            let kid = child()
+            let start = Calendar.current.date(from: DateComponents(year: 2026, month: 12, day: 6, hour: 9))! // 일요일
+            BankEngine.setAutoAllowance(for: kid, amount: 500, weekday: 1, now: start)
+            BankEngine.payAutoAllowance(to: kid, now: start, context: context)
+            XCTAssertEqual(kid.balance, 0, "정한 날에는 바로 넣지 않는다")
+            let later = start.addingTimeInterval(15 * day) // 13일 · 20일이 지났다
+            BankEngine.payAutoAllowance(to: kid, now: later, context: context)
+            BankEngine.payAutoAllowance(to: kid, now: later, context: context)
+            XCTAssertEqual(kid.balance, 1000)
+            let days = try transactions(of: kid).map { Calendar.current.component(.day, from: $0.date) }.sorted()
+            XCTAssertEqual(days, [13, 20])
+        }
+    }
+
+    func testAutoAllowanceSkipsWeeksWithoutProAndTurnsOff() throws {
+        let start = Calendar.current.date(from: DateComponents(year: 2026, month: 12, day: 6, hour: 9))!
+        let kid = child()
+        BankEngine.setAutoAllowance(for: kid, amount: 500, weekday: 1, now: start)
+        withTier(.plus) { BankEngine.payAutoAllowance(to: kid, now: start.addingTimeInterval(15 * day), context: context) }
+        withTier(.pro) { BankEngine.payAutoAllowance(to: kid, now: start.addingTimeInterval(15 * day), context: context) }
+        XCTAssertEqual(kid.balance, 0, "Pro 가 아니던 주는 나중에도 몰아서 넣지 않는다")
+        BankEngine.setAutoAllowance(for: kid, amount: 0, weekday: 1, now: start)
+        XCTAssertNil(kid.nextAutoAllowance)
+    }
+
+    func testSavingsGoalProgress() {
+        let kid = child(savings: 300)
+        XCTAssertNil(kid.goalProgress)
+        kid.goalAmount = 1200
+        XCTAssertEqual(kid.goalProgress, 0.25)
+        kid.savings = 5000
+        XCTAssertEqual(kid.goalProgress, 1)
+    }
+
     // MARK: - 용돈 · 차감
 
     func testGiveAddsToWalletAndRecordsAllowance() throws {

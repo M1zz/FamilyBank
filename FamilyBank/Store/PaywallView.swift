@@ -337,6 +337,8 @@ struct PlanComparisonTable: View {
                 cells: [.text(String(localized: "\(ProEntitlement.freeItemLimit)개", locale: AppLocale.current)), .text(unlimited), .text(unlimited)]),
             Row(label: String(localized: "투자 상품"),
                 cells: [.text(String(localized: "기본 3종")), .text(custom), .text(custom)]),
+            Row(label: ProFeature.autoAllowance.title, cells: [.no, .no, .yes]),
+            Row(label: ProFeature.savingsGoal.title, cells: [.no, .no, .yes]),
             Row(label: ProFeature.barcodePay.title, cells: [.no, .no, .yes]),
             Row(label: ProFeature.inflation.title, cells: [.no, .no, .yes]),
             Row(label: ProFeature.iCloudSync.title, cells: [.no, .no, .yes]),

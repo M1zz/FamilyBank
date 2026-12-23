@@ -6,7 +6,7 @@
 //
 //   · 무료: 화폐 · 용돈 · 결제 · 저축 이자 · 기본 투자 3종 · 자녀 폰 모드 · 기록 전부 · 배우기. 자녀 2명, 가게 물품 10개.
 //   · Plus: 자녀 · 물품 제한 없음, 투자 상품 직접 만들기.
-//   · Pro:  Plus 전부 + 바코드 결제, 물가 상승 체험, iCloud 기기 간 동기화.
+//   · Pro:  Plus 전부 + 용돈 자동 지급, 저축 목표, 바코드 결제, 물가 상승 체험, iCloud 기기 간 동기화.
 //
 //  ⚠️ 아이의 잔액 · 저축 · 투자 · 기록은 어떤 칸에서도 잠그거나 지우지 않는다.
 //     한도는 **새로 만드는 것**만 본다. 한도를 넘는 옛 자녀 · 물품 · 상품은 그대로 쓴다.
@@ -50,6 +50,8 @@ enum ProFeature: String, CaseIterable, Identifiable {
     case moreChildren
     case moreItems
     case customInvest
+    case autoAllowance
+    case savingsGoal
     case barcodePay
     case inflation
     case iCloudSync
@@ -60,7 +62,7 @@ enum ProFeature: String, CaseIterable, Identifiable {
     var tier: ProTier {
         switch self {
         case .moreChildren, .moreItems, .customInvest: .plus
-        case .barcodePay, .inflation, .iCloudSync:     .pro
+        case .autoAllowance, .savingsGoal, .barcodePay, .inflation, .iCloudSync: .pro
         }
     }
 
@@ -72,6 +74,8 @@ enum ProFeature: String, CaseIterable, Identifiable {
         case .moreChildren: String(localized: "자녀 수 제한 없음")
         case .moreItems:    String(localized: "우리집 가게 물품 무제한")
         case .customInvest: String(localized: "투자 상품 직접 만들기")
+        case .autoAllowance: String(localized: "용돈 자동 지급")
+        case .savingsGoal:  String(localized: "저축 목표")
         case .barcodePay:   String(localized: "바코드 결제")
         case .inflation:    String(localized: "물가 상승 체험")
         case .iCloudSync:   String(localized: "iCloud 기기 간 동기화")
@@ -83,6 +87,8 @@ enum ProFeature: String, CaseIterable, Identifiable {
         case .moreChildren: String(localized: "셋째도 넷째도 형제 모두 같이 용돈을 받고 이자를 받아요.")
         case .moreItems:    String(localized: "간식, 게임 시간, 주말 외식권까지 살 거리를 마음껏 올려요.")
         case .customInvest: String(localized: "이름, 시작 가격, 위험도를 정해 우리집만의 상품을 만들어요.")
+        case .autoAllowance: String(localized: "매주 정한 요일에 아이 지갑으로 용돈이 저절로 들어가요.")
+        case .savingsGoal:  String(localized: "갖고 싶은 것을 정하고 얼마나 모았는지 함께 봐요.")
         case .barcodePay:   String(localized: "아이가 물품 바코드를 찍어 직접 결제해요.")
         case .inflation:    String(localized: "매주 오르는 우리집 물가지수로 돈의 가치가 줄어드는 걸 배워요.")
         case .iCloudSync:   String(localized: "아이폰과 아이패드의 기록을 iCloud로 맞춰요.")
@@ -94,6 +100,8 @@ enum ProFeature: String, CaseIterable, Identifiable {
         case .moreChildren: "person.3.fill"
         case .moreItems:    "storefront.fill"
         case .customInvest: "chart.line.uptrend.xyaxis"
+        case .autoAllowance: "calendar.badge.clock"
+        case .savingsGoal:  "target"
         case .barcodePay:   "barcode.viewfinder"
         case .inflation:    "cart.fill.badge.plus"
         case .iCloudSync:   "icloud.fill"
