@@ -3,6 +3,158 @@
 App Store 의 "이 버전의 새로운 기능" 에 그대로 올라가는 글이다.
 평문만 쓴다. 한 줄에 한 문장, 3~5줄, 한 줄 40자 이내.
 
+## 2026.52.2
+
+### 앱스토어 (한국어)
+
+매주 정한 날 용돈이 자동으로 들어와요
+저축 목표를 정하고 모으는 재미를 느껴 보세요
+설정에서 친구에게 Pro를 선물할 수 있어요
+
+### App Store (en)
+
+Allowance now arrives by itself every week
+Set a savings goal and watch it fill up
+Gift Pro to a friend from Settings
+
+### App Store (en-GB)
+
+Pocket money now arrives by itself every week
+Set a savings goal and watch it fill up
+Gift Pro to a friend from Settings
+
+### App Store (ja)
+
+おこづかいが毎週自動で入ります
+貯金の目標を決めて、たまる楽しみを味わえます
+設定から友だちにProを贈れます
+
+### App Store (zh-Hans)
+
+零花钱每周自动到账
+设定储蓄目标，看着它一点点攒满
+可在设置中把 Pro 送给朋友
+
+### App Store (zh-Hant)
+
+零用錢每週自動入帳
+設定儲蓄目標，看著它慢慢存滿
+可在設定中把 Pro 送給朋友
+
+### App Store (Spanish)
+
+La paga llega sola cada semana
+Fija una meta de ahorro y mira cómo se llena
+Regala Pro a un amigo desde Ajustes
+
+### App Store (German)
+
+Taschengeld kommt jede Woche von selbst
+Setz ein Sparziel und sieh zu, wie es wächst
+Verschenke Pro direkt in den Einstellungen
+
+### App Store (French)
+
+L’argent de poche arrive tout seul chaque semaine
+Fixez un objectif d’épargne et regardez-le grandir
+Offrez Pro à un ami depuis les réglages
+
+### App Store (Italian)
+
+La paghetta arriva da sola ogni settimana
+Fissa un obiettivo di risparmio e guardalo crescere
+Regala Pro a un amico dalle Impostazioni
+
+### App Store (pt-BR)
+
+A mesada cai sozinha toda semana
+Defina uma meta e veja a poupança crescer
+Dê o Pro de presente a um amigo nos Ajustes
+
+### App Store (Russian)
+
+Карманные деньги приходят сами каждую неделю
+Поставьте цель накоплений и следите за ней
+Подарите Pro другу прямо из настроек
+
+### App Store (Thai)
+
+ค่าขนมเข้าเองทุกสัปดาห์
+ตั้งเป้าออมเงินแล้วดูยอดค่อย ๆ เต็ม
+มอบ Pro เป็นของขวัญให้เพื่อนได้ในการตั้งค่า
+
+### App Store (Vietnamese)
+
+Tiền tiêu vặt tự vào mỗi tuần
+Đặt mục tiêu tiết kiệm và xem nó đầy dần
+Tặng Pro cho bạn bè ngay trong Cài đặt
+
+### App Store (Czech)
+
+Kapesné chodí každý týden samo
+Nastavte si cíl spoření a sledujte, jak roste
+Darujte Pro příteli přímo v Nastavení
+
+### App Store (Danish)
+
+Lommepenge kommer af sig selv hver uge
+Sæt et sparemål, og se det vokse
+Giv Pro i gave til en ven fra Indstillinger
+
+### App Store (Greek)
+
+Το χαρτζιλίκι έρχεται μόνο του κάθε εβδομάδα
+Βάλε στόχο αποταμίευσης και δες τον να γεμίζει
+Χάρισε το Pro σε φίλο από τις Ρυθμίσεις
+
+### App Store (Finnish)
+
+Viikkoraha tulee nyt itsestään joka viikko
+Aseta säästötavoite ja katso, kun se täyttyy
+Anna Pro lahjaksi ystävälle asetuksista
+
+### App Store (Indonesian)
+
+Uang saku masuk sendiri setiap minggu
+Buat target tabungan dan lihat terisi
+Hadiahkan Pro ke teman dari Pengaturan
+
+### App Store (Norwegian Bokmål)
+
+Ukepengene kommer av seg selv hver uke
+Sett et sparemål og se det vokse
+Gi Pro i gave til en venn fra Innstillinger
+
+### App Store (Dutch)
+
+Zakgeld komt nu elke week vanzelf
+Stel een spaardoel in en zie het groeien
+Geef Pro cadeau aan een vriend via Instellingen
+
+### App Store (Polish)
+
+Kieszonkowe przychodzi samo co tydzień
+Ustal cel oszczędzania i patrz, jak rośnie
+Podaruj Pro znajomemu prosto z Ustawień
+
+### App Store (Swedish)
+
+Veckopengen kommer av sig själv varje vecka
+Sätt ett sparmål och se det växa
+Ge bort Pro till en vän från Inställningar
+
+### App Store (Turkish)
+
+Harçlık her hafta kendiliğinden gelir
+Birikim hedefi koyun, dolmasını izleyin
+Ayarlar'dan bir arkadaşınıza Pro hediye edin
+
+### App Store (Arabic)
+
+يصل المصروف تلقائياً كل أسبوع
+حدّد هدف ادخار وشاهده يكتمل
+أهدِ Pro لصديق من الإعدادات
+
 ## 2026.52.1
 
 ### 앱스토어 (한국어)
