@@ -351,13 +351,15 @@ struct ParentDashboardView: View {
     private var planSection: some View {
         Section {
             // 산 사람은 눌러서 내 회원 카드로 들어간다
-            LeeoPlanLink<FamilyBankSpec> {
+            LeeoPlanLink<FamilyBankSpec>(purchases.tier.plan) {
                 HStack {
                     Text("지금 쓰는 칸")
                     Spacer()
                     Text(purchases.tier.title)
                         .foregroundStyle(.secondary)
                 }
+            } plans: {
+                PaywallView()
             }
             if purchases.tier < .pro {
                 Button("요금제 보기") { showPlans = true }
