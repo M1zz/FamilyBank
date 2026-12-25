@@ -168,7 +168,7 @@
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Žádné přidané děti"
+            "value": "Zatím není přidané žádné dítě"
           }
         },
         "da": {
@@ -204,7 +204,7 @@
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "No hay hijos registrados"
+            "value": "Aún no hay hijos añadidos"
           }
         },
         "fi": {
@@ -228,7 +228,7 @@
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nessun figlio registrato"
+            "value": "Non hai ancora aggiunto figli"
           }
         },
         "ja": {
@@ -300,13 +300,13 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "还没有登记孩子"
+            "value": "还没有添加孩子"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "還沒有登記孩子"
+            "value": "還沒有新增孩子"
           }
         }
       }
@@ -341,7 +341,7 @@
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Δες το υπόλοιπο του παιδιού κατευθείαν από την αρχική οθόνη, χωρίς να ανοίξεις την εφαρμογή."
+            "value": "Δες το υπόλοιπο του παιδιού κατευθείαν από την οθόνη Αφετηρίας, χωρίς να ανοίξεις την εφαρμογή."
           }
         },
         "en": {
@@ -365,7 +365,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Näe lapsen saldo suoraan kotinäytöltä avaamatta sovellusta."
+            "value": "Näe lapsen saldo suoraan Koti-valikosta avaamatta sovellusta."
           }
         },
         "fr": {
@@ -401,7 +401,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Se barnets saldo rett på hjemskjermen uten å åpne appen."
+            "value": "Se barnets saldo rett på Hjem-skjermen uten å åpne appen."
           }
         },
         "nl": {

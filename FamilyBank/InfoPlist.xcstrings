@@ -304,7 +304,7 @@
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "孩子掃描商品條碼進行支付時需要使用相機。"
+            "value" : "孩子掃描商品條碼付款時需要使用相機。"
           }
         }
       }
@@ -356,7 +356,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Se usa Face ID para confirmar que eres un adulto al desbloquear las acciones."
+            "value" : "Se usa Face ID para confirmar que eres un adulto al desbloquear la pestaña Gestión."
           }
         },
         "fi" : {
@@ -368,7 +368,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Face ID sert à confirmer qu’un parent est présent pour déverrouiller les actions."
+            "value" : "Face ID sert à confirmer qu’un parent est présent pour déverrouiller les opérations."
           }
         },
         "id" : {
@@ -380,7 +380,7 @@
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Face ID viene usato per confermare un genitore e sbloccare le azioni."
+            "value" : "Face ID viene usato per confermare un genitore e sbloccare le operazioni."
           }
         },
         "ja" : {
@@ -398,31 +398,31 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Face ID brukes til å bekrefte en forelder når handlinger låses opp."
+            "value" : "Face ID brukes til å bekrefte en forelder når Handlinger låses opp."
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Face ID wordt gebruikt om een ouder te bevestigen bij het ontgrendelen van acties."
+            "value" : "Face ID wordt gebruikt om te bevestigen dat je een ouder bent bij het ontgrendelen van Acties."
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Face ID służy do potwierdzenia rodzica przy odblokowaniu akcji."
+            "value" : "Face ID służy do potwierdzenia rodzica przy odblokowaniu karty Działania."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "O Face ID é usado para confirmar um responsável e desbloquear as ações."
+            "value" : "O Face ID é usado para confirmar um responsável e desbloquear a aba Gerenciar."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Face ID используется для подтверждения родителя при разблокировке действий."
+            "value" : "Face ID подтверждает, что вы родитель, при открытии раздела «Действия»."
           }
         },
         "sv" : {
@@ -458,7 +458,7 @@
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "使用Face ID來確認家長身份（解鎖「操作」）。"
+            "value" : "使用Face ID來確認家長身分（解鎖「操作」）。"
           }
         }
       }
