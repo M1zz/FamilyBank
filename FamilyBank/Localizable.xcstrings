@@ -2130,7 +2130,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@, приглашаем\nв СукСук Карманные!"
+            "value" : "%@, приглашаем\nв «Карманные деньги»!"
           }
         },
         "sv" : {
@@ -2493,73 +2493,73 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@ wonů → %@ %@"
+            "value" : "%@ Kč → %@ %@"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@ won → %@ %@"
+            "value" : "%@ kr. → %@ %@"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@ Won → %@ %@"
+            "value" : "%@ in deiner Währung → %@ %@"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@ γουόν → %@ %@"
+            "value" : "%@ € → %@ %@"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "₩%@ → %@ %@"
+            "value" : "%@ in your currency → %@ %@"
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "₩%@ → %@ %@"
+            "value" : "%@ in your currency → %@ %@"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@ wones → %@ %@"
+            "value" : "%@ en tu moneda → %@ %@"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@ wonia → %@ %@"
+            "value" : "%@ € → %@ %@"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@ wons → %@ %@"
+            "value" : "%@ en monnaie locale → %@ %@"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@ won → %@ %@"
+            "value" : "%@ rupiah → %@ %@"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@ won → %@ %@"
+            "value" : "%@ euro → %@ %@"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@ウォン → %@ %@"
+            "value" : "%@円 → %@ %@"
           }
         },
         "ko" : {
@@ -2571,67 +2571,67 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@ won → %@ %@"
+            "value" : "%@ kr → %@ %@"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@ won → %@ %@"
+            "value" : "%@ euro → %@ %@"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@ wonów → %@ %@"
+            "value" : "%@ zł → %@ %@"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@ wons → %@ %@"
+            "value" : "%@ reais → %@ %@"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@ вон → %@ %@"
+            "value" : "%@ в вашей валюте → %@ %@"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@ won → %@ %@"
+            "value" : "%@ kr → %@ %@"
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@ วอน → %@ %@"
+            "value" : "%@ บาท → %@ %@"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@ won → %@ %@"
+            "value" : "%@ TL → %@ %@"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@ won → %@ %@"
+            "value" : "%@ đồng → %@ %@"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@韩元 → %@ %@"
+            "value" : "%@元 → %@ %@"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@韓元 → %@ %@"
+            "value" : "%@元 → %@ %@"
           }
         }
       }
@@ -4280,73 +4280,73 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "1 %@ = %@ wonů"
+            "value" : "1 %@ = %@ Kč"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "1 %@ = %@ won"
+            "value" : "1 %@ = %@ kr."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "1 %@ = %@ Won"
+            "value" : "1 %@ = %@ in deiner Währung"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "1 %@ = %@ γουόν"
+            "value" : "1 %@ = %@ €"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "1 %@ = ₩%@"
+            "value" : "1 %@ = %@ in your currency"
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "1 %@ = ₩%@"
+            "value" : "1 %@ = %@ in your currency"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "1 %@ = %@ wones"
+            "value" : "1 %@ = %@ en tu moneda"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "1 %@ = %@ wonia"
+            "value" : "1 %@ = %@ €"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "1 %@ = %@ wons"
+            "value" : "1 %@ = %@ en monnaie locale"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "1 %@ = %@ won"
+            "value" : "1 %@ = %@ rupiah"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "1 %@ = %@ won"
+            "value" : "1 %@ = %@ euro"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "1 %@ = %@ウォン"
+            "value" : "1 %@ = %@円"
           }
         },
         "ko" : {
@@ -4358,67 +4358,67 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "1 %@ = %@ won"
+            "value" : "1 %@ = %@ kr"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "1 %@ = %@ won"
+            "value" : "1 %@ = %@ euro"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "1 %@ = %@ wonów"
+            "value" : "1 %@ = %@ zł"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "1 %@ = %@ wons"
+            "value" : "1 %@ = %@ reais"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "1 %@ = %@ вон"
+            "value" : "1 %@ = %@ в вашей валюте"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "1 %@ = %@ won"
+            "value" : "1 %@ = %@ kr"
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "1 %@ = %@ วอน"
+            "value" : "1 %@ = %@ บาท"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "1 %@ = %@ won"
+            "value" : "1 %@ = %@ TL"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "1 %@ = %@ won"
+            "value" : "1 %@ = %@ đồng"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "1 %@ = %@韩元"
+            "value" : "1 %@ = %@元"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "1 %@ = %@韓元"
+            "value" : "1 %@ = %@元"
           }
         }
       }
@@ -4590,73 +4590,73 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "1 = %@ wonů"
+            "value" : "1 = %@ Kč"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "1 = %@ won"
+            "value" : "1 = %@ kr."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "1 = %@ Won"
+            "value" : "1 = %@ in deiner Währung"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "1 = %@ γουόν"
+            "value" : "1 = %@ €"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "1 = ₩%@"
+            "value" : "1 = %@ in your currency"
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "1 = ₩%@"
+            "value" : "1 = %@ in your currency"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "1 = %@ wones"
+            "value" : "1 = %@ en tu moneda"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "1 = %@ wonia"
+            "value" : "1 = %@ €"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "1 = %@ wons"
+            "value" : "1 = %@ en monnaie locale"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "1 = %@ won"
+            "value" : "1 = %@ rupiah"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "1 = %@ won"
+            "value" : "1 = %@ euro"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "1 = %@ウォン"
+            "value" : "1 = %@円"
           }
         },
         "ko" : {
@@ -4668,67 +4668,67 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "1 = %@ won"
+            "value" : "1 = %@ kr"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "1 = %@ won"
+            "value" : "1 = %@ euro"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "1 = %@ wonów"
+            "value" : "1 = %@ zł"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "1 = %@ wons"
+            "value" : "1 = %@ reais"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "1 = %@ вон"
+            "value" : "1 = %@ в вашей валюте"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "1 = %@ won"
+            "value" : "1 = %@ kr"
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "1 = %@ วอน"
+            "value" : "1 = %@ บาท"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "1 = %@ won"
+            "value" : "1 = %@ TL"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "1 = %@ won"
+            "value" : "1 = %@ đồng"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "1 = %@韩元"
+            "value" : "1 = %@元"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "1 = %@韓元"
+            "value" : "1 = %@元"
           }
         }
       }
@@ -6915,73 +6915,73 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "≈ %@ wonů"
+            "value" : "≈ %@ Kč"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "≈ %@ won"
+            "value" : "≈ %@ kr."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "≈ %@ Won"
+            "value" : "≈ %@ in deiner Währung"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "≈ %@ γουόν"
+            "value" : "≈ %@ €"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "≈ ₩%@"
+            "value" : "≈ %@ in your currency"
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "≈ ₩%@"
+            "value" : "≈ %@ in your currency"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "≈ %@ wones"
+            "value" : "≈ %@ en tu moneda"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "≈ %@ wonia"
+            "value" : "≈ %@ €"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "≈ %@ wons"
+            "value" : "≈ %@ en monnaie locale"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "≈ %@ won"
+            "value" : "≈ %@ rupiah"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "≈ %@ won"
+            "value" : "≈ %@ euro"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "≈ %@ウォン"
+            "value" : "≈ %@円"
           }
         },
         "ko" : {
@@ -6993,67 +6993,67 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "≈ %@ won"
+            "value" : "≈ %@ kr"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "≈ %@ won"
+            "value" : "≈ %@ euro"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "≈ %@ wonów"
+            "value" : "≈ %@ zł"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "≈ %@ wons"
+            "value" : "≈ %@ reais"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "≈ %@ вон"
+            "value" : "≈ %@ в вашей валюте"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "≈ %@ won"
+            "value" : "≈ %@ kr"
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "≈ %@ วอน"
+            "value" : "≈ %@ บาท"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "≈ %@ won"
+            "value" : "≈ %@ TL"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "≈ %@ won"
+            "value" : "≈ %@ đồng"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "≈ %@韩元"
+            "value" : "≈ %@元"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "≈ %@韓元"
+            "value" : "≈ %@元"
           }
         }
       }
@@ -26171,73 +26171,73 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Skutečná cena: %@ wonů"
+            "value" : "Skutečná cena: %@ Kč"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rigtig pris: %@ won"
+            "value" : "Rigtig pris: %@ kr."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Echter Preis: %@ Won"
+            "value" : "Echter Preis: %@ in deiner Währung"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Πραγματική τιμή: %@ γουόν"
+            "value" : "Πραγματική τιμή: %@ €"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Real price: ₩%@"
+            "value" : "Real price: %@ in your currency"
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Real price: ₩%@"
+            "value" : "Real price: %@ in your currency"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Precio real: %@ wones"
+            "value" : "Precio real: %@ en tu moneda"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Todellinen hinta: %@ wonia"
+            "value" : "Todellinen hinta: %@ €"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Prix réel : %@ wons"
+            "value" : "Prix réel : %@ en monnaie locale"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Harga asli: %@ won"
+            "value" : "Harga asli: %@ rupiah"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Prezzo reale: %@ won"
+            "value" : "Prezzo reale: %@ euro"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "実際の価格 %@ウォン"
+            "value" : "実際の価格 %@円"
           }
         },
         "ko" : {
@@ -26249,67 +26249,67 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Faktisk pris: %@ won"
+            "value" : "Faktisk pris: %@ kr"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Echte prijs: %@ won"
+            "value" : "Echte prijs: %@ euro"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Prawdziwa cena: %@ wonów"
+            "value" : "Prawdziwa cena: %@ zł"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Preço real: %@ wons"
+            "value" : "Preço real: %@ reais"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Настоящая цена: %@ вон"
+            "value" : "Настоящая цена: %@ в вашей валюте"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Verkligt pris: %@ won"
+            "value" : "Verkligt pris: %@ kr"
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ราคาจริง %@ วอน"
+            "value" : "ราคาจริง %@ บาท"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Gerçek fiyat: %@ won"
+            "value" : "Gerçek fiyat: %@ TL"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Giá thật: %@ won"
+            "value" : "Giá thật: %@ đồng"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "实际价格 %@韩元"
+            "value" : "实际价格 %@元"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "實際價格 %@韓元"
+            "value" : "實際價格 %@元"
           }
         }
       }
@@ -26326,73 +26326,73 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Skutečná cena (wony)"
+            "value" : "Skutečná cena (Kč)"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rigtig pris (won)"
+            "value" : "Rigtig pris (kr.)"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Echter Preis (Won)"
+            "value" : "Echter Preis (in deiner Währung)"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Πραγματική τιμή (γουόν)"
+            "value" : "Πραγματική τιμή (€)"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Real price (₩)"
+            "value" : "Real price (in your currency)"
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Real price (₩)"
+            "value" : "Real price (in your currency)"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Precio real (wones)"
+            "value" : "Precio real (en tu moneda)"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Todellinen hinta (wonia)"
+            "value" : "Todellinen hinta (€)"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Prix réel (wons)"
+            "value" : "Prix réel (en monnaie locale)"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Harga asli (won)"
+            "value" : "Harga asli (rupiah)"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Prezzo reale (won)"
+            "value" : "Prezzo reale (€)"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "実際の価格（ウォン）"
+            "value" : "実際の価格（円）"
           }
         },
         "ko" : {
@@ -26404,67 +26404,67 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Faktisk pris (won)"
+            "value" : "Faktisk pris (kr)"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Echte prijs (won)"
+            "value" : "Echte prijs (€)"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Prawdziwa cena (wony)"
+            "value" : "Prawdziwa cena (zł)"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Preço real (wons)"
+            "value" : "Preço real (R$)"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Настоящая цена (вон)"
+            "value" : "Настоящая цена (в вашей валюте)"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Verkligt pris (won)"
+            "value" : "Verkligt pris (kr)"
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ราคาจริง (วอน)"
+            "value" : "ราคาจริง (บาท)"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Gerçek fiyat (won)"
+            "value" : "Gerçek fiyat (TL)"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Giá thật (won)"
+            "value" : "Giá thật (đồng)"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "实际价格（韩元）"
+            "value" : "实际价格（元）"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "實際價格（韓元）"
+            "value" : "實際價格（元）"
           }
         }
       }
@@ -26893,7 +26893,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Начало работы с СукСук Карманные"
+            "value" : "Начало работы с приложением «Карманные деньги»"
           }
         },
         "sv" : {
@@ -27048,7 +27048,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Добро пожаловать в СукСук Карманные!"
+            "value" : "Добро пожаловать в «Карманные деньги»!"
           }
         },
         "sv" : {
@@ -31280,79 +31280,79 @@
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "مثلًا: غرض سعره في الواقع 1,000 بعملة بلدك = %@ %@. تُحسب أسعار المتجر بعملة «%@» تلقائيًا وفق سعر الصرف هذا."
+            "value" : "مثلًا: غرض سعره في الواقع 100 بعملة بلدك = %@ %@. تُحسب أسعار المتجر بعملة «%@» تلقائيًا وفق سعر الصرف هذا."
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Např.: věc, která ve skutečnosti stojí 1 000 wonů = %@ %@. Ceny položek v obchůdku v měně %@ se podle tohoto kurzu počítají automaticky."
+            "value" : "Např.: věc, která ve skutečnosti stojí 100 Kč = %@ %@. Ceny položek v obchůdku v měně %@ se podle tohoto kurzu počítají automaticky."
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "F.eks.: en ting, der i virkeligheden koster 1.000 won = %@ %@. Priserne på butikkens varer i %@ beregnes automatisk med denne kurs."
+            "value" : "F.eks.: en ting, der i virkeligheden koster 100 kr. = %@ %@. Priserne på butikkens varer i %@ beregnes automatisk med denne kurs."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Beispiel: Ein Artikel, der in Wirklichkeit 1.000 Won kostet, = %@ %@. Die Preise der Laden-Artikel in %@ werden mit diesem Kurs automatisch berechnet."
+            "value" : "Beispiel: Ein Artikel, der in Wirklichkeit 100 in deiner Währung kostet, = %@ %@. Die Preise der Laden-Artikel in %@ werden mit diesem Kurs automatisch berechnet."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Π.χ.: ένα πράγμα που στην πραγματικότητα κοστίζει 1.000 γουόν = %@ %@. Οι τιμές των προϊόντων του μαγαζιού σε %@ υπολογίζονται αυτόματα με αυτή την ισοτιμία."
+            "value" : "Π.χ.: ένα πράγμα που στην πραγματικότητα κοστίζει 100 € = %@ %@. Οι τιμές των προϊόντων του μαγαζιού σε %@ υπολογίζονται αυτόματα με αυτή την ισοτιμία."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Example: an item that really costs ₩1,000 = %@ %@. Shop prices in %@ are calculated automatically at this rate."
+            "value" : "Example: an item that really costs 100 in your currency = %@ %@. Shop prices in %@ are calculated automatically at this rate."
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Example: an item that really costs ₩1,000 = %@ %@. Shop prices in %@ are calculated automatically at this rate."
+            "value" : "Example: an item that really costs 100 in your currency = %@ %@. Shop prices in %@ are calculated automatically at this rate."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ej.: algo que cuesta 1.000 wones de verdad = %@ %@. Los precios de la tienda en %@ se calculan solos con este tipo de cambio."
+            "value" : "Ej.: algo que cuesta 100 en tu moneda de verdad = %@ %@. Los precios de la tienda en %@ se calculan solos con este tipo de cambio."
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Esim.: tuote, joka oikeasti maksaa 1 000 wonia = %@ %@. Kaupan tuotteiden hinnat valuutassa %@ lasketaan tällä kurssilla automaattisesti."
+            "value" : "Esim.: tuote, joka oikeasti maksaa 100 € = %@ %@. Kaupan tuotteiden hinnat valuutassa %@ lasketaan tällä kurssilla automaattisesti."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ex. : un article qui coûte vraiment 1 000 wons = %@ %@. Les prix de la boutique en %@ sont calculés automatiquement avec ce taux."
+            "value" : "Ex. : un article qui coûte vraiment 100 en monnaie locale = %@ %@. Les prix de la boutique en %@ sont calculés automatiquement avec ce taux."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Contoh: barang yang aslinya 1.000 won = %@ %@. Harga barang di toko dalam %@ dihitung otomatis dengan kurs ini."
+            "value" : "Contoh: barang yang aslinya 1.000 rupiah = %@ %@. Harga barang di toko dalam %@ dihitung otomatis dengan kurs ini."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Es.: un articolo che costa davvero 1.000 won = %@ %@. I prezzi degli articoli del negozio in %@ si calcolano in automatico con questo cambio."
+            "value" : "Es.: un articolo che costa davvero 100 euro = %@ %@. I prezzi degli articoli del negozio in %@ si calcolano in automatico con questo cambio."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "例: 実際に1,000ウォンのもの = %@ %@。おみせの商品の%@での値段は、このレートで自動計算されます。"
+            "value" : "例: 実際に1,000円のもの = %@ %@。おみせの商品の%@での値段は、このレートで自動計算されます。"
           }
         },
         "ko" : {
@@ -31364,67 +31364,67 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "F.eks.: en ting som i virkeligheten koster 1000 won = %@ %@. Butikkprisene i %@ beregnes automatisk med denne kursen."
+            "value" : "F.eks.: en ting som i virkeligheten koster 100 kr = %@ %@. Butikkprisene i %@ beregnes automatisk med denne kursen."
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bijv.: iets wat echt 1.000 won kost = %@ %@. De prijzen van de winkelartikelen in %@ worden met deze koers automatisch berekend."
+            "value" : "Bijv.: iets wat echt 100 euro kost = %@ %@. De prijzen van de winkelartikelen in %@ worden met deze koers automatisch berekend."
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Np.: rzecz, która naprawdę kosztuje 1000 wonów = %@ %@. Ceny artykułów w sklepiku w walucie %@ są liczone automatycznie według tego kursu."
+            "value" : "Np.: rzecz, która naprawdę kosztuje 100 zł = %@ %@. Ceny artykułów w sklepiku w walucie %@ są liczone automatycznie według tego kursu."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ex.: um item que custa de verdade 1.000 wons = %@ %@. Os preços dos itens da loja em %@ são calculados automaticamente com este câmbio."
+            "value" : "Ex.: um item que custa de verdade 100 reais = %@ %@. Os preços dos itens da loja em %@ são calculados automaticamente com este câmbio."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Например: вещь, которая на самом деле стоит 1000 вон = %@ %@. Цены в магазине в валюте «%@» рассчитываются автоматически по этому курсу."
+            "value" : "Например: вещь, которая на самом деле стоит 100 в вашей валюте = %@ %@. Цены в магазине в валюте «%@» рассчитываются автоматически по этому курсу."
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "T.ex. en sak som i verkligheten kostar 1 000 won = %@ %@. Priserna på butikens varor i %@ räknas ut automatiskt med den här kursen."
+            "value" : "T.ex. en sak som i verkligheten kostar 100 kr = %@ %@. Priserna på butikens varor i %@ räknas ut automatiskt med den här kursen."
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "เช่น ของที่ราคาจริง 1,000 วอน = %@ %@ ราคาสินค้าในร้านค้าเป็น %@ จะคำนวณอัตโนมัติด้วยอัตรานี้"
+            "value" : "เช่น ของที่ราคาจริง 100 บาท = %@ %@ ราคาสินค้าในร้านค้าเป็น %@ จะคำนวณอัตโนมัติด้วยอัตรานี้"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Örn.: gerçekte 1.000 won olan bir ürün = %@ %@. Dükkândaki ürünlerin %@ cinsinden fiyatı bu kurla otomatik hesaplanır."
+            "value" : "Örn.: gerçekte 100 TL olan bir ürün = %@ %@. Dükkândaki ürünlerin %@ cinsinden fiyatı bu kurla otomatik hesaplanır."
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ví dụ: món đồ giá thật 1.000 won = %@ %@. Giá món hàng trong cửa hàng tính bằng %@ sẽ được tự động tính theo tỷ giá này."
+            "value" : "Ví dụ: món đồ giá thật 1.000 đồng = %@ %@. Giá món hàng trong cửa hàng tính bằng %@ sẽ được tự động tính theo tỷ giá này."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "例如：实际1,000韩元的东西 = %@ %@。小店商品的%@价格会按这个汇率自动计算。"
+            "value" : "例如：实际100元的东西 = %@ %@。小店商品的%@价格会按这个汇率自动计算。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "例如：實際1,000韓元的東西 = %@ %@。小店商品的%@價格會依這個匯率自動計算。"
+            "value" : "例如：實際100元的東西 = %@ %@。小店商品的%@價格會依這個匯率自動計算。"
           }
         }
       }
@@ -36246,73 +36246,73 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "wonů"
+            "value" : "Kč"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "won"
+            "value" : "kr."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Won"
+            "value" : "in deiner Währung"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "γουόν"
+            "value" : "€"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "KRW"
+            "value" : "in your currency"
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "KRW"
+            "value" : "in your currency"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "wones"
+            "value" : "en tu moneda"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "wonia"
+            "value" : "€"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "wons"
+            "value" : "en monnaie locale"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "won"
+            "value" : "rupiah"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "won"
+            "value" : "euro"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ウォン"
+            "value" : "円"
           }
         },
         "ko" : {
@@ -36324,67 +36324,67 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "won"
+            "value" : "kr"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "won"
+            "value" : "euro"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "wonów"
+            "value" : "zł"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "wons"
+            "value" : "reais"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "вон"
+            "value" : "в вашей валюте"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "won"
+            "value" : "kr"
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "วอน"
+            "value" : "บาท"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "won"
+            "value" : "TL"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "won"
+            "value" : "đồng"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "韩元"
+            "value" : "元"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "韓元"
+            "value" : "元"
           }
         }
       }
@@ -51236,73 +51236,73 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Celkový majetek · asi %@ wonů ve skutečných penězích"
+            "value" : "Celkový majetek · asi %@ Kč ve skutečných penězích"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Samlet formue · ca. %@ won i rigtige penge"
+            "value" : "Samlet formue · ca. %@ kr. i rigtige penge"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Gesamtvermögen · etwa %@ Won in echtem Geld"
+            "value" : "Gesamtvermögen · etwa %@ in deiner Währung in echtem Geld"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Συνολική περιουσία · περίπου %@ γουόν σε πραγματικά χρήματα"
+            "value" : "Συνολική περιουσία · περίπου %@ € σε πραγματικά χρήματα"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Total assets · about ₩%@ in real money"
+            "value" : "Total assets · about %@ in real money"
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Total assets · about ₩%@ in real money"
+            "value" : "Total assets · about %@ in real money"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Patrimonio total · unos %@ wones en dinero real"
+            "value" : "Patrimonio total · unos %@ en tu moneda en dinero real"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kokonaisvarallisuus · noin %@ wonia oikeana rahana"
+            "value" : "Kokonaisvarallisuus · noin %@ € oikeana rahana"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Patrimoine total · environ %@ wons en vraie monnaie"
+            "value" : "Patrimoine total · environ %@ en monnaie locale en vraie monnaie"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Total aset · sekitar %@ won uang asli"
+            "value" : "Total aset · sekitar %@ rupiah uang asli"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Patrimonio totale · circa %@ won in denaro reale"
+            "value" : "Patrimonio totale · circa %@ euro in denaro reale"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "総資産 · 実際のお金で約%@ウォン"
+            "value" : "総資産 · 実際のお金で約%@円"
           }
         },
         "ko" : {
@@ -51314,67 +51314,67 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Total formue · ca. %@ won i ekte penger"
+            "value" : "Total formue · ca. %@ kr i ekte penger"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Totaal vermogen · ongeveer %@ won in echt geld"
+            "value" : "Totaal vermogen · ongeveer %@ euro in echt geld"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Majątek ogółem · około %@ wonów w prawdziwych pieniądzach"
+            "value" : "Majątek ogółem · około %@ zł w prawdziwych pieniądzach"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Patrimônio total · cerca de %@ wons em dinheiro real"
+            "value" : "Patrimônio total · cerca de %@ reais em dinheiro real"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Всего активов · около %@ вон в реальных деньгах"
+            "value" : "Всего активов · около %@ в вашей валюте в реальных деньгах"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Total förmögenhet · cirka %@ won i riktiga pengar"
+            "value" : "Total förmögenhet · cirka %@ kr i riktiga pengar"
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "สินทรัพย์รวม · คิดเป็นเงินจริงประมาณ %@ วอน"
+            "value" : "สินทรัพย์รวม · คิดเป็นเงินจริงประมาณ %@ บาท"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Toplam varlık · gerçek parayla yaklaşık %@ won"
+            "value" : "Toplam varlık · gerçek parayla yaklaşık %@ TL"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tổng tài sản · khoảng %@ won tiền thật"
+            "value" : "Tổng tài sản · khoảng %@ đồng tiền thật"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "总资产 · 约合真实货币%@韩元"
+            "value" : "总资产 · 约合真实货币%@元"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "總資產 · 約等於真實金額%@韓元"
+            "value" : "總資產 · 約等於真實金額%@元"
           }
         }
       }
@@ -57436,73 +57436,73 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Automaticky se počítá podle kurzu 1 %@ = %@ wonů."
+            "value" : "Automaticky se počítá podle kurzu 1 %@ = %@ Kč."
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Beregnes automatisk ud fra 1 %@ = %@ won."
+            "value" : "Beregnes automatisk ud fra 1 %@ = %@ kr."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Wird automatisch mit 1 %@ = %@ Won berechnet."
+            "value" : "Wird automatisch mit 1 %@ = %@ in deiner Währung berechnet."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Υπολογίζεται αυτόματα με 1 %@ = %@ γουόν."
+            "value" : "Υπολογίζεται αυτόματα με 1 %@ = %@ €."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Calculated automatically at 1 %@ = ₩%@."
+            "value" : "Calculated automatically at 1 %@ = %@ in your currency."
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Calculated automatically at 1 %@ = ₩%@."
+            "value" : "Calculated automatically at 1 %@ = %@ in your currency."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Se calcula automáticamente con 1 %@ = %@ wones."
+            "value" : "Se calcula automáticamente con 1 %@ = %@ en tu moneda."
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Lasketaan automaattisesti kurssilla 1 %@ = %@ wonia."
+            "value" : "Lasketaan automaattisesti kurssilla 1 %@ = %@ €."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Calculé automatiquement avec 1 %@ = %@ wons."
+            "value" : "Calculé automatiquement avec 1 %@ = %@ en monnaie locale."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dihitung otomatis dengan kurs 1 %@ = %@ won."
+            "value" : "Dihitung otomatis dengan kurs 1 %@ = %@ rupiah."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Calcolato in automatico con 1 %@ = %@ won."
+            "value" : "Calcolato in automatico con 1 %@ = %@ euro."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "為替レート 1 %@ = %@ウォンで自動計算されます。"
+            "value" : "為替レート 1 %@ = %@円で自動計算されます。"
           }
         },
         "ko" : {
@@ -57514,67 +57514,67 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Beregnes automatisk med 1 %@ = %@ won."
+            "value" : "Beregnes automatisk med 1 %@ = %@ kr."
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Wordt automatisch berekend met 1 %@ = %@ won."
+            "value" : "Wordt automatisch berekend met 1 %@ = %@ euro."
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Liczone automatycznie według kursu 1 %@ = %@ wonów."
+            "value" : "Liczone automatycznie według kursu 1 %@ = %@ zł."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Calculado automaticamente com 1 %@ = %@ wons."
+            "value" : "Calculado automaticamente com 1 %@ = %@ reais."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Рассчитывается автоматически по курсу 1 %@ = %@ вон."
+            "value" : "Рассчитывается автоматически по курсу 1 %@ = %@ в вашей валюте."
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Räknas ut automatiskt enligt 1 %@ = %@ won."
+            "value" : "Räknas ut automatiskt enligt 1 %@ = %@ kr."
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "คำนวณอัตโนมัติที่ 1 %@ = %@ วอน"
+            "value" : "คำนวณอัตโนมัติที่ 1 %@ = %@ บาท"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "1 %@ = %@ won kuruyla otomatik hesaplanır."
+            "value" : "1 %@ = %@ TL kuruyla otomatik hesaplanır."
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tự động tính theo tỷ giá 1 %@ = %@ won."
+            "value" : "Tự động tính theo tỷ giá 1 %@ = %@ đồng."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "按汇率 1 %@ = %@韩元 自动计算。"
+            "value" : "按汇率 1 %@ = %@元 自动计算。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "依匯率 1 %@ = %@韓元 自動計算。"
+            "value" : "依匯率 1 %@ = %@元 自動計算。"
           }
         }
       }
@@ -58003,7 +58003,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "🌱 %@, приглашаем вас в СукСук Карманные!\n\nДавайте вместе пользоваться домашней валютой «%@»:\n• Копите карманные деньги и платите ими 💸\n• Если копить, каждую неделю начисляется %@%% 🏦\n• Узнавайте об экономике на примере инвестиций 📈\n\nОткройте приложение СукСук Карманные на устройстве с той же учётной записью iCloud, что и у родителей, — и вы сразу сможете присоединиться!"
+            "value" : "🌱 %@, приглашаем вас в «Карманные деньги»!\n\nДавайте вместе пользоваться домашней валютой «%@»:\n• Копите карманные деньги и платите ими 💸\n• Если копить, каждую неделю начисляется %@%% 🏦\n• Узнавайте об экономике на примере инвестиций 📈\n\nОткройте приложение «Карманные деньги» на устройстве с той же учётной записью iCloud, что и у родителей, — и вы сразу сможете присоединиться!"
           }
         },
         "sv" : {
@@ -67890,7 +67890,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "СукСук Карманные Plus"
+            "value" : "Карманные деньги Plus"
           }
         },
         "sv" : {
@@ -68038,7 +68038,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "СукСук Карманные Pro"
+            "value" : "Карманные деньги Pro"
           }
         },
         "sv" : {
@@ -68186,7 +68186,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "СукСук Карманные Plus · Pro"
+            "value" : "Карманные деньги Plus · Pro"
           }
         },
         "sv" : {

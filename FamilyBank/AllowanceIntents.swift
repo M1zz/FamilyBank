@@ -151,13 +151,13 @@ struct FamilyBankShortcuts: AppShortcutsProvider {
     static var appShortcuts: [AppShortcut] {
         AppShortcut(
             intent: GiveAllowanceIntent(),
-            phrases: ["Give \(\.$child) allowance in \(.applicationName)", "Give allowance in \(.applicationName)"],
+            phrases: ["Hand out allowance in \(.applicationName)", "Give \(\.$child) allowance in \(.applicationName)", "Give allowance in \(.applicationName)"],
             shortTitle: "Give Allowance",
             systemImageName: "wonsign.circle"
         )
         AppShortcut(
             intent: ChildBalanceIntent(),
-            phrases: ["\(\.$child) balance in \(.applicationName)", "Check balance in \(.applicationName)"],
+            phrases: ["What’s the balance in \(.applicationName)", "\(\.$child) balance in \(.applicationName)", "Check balance in \(.applicationName)"],
             shortTitle: "Check Balance",
             systemImageName: "banknote"
         )

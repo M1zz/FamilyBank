@@ -51,6 +51,12 @@ struct ParentDashboardView: View {
     @State private var managingSubscription = false
     @State private var showGiftSupport = false
 
+    /// 환율 예시에 쓰는 실제 가격 — 번역 문장에 적힌 숫자와 같아야 한다(한 · 일 · 인니 · 베트남어는 1,000, 나머지는 100).
+    private var exampleAmount: Int {
+        let language = Bundle.main.preferredLocalizations.first ?? "en"
+        return ["ko", "ja", "id", "vi"].contains(language) ? 1000 : 100
+    }
+
     var body: some View {
         Form {
             // 요금제 · 구독 관리. 설정 화면에서 Pro 묶음은 언제나 맨 위다.
@@ -205,7 +211,7 @@ struct ParentDashboardView: View {
                         .accessibilityLabel(Text("환율"))
                         Text("원")
                     }
-                    Text("예: 실제 1,000원짜리 물건 = \(settings.coinPrice(forWon: 1000).comma) \(settings.currencyName). 가게 물품의 \(settings.currencyName) 가격이 이 환율로 자동 계산돼요.")
+                    Text("예: 실제 1,000원짜리 물건 = \(settings.coinPrice(forWon: exampleAmount).comma) \(settings.currencyName). 가게 물품의 \(settings.currencyName) 가격이 이 환율로 자동 계산돼요.")
                         .font(.caption)
                         .foregroundStyle(.secondary)
                 }
