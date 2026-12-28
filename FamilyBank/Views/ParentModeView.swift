@@ -46,6 +46,8 @@ struct ParentDashboardView: View {
     /// 잠긴 자리를 눌렀을 때 띄울 페이월 (그 기능의 칸을 앞에).
     @State private var paywallFeature: ProFeature?
     @State private var showPlans = false
+    /// 첫 이자 카드에서 연 요금제 (→ FirstInterestNudge).
+    @State private var showInterestPlans = false
     @State private var showLifetimePlans = false
     @State private var showGraduation = false
     @State private var managingSubscription = false
@@ -72,7 +74,7 @@ struct ParentDashboardView: View {
             }
 
             // 첫 이자가 붙은 주에 한 번, 닫기 쉬운 작은 카드로.
-            FirstInterestNudge { showPlans = true }
+            FirstInterestNudge { showInterestPlans = true }
 
             // 구성원 관리
             Section("👨‍👩‍👧‍👦 가족 구성원") {
@@ -324,6 +326,10 @@ struct ParentDashboardView: View {
         .leeoSaleBanner { showPlans = true }
         .sheet(isPresented: $showPlans) {
             PaywallView()
+        }
+        // 첫 이자 카드에서 들어온 길. 그 순간에 맞는 저축 목표(Pro)를 앞세우고, 통계에 따로 남긴다.
+        .sheet(isPresented: $showInterestPlans) {
+            PaywallView(highlight: .savingsGoal, reason: "firstInterest")
         }
         .sheet(isPresented: $showLifetimePlans) {
             PaywallView(term: .lifetime)

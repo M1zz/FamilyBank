@@ -61,6 +61,10 @@ https://m1zz.github.io/FamilyBank/
 
 iCloud 동기화
 같은 iCloud 계정으로 로그인한 기기끼리 가족의 장부가 맞춰집니다.
+Plus · Pro
+자녀 2명, 우리집 가게 물품 10개까지는 용돈 주기, 결제, 저축 이자, 투자 체험, 배우기를 무료로 씁니다.
+Plus: 자녀 수 제한 없음 · 우리집 가게 물품 무제한 · 투자 상품 직접 만들기
+Pro: Plus의 모든 것 · 용돈 자동 지급 · 저축 목표 · 바코드 결제 · 물가 상승 체험 · iCloud 기기 간 동기화
 
 구독 안내
 쑥쑥용돈 Plus와 Pro 구독은 자동 갱신 구독입니다. 갱신일 24시간 전까지 해지하지 않으면 Apple 계정으로 자동 결제되며, 설정의 구독 관리에서 언제든 해지할 수 있습니다.
@@ -128,6 +132,10 @@ Turn your child's phone into a screen made just for them. They only see their ow
 
 iCloud sync
 Devices signed in to the same iCloud account keep the family ledger in sync.
+Plus · Pro
+Free covers up to 2 kids and 10 Family Shop items, with allowance, payments, savings interest, the investing game and lessons.
+Plus: Unlimited kids · Unlimited Family Shop items · Create your own investments
+Pro: Everything in Plus · Automatic allowance · Savings goal · Barcode payments · Rising prices, hands-on · iCloud sync across devices
 
 Subscriptions
 SukSuk Allowance Plus and Pro are auto-renewing subscriptions. Payment is charged to your Apple Account, and the subscription renews unless canceled at least 24 hours before the period ends. Manage or cancel anytime in Settings.
@@ -195,6 +203,10 @@ Turn your child's phone into a screen made just for them. They only see their ow
 
 iCloud sync
 Devices signed in to the same iCloud account keep the family ledger in sync.
+Plus · Pro
+Free covers up to 2 kids and 10 Family Shop items, with pocket money, payments, savings interest, the investing game and lessons.
+Plus: Unlimited children · Unlimited Family Shop items · Create your own investments
+Pro: Everything in Plus · Automatic pocket money · Savings goal · Barcode payments · Rising prices, hands-on · iCloud sync across devices
 
 Subscriptions
 SukSuk Pocket Money Plus and Pro are auto-renewing subscriptions. Payment is charged to your Apple Account, and the subscription renews unless cancelled at least 24 hours before the period ends. Manage or cancel anytime in Settings.
@@ -262,6 +274,10 @@ https://m1zz.github.io/FamilyBank/ja/
 
 iCloud同期
 同じiCloudアカウントでログインした端末どうしで、家族の帳簿がそろいます。
+Plus · Pro
+子ども2人、おみせの商品10個までは、おこづかい、支払い、貯金の利息、投資体験、学習を無料で使えます。
+Plus: 子どもの人数は無制限、わが家のおみせの商品は無制限、投資商品を自分でつくる
+Pro: Plusのすべて、おこづかいの自動支給、貯金の目標、バーコード支払い、物価上昇を体験、iCloudで端末間を同期
 
 サブスクリプションについて
 スクスクお小遣いのPlusとProは自動更新のサブスクリプションです。期間終了の24時間前までに解約しない限り、Apple Accountに自動で請求されます。設定のサブスクリプション管理からいつでも解約できます。
@@ -329,6 +345,10 @@ https://m1zz.github.io/FamilyBank/zh-Hans/
 
 iCloud同步
 用同一个iCloud账户登录的设备之间，家庭账本会保持一致。
+Plus · Pro
+免费版可添加 2 个孩子和 10 件小店商品，发零花钱、支付、储蓄利息、投资体验和学习都能用。
+Plus: 孩子人数不限、我们家的小店商品不限、自己创建投资产品
+Pro: Plus 的全部功能、自动发放零花钱、储蓄目标、扫码支付、体验物价上涨、iCloud 跨设备同步
 
 订阅说明
 茁壮零花钱 Plus 和 Pro 均为自动续期订阅。费用从你的 Apple 账户扣除，除非在当期结束前至少 24 小时取消，否则将自动续期。可随时在“设置”中管理或取消。
@@ -396,6 +416,10 @@ https://m1zz.github.io/FamilyBank/zh-Hant/
 
 iCloud同步
 用同一個iCloud帳戶登入的裝置之間，家庭帳本會保持一致。
+Plus · Pro
+免費版可加入 2 個孩子和 10 件小店商品，發零用錢、支付、儲蓄利息、投資體驗和學習都能用。
+Plus: 孩子人數不限、我們家的小店商品數量不限、自己建立投資商品
+Pro: Plus 的全部功能、自動發放零用錢、儲蓄目標、掃碼付款、體驗物價上漲、iCloud 跨裝置同步
 
 訂閱說明
 茁壯零用錢 Plus 與 Pro 皆為自動續訂訂閱。費用會從你的 Apple 帳號扣款，除非在當期結束前至少 24 小時取消，否則將自動續訂。可隨時在「設定」中管理或取消。
@@ -463,6 +487,10 @@ Convierte el teléfono de tu hijo en una pantalla solo para él. Solo ve su mone
 
 Sincronización con iCloud
 Los dispositivos con la misma cuenta de iCloud mantienen sincronizado el libro de cuentas de la familia.
+Plus · Pro
+Gratis: hasta 2 hijos y 10 artículos en la tienda de casa, con paga, pagos, intereses de ahorro, juego de inversión y lecciones.
+Plus: Hijos ilimitados · Artículos ilimitados en la tienda de casa · Crea tus propios productos de inversión
+Pro: Todo lo de Plus · Paga automática · Meta de ahorro · Pago con código de barras · Experimentar la subida de precios · Sincronización entre dispositivos con iCloud
 
 Suscripciones
 SukSuk Paga Plus y Pro son suscripciones de renovación automática. El cargo se realiza en tu cuenta de Apple y la suscripción se renueva salvo que la canceles al menos 24 horas antes de que termine el periodo. Puedes gestionarla o cancelarla cuando quieras en Ajustes.
@@ -530,6 +558,10 @@ Verwandle das Handy deines Kindes in eine Ansicht nur für dieses Kind. Es sieht
 
 iCloud-Synchronisierung
 Geräte mit derselben iCloud-Anmeldung halten das Familien-Kassenbuch auf dem gleichen Stand.
+Plus · Pro
+Kostenlos: bis zu 2 Kinder und 10 Artikel im Familienladen, mit Taschengeld, Bezahlen, Sparzinsen, Anlagespiel und Lektionen.
+Plus: Beliebig viele Kinder · Beliebig viele Artikel im Familienladen · Eigene Geldanlagen erstellen
+Pro: Alles aus Plus · Automatisches Taschengeld · Sparziel · Bezahlen per Barcode · Steigende Preise erleben · iCloud-Sync zwischen Geräten
 
 Abonnements
 SukSuk Taschengeld Plus und Pro sind Abos mit automatischer Verlängerung. Die Zahlung erfolgt über deinen Apple Account. Das Abo verlängert sich, sofern du nicht mindestens 24 Stunden vor Ablauf des Zeitraums kündigst. Verwalten oder kündigen kannst du es jederzeit in den Einstellungen.
@@ -597,6 +629,10 @@ Transformez le téléphone de votre enfant en écran rien que pour lui. Il ne vo
 
 Synchronisation iCloud
 Les appareils connectés au même compte iCloud gardent le registre de la famille à jour.
+Plus · Pro
+Gratuit : jusqu’à 2 enfants et 10 articles dans la boutique de la maison, avec argent de poche, paiements, intérêts d’épargne, jeu d’investissement et leçons.
+Plus: Enfants illimités · Articles illimités dans la boutique de la maison · Créer tes propres produits de placement
+Pro: Tout ce qu’offre Plus · Argent de poche automatique · Objectif d’épargne · Paiement par code-barres · La hausse des prix en pratique · Synchro iCloud entre appareils
 
 Abonnements
 SukSuk Argent de poche Plus et Pro sont des abonnements à renouvellement automatique. Le paiement est débité sur votre compte Apple, et l’abonnement se renouvelle sauf résiliation au moins 24 heures avant la fin de la période. Gérez-le ou résiliez-le à tout moment dans Réglages.
@@ -664,6 +700,10 @@ Trasforma il telefono di tuo figlio in una schermata solo sua. Vede soltanto il 
 
 Sincronizzazione iCloud
 I dispositivi con lo stesso account iCloud tengono allineato il registro della famiglia.
+Plus · Pro
+Gratis: fino a 2 figli e 10 articoli nel negozio di casa, con paghetta, pagamenti, interessi sul risparmio, gioco degli investimenti e lezioni.
+Plus: Figli illimitati · Articoli illimitati nel negozio di casa · Crea i tuoi prodotti di investimento
+Pro: Tutto di Plus · Paghetta automatica · Obiettivo di risparmio · Pagamento con codice a barre · Prova l’aumento dei prezzi · Sincronizzazione iCloud tra dispositivi
 
 Abbonamenti
 SukSuk Paghetta Plus e Pro sono abbonamenti a rinnovo automatico. Il pagamento viene addebitato sul tuo Apple Account e l’abbonamento si rinnova se non lo disdici almeno 24 ore prima della scadenza. Puoi gestirlo o disdirlo in qualsiasi momento in Impostazioni.
@@ -731,6 +771,10 @@ Transforme o celular do seu filho numa tela só dele. Ele vê apenas a própria 
 
 Sincronização com o iCloud
 Aparelhos com a mesma conta do iCloud mantêm o registro da família sempre igual.
+Plus · Pro
+Grátis: até 2 filhos e 10 itens na loja da família, com mesada, pagamentos, juros da poupança, jogo de investimentos e lições.
+Plus: Filhos ilimitados · Itens ilimitados na loja da família · Crie seus próprios produtos de investimento
+Pro: Tudo do Plus · Mesada automática · Meta de poupança · Pagamento com código de barras · Alta dos preços na prática · Sincronização entre aparelhos pelo iCloud
 
 Assinaturas
 SukSuk Mesada Plus e Pro são assinaturas com renovação automática. A cobrança é feita na sua Conta Apple e a assinatura é renovada, a menos que você cancele pelo menos 24 horas antes do fim do período. Gerencie ou cancele quando quiser em Ajustes.
@@ -798,6 +842,10 @@ https://m1zz.github.io/FamilyBank/ru/
 
 Синхронизация iCloud
 Устройства с одной и той же учётной записью iCloud хранят семейный журнал в одном и том же виде.
+Plus · Pro
+Бесплатно: до 2 детей и 10 товаров в домашнем магазине, карманные деньги, оплата, проценты по накоплениям, игра в инвестиции и уроки.
+Plus: Сколько угодно детей · Сколько угодно товаров в домашнем магазине · Свои инвестиционные продукты
+Pro: Всё из Plus · Автовыдача карманных денег · Цель накоплений · Оплата по штрихкоду · Рост цен на практике · Синхронизация устройств через iCloud
 
 Подписки
 Карманные деньги Plus и Pro — подписки с автопродлением. Оплата списывается с вашего Apple Account, а подписка продлевается, если не отменить её минимум за 24 часа до конца периода. Управлять подпиской и отменить её можно в Настройках.
@@ -865,6 +913,10 @@ https://m1zz.github.io/FamilyBank/th/
 
 ซิงก์ iCloud
 เครื่องที่ล็อกอิน iCloud บัญชีเดียวกันจะมีสมุดบัญชีครอบครัวตรงกัน
+Plus · Pro
+ใช้ฟรีได้สำหรับลูก 2 คนและสินค้าในร้านค้าของบ้านเรา 10 รายการ พร้อมการให้ค่าขนม การจ่ายเงิน ดอกเบี้ยเงินออม การลองลงทุน และบทเรียน
+Plus: เพิ่มลูกได้ไม่จำกัด · สินค้าในร้านค้าของบ้านเราไม่จำกัด · สร้างผลิตภัณฑ์ลงทุนเอง
+Pro: ทุกอย่างใน Plus · ให้ค่าขนมอัตโนมัติ · เป้าหมายการออม · จ่ายด้วยบาร์โค้ด · ทดลองเงินเฟ้อ · ซิงค์ข้ามอุปกรณ์ด้วย iCloud
 
 การสมัครสมาชิก
 ซุกซุก ค่าขนม Plus และ Pro เป็นการสมัครสมาชิกที่ต่ออายุอัตโนมัติ ระบบจะเรียกเก็บเงินจากบัญชี Apple ของคุณและต่ออายุเว้นแต่จะยกเลิกอย่างน้อย 24 ชั่วโมงก่อนสิ้นสุดรอบ จัดการหรือยกเลิกได้ทุกเมื่อในการตั้งค่า
@@ -932,6 +984,10 @@ Biến điện thoại của con thành màn hình riêng của con. Con chỉ t
 
 Đồng bộ iCloud
 Các thiết bị đăng nhập cùng tài khoản iCloud sẽ giữ sổ cái gia đình luôn khớp nhau.
+Plus · Pro
+Miễn phí: tối đa 2 con và 10 món trong cửa hàng nhà mình, gồm phát tiền tiêu vặt, thanh toán, lãi tiết kiệm, trò chơi đầu tư và bài học.
+Plus: Không giới hạn số con · Không giới hạn món trong cửa hàng nhà mình · Tự tạo sản phẩm đầu tư
+Pro: Mọi thứ của Plus · Tự động phát tiền tiêu vặt · Mục tiêu tiết kiệm · Thanh toán bằng mã vạch · Trải nghiệm giá cả tăng · Đồng bộ giữa các thiết bị qua iCloud
 
 Gói đăng ký
 SukSuk Tiền Tiêu Vặt Plus và Pro là các gói đăng ký tự động gia hạn. Phí được tính vào Tài khoản Apple của bạn và tự gia hạn trừ khi bạn hủy ít nhất 24 giờ trước khi kỳ hạn kết thúc. Bạn có thể quản lý hoặc hủy bất cứ lúc nào trong Cài đặt.
@@ -999,6 +1055,10 @@ Proměňte telefon dítěte v obrazovku jen pro něj. Vidí jen svou peněženku
 
 Synchronizace iCloud
 Zařízení přihlášená ke stejnému účtu iCloud mají rodinnou knihu stále shodnou.
+Plus · Pro
+Zdarma: až 2 děti a 10 položek v domácím obchůdku, kapesné, placení, úroky ze spoření, investiční hra a lekce.
+Plus: Neomezený počet dětí · Neomezený počet položek v domácím obchůdku · Vlastní investiční produkty
+Pro: Vše z Plus · Automatické kapesné · Cíl spoření · Platba čárovým kódem · Zažijte růst cen · Synchronizace přes iCloud mezi zařízeními
 
 Předplatné
 SukSuk Kapesné Plus a Pro jsou automaticky obnovovaná předplatná. Platba se strhává z vašeho účtu Apple a předplatné se obnoví, pokud ho nezrušíte alespoň 24 hodin před koncem období. Spravovat nebo zrušit ho můžete kdykoli v Nastavení.
@@ -1066,6 +1126,10 @@ Gør dit barns telefon til en skærm kun til barnet. Barnet ser kun sin egen pun
 
 iCloud-synkronisering
 Enheder, der er logget ind med den samme iCloud-konto, holder familiens bog ens.
+Plus · Pro
+Gratis: op til 2 børn og 10 varer i familiebutikken, med lommepenge, betaling, opsparingsrenter, investeringsleg og lektioner.
+Plus: Ubegrænset antal børn · Ubegrænset antal varer i familiebutikken · Lav dine egne investeringsprodukter
+Pro: Alt fra Plus · Automatiske lommepenge · Opsparingsmål · Betaling med stregkode · Oplev stigende priser · iCloud-synkronisering mellem enheder
 
 Abonnementer
 SukSuk Lommepenge Plus og Pro er abonnementer, der fornyes automatisk. Betalingen trækkes på din Apple-konto, og abonnementet fornyes, medmindre du opsiger det mindst 24 timer før perioden slutter. Administrer eller opsig når som helst i Indstillinger.
@@ -1133,6 +1197,10 @@ SukSuk Χαρτζιλίκι: Οικογένεια
 
 Συγχρονισμός iCloud
 Οι συσκευές με τον ίδιο λογαριασμό iCloud κρατούν το οικογενειακό καθολικό ίδιο.
+Plus · Pro
+Δωρεάν: έως 2 παιδιά και 10 προϊόντα στο οικογενειακό μαγαζί, με χαρτζιλίκι, πληρωμές, τόκους αποταμίευσης, παιχνίδι επενδύσεων και μαθήματα.
+Plus: Απεριόριστα παιδιά · Απεριόριστα προϊόντα στο οικογενειακό μαγαζί · Δημιούργησε δικά σου επενδυτικά προϊόντα
+Pro: Όλα του Plus · Αυτόματο χαρτζιλίκι · Στόχος αποταμίευσης · Πληρωμή με γραμμωτό κώδικα · Βίωσε την άνοδο των τιμών · Συγχρονισμός συσκευών μέσω iCloud
 
 Συνδρομές
 Οι συνδρομές SukSuk Χαρτζιλίκι Plus και Pro ανανεώνονται αυτόματα. Η χρέωση γίνεται στον λογαριασμό Apple σου και η συνδρομή ανανεώνεται, εκτός αν την ακυρώσεις τουλάχιστον 24 ώρες πριν λήξει η περίοδος. Μπορείς να τη διαχειριστείς ή να την ακυρώσεις οποτεδήποτε από τις Ρυθμίσεις.
@@ -1200,6 +1268,10 @@ Muuta lapsen puhelin vain hänelle tarkoitetuksi näkymäksi. Hän näkee vain o
 
 iCloud-synkronointi
 Laitteet, joilla on sama iCloud-tili, pitävät perheen kirjanpidon samana.
+Plus · Pro
+Ilmaiseksi: enintään 2 lasta ja 10 tuotetta kotikaupassa sekä viikkoraha, maksaminen, säästökorko, sijoituspeli ja oppitunnit.
+Plus: Rajaton määrä lapsia · Rajaton määrä tuotteita kotikaupassa · Luo omat sijoitustuotteet
+Pro: Kaikki Plusin ominaisuudet · Automaattinen viikkoraha · Säästötavoite · Viivakoodimaksu · Koe hintojen nousu · iCloud-synkronointi laitteiden välillä
 
 Tilaukset
 SukSuk Viikkoraha Plus ja Pro ovat automaattisesti uusiutuvia tilauksia. Maksu veloitetaan Apple-tililtäsi, ja tilaus uusiutuu, ellei sitä peruta vähintään 24 tuntia ennen jakson päättymistä. Hallitse tai peru tilaus milloin tahansa Asetuksissa.
@@ -1267,6 +1339,10 @@ Ubah ponsel anak menjadi layar khusus untuknya. Ia hanya melihat dompet, investa
 
 Sinkronisasi iCloud
 Perangkat dengan akun iCloud yang sama menjaga buku kas keluarga tetap sama.
+Plus · Pro
+Gratis: hingga 2 anak dan 10 barang di toko keluarga, dengan uang saku, pembayaran, bunga tabungan, permainan investasi, dan pelajaran.
+Plus: Jumlah anak tanpa batas · Barang toko keluarga tanpa batas · Buat produk investasi sendiri
+Pro: Semua fitur Plus · Uang saku otomatis · Target tabungan · Pembayaran barcode · Eksperimen kenaikan harga · Sinkronisasi iCloud antarperangkat
 
 Langganan
 SukSuk Uang Saku Plus dan Pro adalah langganan yang diperpanjang otomatis. Pembayaran ditagihkan ke Akun Apple Anda dan langganan diperpanjang kecuali dibatalkan paling lambat 24 jam sebelum periode berakhir. Kelola atau batalkan kapan saja di Pengaturan.
@@ -1334,6 +1410,10 @@ Gjør barnets telefon til en skjerm bare for barnet. Barnet ser bare sin egen lo
 
 iCloud-synkronisering
 Enheter som er logget på med samme iCloud-konto, holder familiens bok lik.
+Plus · Pro
+Gratis: opptil 2 barn og 10 varer i familiebutikken, med lommepenger, betaling, sparerenter, investeringslek og leksjoner.
+Plus: Ubegrenset antall barn · Ubegrenset antall varer i familiebutikken · Lag egne investeringsprodukter
+Pro: Alt fra Plus · Automatiske lommepenger · Sparemål · Betaling med strekkode · Opplev stigende priser · iCloud-synkronisering mellom enheter
 
 Abonnementer
 SukSuk Lommepenger Plus og Pro er abonnementer som fornyes automatisk. Betalingen belastes Apple-kontoen din, og abonnementet fornyes med mindre du sier det opp minst 24 timer før perioden er over. Administrer eller si opp når som helst i Innstillinger.
@@ -1401,6 +1481,10 @@ Maak van de telefoon van je kind een scherm alleen voor hem of haar. Het kind zi
 
 iCloud-synchronisatie
 Toestellen die met hetzelfde iCloud-account zijn ingelogd, houden het gezinsgrootboek gelijk.
+Plus · Pro
+Gratis: tot 2 kinderen en 10 artikelen in de familiewinkel, met zakgeld, betalen, spaarrente, het beleggingsspel en lessen.
+Plus: Onbeperkt aantal kinderen · Onbeperkt artikelen in de familiewinkel · Maak je eigen beleggingsproducten
+Pro: Alles uit Plus · Automatisch zakgeld · Spaardoel · Betalen met streepjescode · Stijgende prijzen ervaren · iCloud-synchronisatie tussen apparaten
 
 Abonnementen
 SukSuk Zakgeld Plus en Pro zijn automatisch verlengende abonnementen. De betaling loopt via je Apple Account en het abonnement wordt verlengd tenzij je minstens 24 uur voor het einde van de periode opzegt. Beheer of zeg op wanneer je wilt in Instellingen.
@@ -1468,6 +1552,10 @@ Zamień telefon dziecka w ekran tylko dla niego. Widzi ono tylko swój portfel, 
 
 Synchronizacja iCloud
 Urządzenia zalogowane na to samo konto iCloud mają taką samą rodzinną księgę.
+Plus · Pro
+Za darmo: do 2 dzieci i 10 artykułów w domowym sklepiku, kieszonkowe, płatności, odsetki od oszczędności, gra w inwestowanie i lekcje.
+Plus: Nieograniczona liczba dzieci · Nieograniczona liczba artykułów w domowym sklepiku · Twórz własne produkty inwestycyjne
+Pro: Wszystko z Plus · Automatyczne kieszonkowe · Cel oszczędzania · Płatność kodem kreskowym · Poczuj wzrost cen · Synchronizacja iCloud między urządzeniami
 
 Subskrypcje
 SukSuk Kieszonkowe Plus i Pro to subskrypcje odnawiane automatycznie. Opłata jest pobierana z Twojego konta Apple, a subskrypcja odnawia się, jeśli nie anulujesz jej co najmniej 24 godziny przed końcem okresu. Zarządzaj nią lub anuluj ją w dowolnej chwili w Ustawieniach.
@@ -1535,6 +1623,10 @@ Gör barnets telefon till en skärm bara för barnet. Barnet ser bara sin egen p
 
 iCloud-synkronisering
 Enheter som är inloggade med samma iCloud-konto håller familjens bok likadan.
+Plus · Pro
+Gratis: upp till 2 barn och 10 varor i hemmabutiken, med fickpengar, betalning, sparränta, investeringslek och lektioner.
+Plus: Obegränsat antal barn · Obegränsat antal varor i hemmabutiken · Skapa egna investeringsprodukter
+Pro: Allt i Plus · Automatiska fickpengar · Sparmål · Betalning med streckkod · Upplev stigande priser · iCloud-synk mellan enheter
 
 Prenumerationer
 SukSuk Fickpengar Plus och Pro är prenumerationer som förnyas automatiskt. Betalningen dras från ditt Apple-konto och prenumerationen förnyas om du inte avslutar den minst 24 timmar innan perioden slutar. Hantera eller avsluta när som helst i Inställningar.
@@ -1602,6 +1694,10 @@ Bileşik faiz hesaplayıcısı ve enflasyon deneyinde sayıları kendiniz deği�
 
 iCloud senkronizasyonu
 Aynı iCloud hesabıyla oturum açılmış cihazlar aile defterini aynı tutar.
+Plus · Pro
+Ücretsiz: en fazla 2 çocuk ve aile dükkânında 10 ürün; harçlık, ödeme, birikim faizi, yatırım oyunu ve dersler dahil.
+Plus: Sınırsız çocuk · Aile dükkânında sınırsız ürün · Kendi yatırım ürünlerinizi oluşturun
+Pro: Plus’taki her şey · Otomatik harçlık · Tasarruf hedefi · Barkodla ödeme · Fiyat artışını yaşayın · Cihazlar arası iCloud eşzamanlama
 
 Abonelikler
 SukSuk Harçlık Plus ve Pro otomatik yenilenen aboneliklerdir. Ödeme Apple Hesabınızdan alınır ve dönem bitmeden en az 24 saat önce iptal edilmezse abonelik yenilenir. Ayarlar'dan istediğiniz zaman yönetebilir veya iptal edebilirsiniz.
@@ -1669,6 +1765,10 @@ https://m1zz.github.io/FamilyBank/ar/
 
 مزامنة iCloud
 الأجهزة المسجّلة بحساب iCloud نفسه تبقي دفتر العائلة متطابقًا.
+Plus · Pro
+مجانًا: حتى طفلين و10 أغراض في متجر العائلة، مع المصروف والدفع وفوائد الادخار ولعبة الاستثمار والدروس.
+Plus: أطفال بلا حدّ · أغراض بلا حدّ في متجر العائلة · أنشئ منتجات استثمار خاصة بك
+Pro: كل ما في Plus · مصروف تلقائي · هدف الادخار · الدفع بالباركود · تجربة ارتفاع الأسعار · مزامنة iCloud بين الأجهزة
 
 الاشتراكات
 مصروف سوكسوك Plus وPro اشتراكات تتجدد تلقائيًا. يُحصّل المبلغ من حساب Apple، ويتجدد الاشتراك ما لم يُلغَ قبل نهاية المدة بـ 24 ساعة على الأقل. يمكنك الإدارة أو الإلغاء في أي وقت من إعدادات حسابك.
