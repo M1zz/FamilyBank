@@ -81704,6 +81704,316 @@
           }
         }
       }
+    },
+    "가게 물품을 하나 지우면 결제하지 않아도 새 물품을 올릴 수 있어요." : {
+      "comment" : "Paywall header, shown when the free shop item limit was hit: deleting an item frees a slot without paying",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "احذف غرضًا واحدًا من متجر العائلة لتضيف غرضًا جديدًا دون دفع."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Smažte jednu položku v domácím obchůdku a novou přidáte i bez placení."
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Slet en vare i familiebutikken, så kan du tilføje en ny uden at betale."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lösche einen Artikel im Familienladen, dann kannst du ohne Kauf einen neuen anlegen."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Διαγράψτε ένα προϊόν από το οικογενειακό μαγαζί και προσθέστε ένα νέο χωρίς πληρωμή."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Delete a Family Shop item and you can add a new one without paying."
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Delete a Family Shop item and you can add a new one without paying."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Si borras un artículo de la tienda de casa, puedes añadir otro sin pagar."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Poista yksi tuote kotikaupasta, niin voit lisätä uuden maksamatta."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Supprimez un article de la boutique de la maison pour en ajouter un nouveau sans payer."
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hapus satu barang di toko keluarga, dan kamu bisa menambah barang baru tanpa membayar."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Elimina un articolo dal negozio di casa e potrai aggiungerne uno nuovo senza pagare."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "おみせの商品を1つ消せば、購入しなくても新しい商品を追加できます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "가게 물품을 하나 지우면 결제하지 않아도 새 물품을 올릴 수 있어요."
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Slett en vare i familiebutikken, så kan du legge til en ny uten å betale."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verwijder een artikel uit de familiewinkel en je kunt zonder te betalen een nieuw artikel toevoegen."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Usuń jeden artykuł z domowego sklepiku, a dodasz nowy bez płacenia."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apague um item da loja da família e você pode adicionar outro sem pagar."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Удалите один товар из домашнего магазина, и новый можно добавить без оплаты."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ta bort en vara i hemmabutiken så kan du lägga till en ny utan att betala."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ลบสินค้าในร้านค้าของบ้านเราออกหนึ่งรายการ ก็เพิ่มรายการใหม่ได้โดยไม่ต้องจ่ายเงิน"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aile dükkânından bir ürünü silerseniz ödeme yapmadan yeni bir ürün ekleyebilirsiniz."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Xóa bớt một món trong cửa hàng nhà mình là bạn thêm được món mới mà không cần trả tiền."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "删掉小店里的一件商品，不付费也能再添加新的。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "刪掉小店裡的一件商品，不付費也能再加入新的。"
+          }
+        }
+      }
+    },
+    "모으는 재미가 붙은 지금, 갖고 싶은 것을 저축 목표로 정해 보세요. Pro에서는 용돈도 매주 저절로 들어가요." : {
+      "comment" : "Small card in parent mode, shown once in the week the first savings interest was paid. Suggests the Pro savings goal and automatic allowance",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الآن وقد صار الادخار ممتعًا، اختر مع طفلك ما يتمناه ليكون هدف الادخار. ومع Pro يصل المصروف تلقائيًا كل أسبوع أيضًا."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Spoření začíná bavit, tak si teď vyberte přání jako cíl spoření. S Pro chodí i kapesné každý týden samo."
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nu hvor det er blevet sjovt at spare op, så vælg et ønske som opsparingsmål. Med Pro kommer lommepengene også af sig selv hver uge."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jetzt, wo Sparen Spaß macht: Legt einen Wunsch als Sparziel fest. Mit Pro kommt auch das Taschengeld jede Woche von selbst."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Τώρα που η αποταμίευση έγινε διασκεδαστική, διαλέξτε κάτι που θέλετε ως στόχο αποταμίευσης. Με το Pro, και το χαρτζιλίκι μπαίνει μόνο του κάθε εβδομάδα."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Now that saving is getting fun, set a savings goal for something they want. With Pro, allowance also arrives on its own every week."
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Now that saving is getting fun, set a savings goal for something they want. With Pro, pocket money also arrives on its own every week."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ahora que ahorrar empieza a gustarle, elige algo que le haga ilusión como meta de ahorro. Con Pro, la paga también llega sola cada semana."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nyt kun säästäminen alkaa tuntua hauskalta, valitkaa toive säästötavoitteeksi. Pro tuo myös viikkorahan itsestään joka viikko."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Maintenant qu’épargner devient amusant, choisissez une envie comme objectif d’épargne. Avec Pro, l’argent de poche arrive aussi tout seul chaque semaine."
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mumpung menabung mulai terasa seru, pilih yang diinginkan sebagai target tabungan. Dengan Pro, uang saku juga masuk sendiri setiap minggu."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ora che risparmiare inizia a piacere, scegliete un desiderio come obiettivo di risparmio. Con Pro anche la paghetta arriva da sola ogni settimana."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ためる楽しさがわかってきた今、ほしいものを貯金の目標にしてみましょう。Proなら、おこづかいも毎週自動で入ります。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "모으는 재미가 붙은 지금, 갖고 싶은 것을 저축 목표로 정해 보세요. Pro에서는 용돈도 매주 저절로 들어가요."
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nå som sparing har blitt gøy, kan dere velge noe å spare til som sparemål. Med Pro kommer også lommepengene av seg selv hver uke."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nu sparen leuk begint te worden, kies iets om voor te sparen als spaardoel. Met Pro komt ook het zakgeld elke week vanzelf binnen."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Oszczędzanie zaczyna cieszyć, więc wybierzcie marzenie jako cel oszczędzania. W Pro kieszonkowe też samo wpływa co tydzień."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Agora que poupar ficou divertido, escolham algo para ser a meta de poupança. Com o Pro, a mesada também cai sozinha toda semana."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Копить стало интересно, самое время выбрать мечту и поставить цель накоплений. С Pro карманные деньги тоже приходят сами каждую неделю."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nu när sparandet har blivit roligt kan ni välja något att spara till som sparmål. Med Pro kommer fickpengarna också av sig själva varje vecka."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ตอนนี้ลูกเริ่มสนุกกับการออมแล้ว ลองตั้งสิ่งที่อยากได้เป็นเป้าหมายการออมดูสิ ใน Pro ค่าขนมก็เข้าเองทุกสัปดาห์ด้วย"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Biriktirmek keyifli olmaya başlamışken, almak istediğiniz şeyi tasarruf hedefi yapın. Pro ile harçlık da her hafta kendiliğinden gelir."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Con vừa thấy vui khi để dành, hãy chọn món con muốn làm mục tiêu tiết kiệm. Với Pro, tiền tiêu vặt cũng tự vào mỗi tuần."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "孩子刚尝到存钱的乐趣，不妨把想要的东西定成储蓄目标。有了 Pro，零花钱也会每周自动发放。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "孩子剛嚐到存錢的樂趣，不妨把想要的東西定成儲蓄目標。有了 Pro，零用錢也會每週自動發放。"
+          }
+        }
+      }
     }
   },
   "version" : "1.0"

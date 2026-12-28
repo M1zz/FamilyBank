@@ -19,6 +19,8 @@ struct PaywallView: View {
     var highlight: ProFeature?
     /// 처음 고를 길. 오래 쓸 가족이 많은 자리(바코드 결제)나 '평생으로 바꾸기'에서는 평생.
     var term: LeeoPlanTerm = .yearly
+    /// 통계에 남길 진입점(예: 첫 이자 카드 "firstInterest"). 없으면 막힌 기능 이름, 그것도 없으면 설정.
+    var reason: String?
 
     @State private var purchases = PurchaseManager.shared
     @Environment(\.dismiss) private var dismiss
@@ -71,7 +73,7 @@ struct PaywallView: View {
                 case .plus?: plusTerm = term
                 default: plusTerm = term; proTerm = term
                 }
-                LeeoAnalyticsCenter.track(.paywallShown(reason: highlight?.rawValue ?? "settings"))
+                LeeoAnalyticsCenter.track(.paywallShown(reason: reason ?? highlight?.rawValue ?? "settings"))
                 await loadPlans()
             }
         }
@@ -93,6 +95,12 @@ struct PaywallView: View {
             Label("가족 공유로 가족 모두의 Apple 계정에서 함께 열려요.", systemImage: "person.2.fill")
                 .foregroundStyle(.secondary)
                 .fixedSize(horizontal: false, vertical: true)
+            // 물품 한도에 막혀 들어온 가족에게: 돈을 내지 않고 계속 쓰는 길도 말한다.
+            if highlight == .moreItems, !purchases.allows(.moreItems) {
+                Label("가게 물품을 하나 지우면 결제하지 않아도 새 물품을 올릴 수 있어요.", systemImage: "trash")
+                    .foregroundStyle(.secondary)
+                    .fixedSize(horizontal: false, vertical: true)
+            }
         }
     }
 
@@ -488,7 +496,7 @@ struct FirstInterestNudge: View {
                 VStack(alignment: .leading, spacing: 6) {
                     Text("이번 주 이자가 붙었어요")
                         .font(.headline)
-                    Text("아이가 늘어도, 가게가 커져도 Plus와 Pro로 우리집 은행을 함께 키워요.")
+                    Text("모으는 재미가 붙은 지금, 갖고 싶은 것을 저축 목표로 정해 보세요. Pro에서는 용돈도 매주 저절로 들어가요.")
                         .foregroundStyle(.secondary)
                         .fixedSize(horizontal: false, vertical: true)
                     Button("요금제 보기") {
