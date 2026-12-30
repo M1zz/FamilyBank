@@ -97,6 +97,12 @@ struct PaywallView: View {
                 .fixedSize(horizontal: false, vertical: true)
             // 물품 한도에 막혀 들어온 가족에게: 돈을 내지 않고 계속 쓰는 길도 말한다.
             if highlight == .moreItems, !purchases.allows(.moreItems) {
+                // 왜 이 화면이 떴는지 먼저: 무료로 몇 개까지인지.
+                Text("무료로는 가게 물품을 \(ProEntitlement.freeItemLimit)개까지 올려요.",
+                     comment: "Paywall header, shown when the free shop item limit was hit. %lld = free item limit (always 10, so no plural variants)")
+                    .fontWeight(.semibold)
+                    .fixedSize(horizontal: false, vertical: true)
+                    .padding(.top, 6)
                 Label("가게 물품을 하나 지우면 결제하지 않아도 새 물품을 올릴 수 있어요.", systemImage: "trash")
                     .foregroundStyle(.secondary)
                     .fixedSize(horizontal: false, vertical: true)
@@ -489,33 +495,36 @@ struct FirstInterestNudge: View {
 
     var body: some View {
         if !seen && purchases.tier == .free && isFirstInterestWeek {
-            HStack(alignment: .top, spacing: 12) {
-                Text(verbatim: "🌱")
-                    .font(.title)
-                    .accessibilityHidden(true)
-                VStack(alignment: .leading, spacing: 6) {
+            // 그림 · 제목 · 닫기를 한 줄에 두고 본문은 카드 너비를 다 쓴다.
+            // 본문을 그림과 닫기 사이에 끼우면 좁아서 네 줄로 끊긴다.
+            VStack(alignment: .leading, spacing: 8) {
+                HStack(spacing: 12) {
+                    Text(verbatim: "🌱")
+                        .font(.title)
+                        .accessibilityHidden(true)
                     Text("이번 주 이자가 붙었어요")
                         .font(.headline)
-                    Text("모으는 재미가 붙은 지금, 갖고 싶은 것을 저축 목표로 정해 보세요. Pro에서는 용돈도 매주 저절로 들어가요.")
-                        .foregroundStyle(.secondary)
-                        .fixedSize(horizontal: false, vertical: true)
-                    Button("요금제 보기") {
+                    Spacer(minLength: 0)
+                    Button {
                         seen = true
-                        onShowPlans()
+                    } label: {
+                        Image(systemName: "xmark")
+                            .font(.body.weight(.semibold))
+                            .foregroundStyle(.secondary)
+                            .frame(minWidth: 44, minHeight: 44)
                     }
-                    .buttonStyle(.bordered)
+                    .buttonStyle(.plain)
+                    .accessibilityLabel(Text("닫기"))
                 }
-                Spacer(minLength: 0)
-                Button {
+                Text("모으는 재미가 붙은 지금, 갖고 싶은 것을 저축 목표로 정해 보세요. Pro에서는 용돈도 매주 저절로 들어가요.")
+                    .foregroundStyle(.secondary)
+                    .fixedSize(horizontal: false, vertical: true)
+                // 바로 위 요금제 묶음에 "요금제 보기" 가 있다. 같은 이름의 단추를 한 화면에 둘 두지 않는다.
+                Button("Pro 알아보기") {
                     seen = true
-                } label: {
-                    Image(systemName: "xmark")
-                        .font(.body.weight(.semibold))
-                        .foregroundStyle(.secondary)
-                        .frame(minWidth: 44, minHeight: 44)
+                    onShowPlans()
                 }
-                .buttonStyle(.plain)
-                .accessibilityLabel(Text("닫기"))
+                .buttonStyle(.bordered)
             }
             .card()
             .listRowInsets(EdgeInsets())
