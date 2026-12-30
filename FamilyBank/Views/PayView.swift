@@ -50,7 +50,7 @@ struct PayView: View {
                                 amountText = "\((Int(amountText) ?? 0) + preset)"
                             }
                             .buttonStyle(.bordered)
-                            .font(.caption)
+                            .font(.body)
                         }
                     }
                 }
@@ -62,7 +62,7 @@ struct PayView: View {
                             ForEach(quickMemos, id: \.self) { q in
                                 Button(q) { memo = q }
                                     .buttonStyle(.bordered)
-                                    .font(.caption)
+                                    .font(.body)
                             }
                         }
                     }

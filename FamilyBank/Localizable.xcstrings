@@ -1,157 +1,157 @@
 {
   "sourceLanguage" : "ko",
   "strings" : {
-    "%@ %@ — %@ %@을(를) 낼까요?" : {
+    "%@ %@: %@ %@을(를) 낼까요?" : {
       "comment" : "BarcodePayView.swift:210",
       "localizations" : {
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%1$@ %2$@ — هل تدفع %3$@ %4$@؟"
+            "value" : "%1$@ %2$@: هل تدفع %3$@ %4$@؟"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@ %@ — zaplatit %@ %@?"
+            "value" : "%@ %@: zaplatit %@ %@?"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@ %@ — betal %@ %@?"
+            "value" : "%@ %@: betal %@ %@?"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@ %@ — für %@ %@ kaufen?"
+            "value" : "%@ %@: für %@ %@ kaufen?"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@ %@ — να πληρώσεις %@ %@;"
+            "value" : "%@ %@: να πληρώσεις %@ %@;"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@ %@ — pay %@ %@?"
+            "value" : "%@ %@: pay %@ %@?"
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@ %@ — pay %@ %@?"
+            "value" : "%@ %@: pay %@ %@?"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@ %@ — ¿pagar %@ %@?"
+            "value" : "%@ %@: ¿pagar %@ %@?"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@ %@ — maksetaanko %@ %@?"
+            "value" : "%@ %@: maksetaanko %@ %@?"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@ %@ — payer %@ %@ ?"
+            "value" : "%@ %@: payer %@ %@ ?"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@ %@ — bayar %@ %@?"
+            "value" : "%@ %@: bayar %@ %@?"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@ %@ — pagare %@ %@?"
+            "value" : "%@ %@: pagare %@ %@?"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@ %@ — %@ %@で買いますか？"
+            "value" : "%@ %@：%@ %@で買いますか？"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@ %@ — %@ %@ 낼까요?"
+            "value" : "%@ %@: %@ %@ 낼까요?"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@ %@ — betale %@ %@?"
+            "value" : "%@ %@: betale %@ %@?"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@ %@ — %@ %@ betalen?"
+            "value" : "%@ %@: %@ %@ betalen?"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@ %@ — zapłacić %@ %@?"
+            "value" : "%@ %@: zapłacić %@ %@?"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@ %@ — pagar %@ %@?"
+            "value" : "%@ %@: pagar %@ %@?"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@ %@ — заплатить %@ %@?"
+            "value" : "%@ %@: заплатить %@ %@?"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@ %@ — betala %@ %@?"
+            "value" : "%@ %@: betala %@ %@?"
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@ %@ — จ่าย %@ %@ ไหม?"
+            "value" : "%@ %@: จ่าย %@ %@ ไหม?"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@ %@ — %@ %@ ödensin mi?"
+            "value" : "%@ %@: %@ %@ ödensin mi?"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@ %@ — thanh toán %@ %@ nhé?"
+            "value" : "%@ %@: thanh toán %@ %@ nhé?"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@ %@ — 用%@ %@购买吗？"
+            "value" : "%@ %@：用%@ %@购买吗？"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@ %@ — 用%@ %@購買嗎？"
+            "value" : "%@ %@：用%@ %@購買嗎？"
           }
         }
       }
@@ -735,7 +735,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%1$@ %2$@ — купить за %3$@ %4$@?"
+            "value" : "%1$@ %2$@: купить за %3$@ %4$@?"
           }
         },
         "sv" : {
@@ -4137,7 +4137,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ein „Bedürfnis“ ist etwas, ohne das es schwierig wird – wie Essen, Kleidung und Schulsachen. Ein „Wunsch“ ist etwas, das Freude macht, aber ohne das man gut leben kann – wie Spielzeug und Items in Videospielen.\n\nBeides ist wichtig! Aber die Reihenfolge zählt. Kümmere dich zuerst um die Bedürfnisse und erfülle dir dann mit dem übrigen Geld nach einem Plan deine Wünsche."
+            "value" : "Ein „Bedürfnis“ ist etwas, ohne das es schwierig wird, wie Essen, Kleidung und Schulsachen. Ein „Wunsch“ ist etwas, das Freude macht, aber ohne das man gut leben kann, wie Spielzeug und Items in Videospielen.\n\nBeides ist wichtig! Aber die Reihenfolge zählt. Kümmere dich zuerst um die Bedürfnisse und erfülle dir dann mit dem übrigen Geld nach einem Plan deine Wünsche."
           }
         },
         "el" : {
@@ -4149,13 +4149,13 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "A “need” is something you’d be in trouble without – like food, clothes, and school supplies. A “want” is something that’s exciting to have but you can live without – like toys and game items.\n\nBoth matter! But the order matters too. Take care of needs first, then plan how to enjoy your wants with the money that’s left."
+            "value" : "A “need” is something you’d be in trouble without, like food, clothes, and school supplies. A “want” is something that’s exciting to have but you can live without, like toys and game items.\n\nBoth matter! But the order matters too. Take care of needs first, then plan how to enjoy your wants with the money that’s left."
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "A “need” is something you’d be in trouble without – like food, clothes, and school supplies. A “want” is something that’s exciting to have but you can live without – like toys and game items.\n\nBoth matter! But the order matters too. Take care of needs first, then plan how to enjoy your wants with the money that’s left."
+            "value" : "A “need” is something you’d be in trouble without, like food, clothes, and school supplies. A “want” is something that’s exciting to have but you can live without, like toys and game items.\n\nBoth matter! But the order matters too. Take care of needs first, then plan how to enjoy your wants with the money that’s left."
           }
         },
         "es" : {
@@ -4227,7 +4227,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "«Потребность» — это то, без чего трудно: еда, одежда, школьные принадлежности. «Желание» — это то, что радует, но без чего можно жить: игрушки, предметы в играх.\n\nВажно и то и другое! Но важен порядок. Сначала позаботься о нужном, а потом на оставшиеся деньги составь план и исполни желания."
+            "value" : "«Потребность» это то, без чего трудно: еда, одежда, школьные принадлежности. «Желание» это то, что радует, но без чего можно жить: игрушки, предметы в играх.\n\nВажно и то и другое! Но важен порядок. Сначала позаботься о нужном, а потом на оставшиеся деньги составь план и исполни желания."
           }
         },
         "sv" : {
@@ -5157,7 +5157,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "У тебя 1000 монет, а хочется и сладостей, и наклеек. Но денег хватает только на что-то одно. Что делать? Выберешь одно — придётся отказаться от другого.\n\nТо, от чего приходится отказаться, называется «альтернативной стоимостью». Это касается не только денег, но и времени. Если час играешь, то отказываешься от всего, что можно было бы сделать за этот час."
+            "value" : "У тебя 1000 монет, а хочется и сладостей, и наклеек. Но денег хватает только на что-то одно. Что делать? Выберешь одно, и придётся отказаться от другого.\n\nТо, от чего приходится отказаться, называется «альтернативной стоимостью». Это касается не только денег, но и времени. Если час играешь, то отказываешься от всего, что можно было бы сделать за этот час."
           }
         },
         "sv" : {
@@ -9032,7 +9032,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Что рискованнее — черепаший фонд или ракетные акции? Почему?"
+            "value" : "Что рискованнее: черепаший фонд или ракетные акции? Почему?"
           }
         },
         "sv" : {
@@ -12323,7 +12323,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Представь: у тебя есть рыба, а нужны ботинки. Но если продавец ботинок не любит рыбу, обменяться не получится, верно? Людям давным-давно это тоже сильно мешало. Поэтому они придумали то, что нравится всем, — «деньги».\n\nУ денег три работы. Первая: на них можно обменять что угодно (обмен). Вторая: они показывают, сколько что стоит (мера стоимости). Третья: их можно отложить и потратить потом (накопление)."
+            "value" : "Представь: у тебя есть рыба, а нужны ботинки. Но если продавец ботинок не любит рыбу, обменяться не получится, верно? Людям давным-давно это тоже сильно мешало. Поэтому они придумали то, что нравится всем, «деньги».\n\nУ денег три работы. Первая: на них можно обменять что угодно (обмен). Вторая: они показывают, сколько что стоит (мера стоимости). Третья: их можно отложить и потратить потом (накопление)."
           }
         },
         "sv" : {
@@ -12943,7 +12943,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Что бывает, когда катишь снежный ком? Чем дальше катится, тем быстрее растёт, правда? Сложные проценты — это то же самое.\n\nЕсли на 1000 монет начислили проценты — 50 монет, получается 1050. На следующей неделе проценты начисляются на все 1050. Деньги, заработанные процентами, тоже приносят проценты! Сначала это почти незаметно, но со временем растёт как снежный ком."
+            "value" : "Что бывает, когда катишь снежный ком? Чем дальше катится, тем быстрее растёт, правда? Сложные проценты это то же самое.\n\nЕсли на 1000 монет начислили проценты (50 монет), получается 1050. На следующей неделе проценты начисляются на все 1050. Деньги, заработанные процентами, тоже приносят проценты! Сначала это почти незаметно, но со временем растёт как снежный ком."
           }
         },
         "sv" : {
@@ -13408,7 +13408,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Деньги, которые не нужны сейчас, — на накопительный счёт!"
+            "value" : "Деньги, которые не нужны сейчас, на накопительный счёт!"
           }
         },
         "sv" : {
@@ -14183,7 +14183,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Деньги — это инструмент, чтобы обменивать, измерять и копить."
+            "value" : "Деньги это инструмент, чтобы обменивать, измерять и копить."
           }
         },
         "sv" : {
@@ -22398,7 +22398,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Родители выступают в роли банка (центрального банка), а дети — клиенты."
+            "value" : "Родители выступают в роли банка (центрального банка), а дети становятся клиентами."
           }
         },
         "sv" : {
@@ -24723,7 +24723,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Большая прибыль — это и большой риск. Распределяй деньги и рискуй только тем, что не жалко потерять!"
+            "value" : "Большая прибыль это и большой риск. Распределяй деньги и рискуй только тем, что не жалко потерять!"
           }
         },
         "sv" : {
@@ -27721,37 +27721,37 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Přesuňte polovinu peněz z peněženky dítěte na spořicí účet. Po týdnu se společně podívejte na úroky — funguje to skvěle!"
+            "value" : "Přesuňte polovinu peněz z peněženky dítěte na spořicí účet. Po týdnu se společně podívejte na úroky. Funguje to skvěle!"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Flyt halvdelen af pengene i dit barns pung ind på sparekontoen. En uge efter kan I sammen se renterne – det virker rigtig godt!"
+            "value" : "Flyt halvdelen af pengene i dit barns pung ind på sparekontoen. En uge efter kan I sammen se renterne. Det virker rigtig godt!"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Leg die Hälfte des Geldes aus der Geldbörse deines Kindes auf das Sparkonto. Schaut eine Woche später gemeinsam nach den Zinsen – das wirkt Wunder!"
+            "value" : "Leg die Hälfte des Geldes aus der Geldbörse deines Kindes auf das Sparkonto. Schaut eine Woche später gemeinsam nach den Zinsen. Das wirkt Wunder!"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Βάλτε το μισό από το πορτοφόλι του παιδιού στον λογαριασμό αποταμίευσης. Μετά από μία εβδομάδα δείτε μαζί τους τόκους – το αποτέλεσμα είναι εξαιρετικό!"
+            "value" : "Βάλτε το μισό από το πορτοφόλι του παιδιού στον λογαριασμό αποταμίευσης. Μετά από μία εβδομάδα δείτε μαζί τους τόκους. Το αποτέλεσμα είναι εξαιρετικό!"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Put half of your child’s wallet into savings. A week later, check the interest together – it works wonders!"
+            "value" : "Put half of your child’s wallet into savings. A week later, check the interest together. It works wonders!"
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Put half of your child’s wallet into savings. A week later, check the interest together – it works wonders!"
+            "value" : "Put half of your child’s wallet into savings. A week later, check the interest together. It works wonders!"
           }
         },
         "es" : {
@@ -27763,7 +27763,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Siirtäkää puolet lapsen lompakon rahoista säästötilille. Viikon kuluttua katsokaa yhdessä kertynyttä korkoa – se toimii loistavasti!"
+            "value" : "Siirtäkää puolet lapsen lompakon rahoista säästötilille. Viikon kuluttua katsokaa yhdessä kertynyttä korkoa. Se toimii loistavasti!"
           }
         },
         "fr" : {
@@ -27775,7 +27775,7 @@
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pindahkan setengah isi dompet anak ke rekening tabungan. Seminggu kemudian lihat bunganya bersama-sama – hasilnya luar biasa!"
+            "value" : "Pindahkan setengah isi dompet anak ke rekening tabungan. Seminggu kemudian lihat bunganya bersama-sama. Hasilnya luar biasa!"
           }
         },
         "it" : {
@@ -27799,19 +27799,19 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Flytt halvparten av pengene i barnets lommebok til sparekontoen. En uke senere kan dere se på rentene sammen – det virker kjempebra!"
+            "value" : "Flytt halvparten av pengene i barnets lommebok til sparekontoen. En uke senere kan dere se på rentene sammen. Det virker kjempebra!"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Zet de helft van het geld uit de portemonnee van je kind op de spaarrekening. Bekijk een week later samen de rente – dat werkt geweldig!"
+            "value" : "Zet de helft van het geld uit de portemonnee van je kind op de spaarrekening. Bekijk een week later samen de rente. Dat werkt geweldig!"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Przenieście połowę pieniędzy z portfela dziecka na konto oszczędnościowe. Po tygodniu razem sprawdźcie odsetki – działa świetnie!"
+            "value" : "Przenieście połowę pieniędzy z portfela dziecka na konto oszczędnościowe. Po tygodniu razem sprawdźcie odsetki. Działa świetnie!"
           }
         },
         "pt-BR" : {
@@ -27823,13 +27823,13 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Переложите половину кошелька ребёнка на накопительный счёт. Через неделю вместе проверьте проценты — эффект отличный!"
+            "value" : "Переложите половину кошелька ребёнка на накопительный счёт. Через неделю вместе проверьте проценты. Эффект отличный!"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Flytta hälften av barnets plånbok till sparkontot. En vecka senare tittar ni tillsammans på räntan – det fungerar fantastiskt!"
+            "value" : "Flytta hälften av barnets plånbok till sparkontot. En vecka senare tittar ni tillsammans på räntan. Det fungerar fantastiskt!"
           }
         },
         "th" : {
@@ -28288,7 +28288,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Идите вместе с ребёнком по шагам, начиная с шага 1. Каждый шаг — «объяснить → спросить → попробовать вместе», хватит 10 минут."
+            "value" : "Идите вместе с ребёнком по шагам, начиная с шага 1. Каждый шаг: «объяснить → спросить → попробовать вместе», хватит 10 минут."
           }
         },
         "sv" : {
@@ -32061,37 +32061,37 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Proč nemůže být penězi písek u cesty? Protože ho je všude spousta! Aby něco byly dobré peníze, musí to projít pěti zkouškami.\n\n① Musí vydržet (nesmí shnít!) ② Musí se snadno nosit (kráva je moc těžká — vyřazena!) ③ Musí se dát rozdělit na malé kousky ④ Nesmí být příliš běžné ⑤ Všichni musí věřit: „Tohle jsou opravdové peníze.“\n\nNaše domácí mince mají hodnotu, protože je máma s tátou netisknou, kdy se jim zachce, ale drží slovo."
+            "value" : "Proč nemůže být penězi písek u cesty? Protože ho je všude spousta! Aby něco byly dobré peníze, musí to projít pěti zkouškami.\n\n① Musí vydržet (nesmí shnít!) ② Musí se snadno nosit (kráva je moc těžká. Vyřazena!) ③ Musí se dát rozdělit na malé kousky ④ Nesmí být příliš běžné ⑤ Všichni musí věřit: „Tohle jsou opravdové peníze.“\n\nNaše domácí mince mají hodnotu, protože je máma s tátou netisknou, kdy se jim zachce, ale drží slovo."
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hvorfor kan sand fra vejkanten ikke være penge? Fordi der er masser af det alle vegne! For at være gode penge skal noget bestå fem prøver.\n\n① Det skal holde længe (det må ikke rådne!) ② Det skal være nemt at bære rundt på (en ko er for tung – ude!) ③ Det skal kunne deles i små stykker ④ Det må ikke være for almindeligt ⑤ Alle skal tro på: “Det her er rigtige penge.”\n\nVores familiemønter er noget værd, fordi mor og far ikke bare laver nye, når det passer dem, men holder deres løfte."
+            "value" : "Hvorfor kan sand fra vejkanten ikke være penge? Fordi der er masser af det alle vegne! For at være gode penge skal noget bestå fem prøver.\n\n① Det skal holde længe (det må ikke rådne!) ② Det skal være nemt at bære rundt på (en ko er for tung. Ude!) ③ Det skal kunne deles i små stykker ④ Det må ikke være for almindeligt ⑤ Alle skal tro på: “Det her er rigtige penge.”\n\nVores familiemønter er noget værd, fordi mor og far ikke bare laver nye, når det passer dem, men holder deres løfte."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Warum kann Sand vom Wegrand kein Geld sein? Weil es ihn überall massenhaft gibt! Gutes Geld muss fünf Prüfungen bestehen.\n\n① Es muss lange halten (nicht verfaulen!) ② Es muss leicht zu tragen sein (eine Kuh ist zu schwer – durchgefallen!) ③ Man muss es in kleine Stücke teilen können ④ Es darf nicht zu häufig sein ⑤ Alle müssen glauben: „Das ist echtes Geld.“\n\nUnsere Familienmünzen haben einen Wert, weil Mama und Papa sie nicht einfach nach Lust und Laune drucken, sondern ihr Versprechen halten."
+            "value" : "Warum kann Sand vom Wegrand kein Geld sein? Weil es ihn überall massenhaft gibt! Gutes Geld muss fünf Prüfungen bestehen.\n\n① Es muss lange halten (nicht verfaulen!) ② Es muss leicht zu tragen sein (eine Kuh ist zu schwer. Durchgefallen!) ③ Man muss es in kleine Stücke teilen können ④ Es darf nicht zu häufig sein ⑤ Alle müssen glauben: „Das ist echtes Geld.“\n\nUnsere Familienmünzen haben einen Wert, weil Mama und Papa sie nicht einfach nach Lust und Laune drucken, sondern ihr Versprechen halten."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Γιατί η άμμος του δρόμου δεν μπορεί να είναι χρήμα; Γιατί υπάρχει παντού άφθονη! Για να είναι κάτι καλό χρήμα, πρέπει να περάσει πέντε δοκιμασίες.\n\n① Να αντέχει στον χρόνο (να μην σαπίζει!) ② Να μεταφέρεται εύκολα (η αγελάδα είναι πολύ βαριά – αποκλείεται!) ③ Να χωρίζεται σε μικρά κομμάτια ④ Να μην είναι πολύ συνηθισμένο ⑤ Όλοι να πιστεύουν «αυτό είναι πραγματικό χρήμα».\n\nΤα νομίσματα του σπιτιού μας έχουν αξία γιατί η μαμά και ο μπαμπάς δεν τα τυπώνουν όποτε τους καπνίσει, αλλά τηρούν την υπόσχεσή τους."
+            "value" : "Γιατί η άμμος του δρόμου δεν μπορεί να είναι χρήμα; Γιατί υπάρχει παντού άφθονη! Για να είναι κάτι καλό χρήμα, πρέπει να περάσει πέντε δοκιμασίες.\n\n① Να αντέχει στον χρόνο (να μην σαπίζει!) ② Να μεταφέρεται εύκολα (η αγελάδα είναι πολύ βαριά. Αποκλείεται!) ③ Να χωρίζεται σε μικρά κομμάτια ④ Να μην είναι πολύ συνηθισμένο ⑤ Όλοι να πιστεύουν «αυτό είναι πραγματικό χρήμα».\n\nΤα νομίσματα του σπιτιού μας έχουν αξία γιατί η μαμά και ο μπαμπάς δεν τα τυπώνουν όποτε τους καπνίσει, αλλά τηρούν την υπόσχεσή τους."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Why can’t sand from the road be money? Because there’s tons of it everywhere! To be good money, something has to pass five tests.\n\n① It has to last (no rotting!) ② It has to be easy to carry (a cow is too heavy – out!) ③ It has to split into small pieces ④ It can’t be too common ⑤ Everybody has to believe, “Yes, this is real money.”\n\nOur family coins are worth something because Mom and Dad don’t print them whenever they feel like it – they keep their promise."
+            "value" : "Why can’t sand from the road be money? Because there’s tons of it everywhere! To be good money, something has to pass five tests.\n\n① It has to last (no rotting!) ② It has to be easy to carry (a cow is too heavy. Out!) ③ It has to split into small pieces ④ It can’t be too common ⑤ Everybody has to believe, “Yes, this is real money.”\n\nOur family coins are worth something because Mom and Dad don’t print them whenever they feel like it. They keep their promise."
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Why can’t sand from the road be money? Because there’s tons of it everywhere! To be good money, something has to pass five tests.\n\n① It has to last (no rotting!) ② It has to be easy to carry (a cow is too heavy – out!) ③ It has to split into small pieces ④ It can’t be too common ⑤ Everybody has to believe, “Yes, this is real money.”\n\nOur family coins are worth something because Mum and Dad don’t print them whenever they feel like it – they keep their promise."
+            "value" : "Why can’t sand from the road be money? Because there’s tons of it everywhere! To be good money, something has to pass five tests.\n\n① It has to last (no rotting!) ② It has to be easy to carry (a cow is too heavy. Out!) ③ It has to split into small pieces ④ It can’t be too common ⑤ Everybody has to believe, “Yes, this is real money.”\n\nOur family coins are worth something because Mum and Dad don’t print them whenever they feel like it. They keep their promise."
           }
         },
         "es" : {
@@ -32103,7 +32103,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Miksi tien varren hiekka ei voi olla rahaa? Koska sitä on kaikkialla valtavasti! Kelvatakseen hyväksi rahaksi sen pitää läpäistä viisi koetta.\n\n① Sen pitää kestää (ei saa mädäntyä!) ② Sen pitää olla helppo kantaa (lehmä on liian painava – hylätty!) ③ Sen pitää olla jaettavissa pieniin osiin ④ Sen ei saa olla liian tavallista ⑤ Kaikkien pitää uskoa: ”Tämä on oikeaa rahaa.”\n\nPerheemme kolikoilla on arvoa, koska äiti ja isä eivät paina niitä milloin sattuu, vaan pitävät lupauksensa."
+            "value" : "Miksi tien varren hiekka ei voi olla rahaa? Koska sitä on kaikkialla valtavasti! Kelvatakseen hyväksi rahaksi sen pitää läpäistä viisi koetta.\n\n① Sen pitää kestää (ei saa mädäntyä!) ② Sen pitää olla helppo kantaa (lehmä on liian painava. Hylätty!) ③ Sen pitää olla jaettavissa pieniin osiin ④ Sen ei saa olla liian tavallista ⑤ Kaikkien pitää uskoa: ”Tämä on oikeaa rahaa.”\n\nPerheemme kolikoilla on arvoa, koska äiti ja isä eivät paina niitä milloin sattuu, vaan pitävät lupauksensa."
           }
         },
         "fr" : {
@@ -32139,19 +32139,19 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hvorfor kan ikke sand fra veikanten være penger? Fordi det finnes masse av det overalt! For å være gode penger må noe bestå fem prøver.\n\n① Det må holde lenge (det kan ikke råtne!) ② Det må være lett å bære (en ku er for tung – ute!) ③ Det må kunne deles i små biter ④ Det kan ikke være for vanlig ⑤ Alle må tro at «dette er ekte penger».\n\nFamiliemyntene våre har verdi fordi mamma og pappa ikke lager dem når det passer, men holder løftet sitt."
+            "value" : "Hvorfor kan ikke sand fra veikanten være penger? Fordi det finnes masse av det overalt! For å være gode penger må noe bestå fem prøver.\n\n① Det må holde lenge (det kan ikke råtne!) ② Det må være lett å bære (en ku er for tung. Ute!) ③ Det må kunne deles i små biter ④ Det kan ikke være for vanlig ⑤ Alle må tro at «dette er ekte penger».\n\nFamiliemyntene våre har verdi fordi mamma og pappa ikke lager dem når det passer, men holder løftet sitt."
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Waarom kan zand van de weg geen geld zijn? Omdat er overal zo veel van is! Om goed geld te zijn, moet iets vijf proeven doorstaan.\n\n① Het moet lang meegaan (niet rotten!) ② Het moet makkelijk mee te nemen zijn (een koe is te zwaar – afgevallen!) ③ Het moet in kleine stukjes te verdelen zijn ④ Er mag niet te veel van zijn ⑤ Iedereen moet geloven: ‘Dit is echt geld.’\n\nOnze munten thuis zijn iets waard omdat mama en papa ze niet maken wanneer ze maar willen, maar zich aan hun belofte houden."
+            "value" : "Waarom kan zand van de weg geen geld zijn? Omdat er overal zo veel van is! Om goed geld te zijn, moet iets vijf proeven doorstaan.\n\n① Het moet lang meegaan (niet rotten!) ② Het moet makkelijk mee te nemen zijn (een koe is te zwaar. Afgevallen!) ③ Het moet in kleine stukjes te verdelen zijn ④ Er mag niet te veel van zijn ⑤ Iedereen moet geloven: ‘Dit is echt geld.’\n\nOnze munten thuis zijn iets waard omdat mama en papa ze niet maken wanneer ze maar willen, maar zich aan hun belofte houden."
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dlaczego piasek z drogi nie może być pieniądzem? Bo jest go wszędzie pełno! Żeby być dobrym pieniądzem, trzeba przejść pięć prób.\n\n① Musi być trwały (nie może gnić!) ② Musi być łatwy do noszenia (krowa jest za ciężka – odpada!) ③ Musi dać się podzielić na małe kawałki ④ Nie może być zbyt pospolity ⑤ Wszyscy muszą wierzyć: „To prawdziwe pieniądze”.\n\nNasze domowe monety mają wartość, bo mama i tata nie drukują ich, kiedy im się podoba, tylko dotrzymują obietnicy."
+            "value" : "Dlaczego piasek z drogi nie może być pieniądzem? Bo jest go wszędzie pełno! Żeby być dobrym pieniądzem, trzeba przejść pięć prób.\n\n① Musi być trwały (nie może gnić!) ② Musi być łatwy do noszenia (krowa jest za ciężka. Odpada!) ③ Musi dać się podzielić na małe kawałki ④ Nie może być zbyt pospolity ⑤ Wszyscy muszą wierzyć: „To prawdziwe pieniądze”.\n\nNasze domowe monety mają wartość, bo mama i tata nie drukują ich, kiedy im się podoba, tylko dotrzymują obietnicy."
           }
         },
         "pt-BR" : {
@@ -32163,13 +32163,13 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Почему песок на дороге не может быть деньгами? Потому что его везде полно! Чтобы стать хорошими деньгами, нужно пройти пять испытаний.\n\n① Должны долго храниться (гнить нельзя!) ② Должны быть удобными для переноски (корова слишком тяжёлая — не подходит!) ③ Их можно делить на мелкие части ④ Они не должны встречаться слишком часто ⑤ Все должны верить: «Это настоящие деньги».\n\nНаши домашние монеты ценны потому, что мама и папа не печатают их когда попало, а держат своё слово."
+            "value" : "Почему песок на дороге не может быть деньгами? Потому что его везде полно! Чтобы стать хорошими деньгами, нужно пройти пять испытаний.\n\n① Должны долго храниться (гнить нельзя!) ② Должны быть удобными для переноски (корова слишком тяжёлая. Не подходит!) ③ Их можно делить на мелкие части ④ Они не должны встречаться слишком часто ⑤ Все должны верить: «Это настоящие деньги».\n\nНаши домашние монеты ценны потому, что мама и папа не печатают их когда попало, а держат своё слово."
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Varför kan inte sand från vägkanten vara pengar? För att det finns massor av det överallt! För att vara bra pengar måste något klara fem prov.\n\n① Det måste hålla länge (det får inte ruttna!) ② Det måste vara lätt att bära (en ko är för tung – den åker ut!) ③ Det måste kunna delas i små bitar ④ Det får inte vara för vanligt ⑤ Alla måste tro att ”det här är riktiga pengar”.\n\nVåra hemmamynt har värde eftersom mamma och pappa inte tillverkar dem när det passar, utan håller sitt löfte."
+            "value" : "Varför kan inte sand från vägkanten vara pengar? För att det finns massor av det överallt! För att vara bra pengar måste något klara fem prov.\n\n① Det måste hålla länge (det får inte ruttna!) ② Det måste vara lätt att bära (en ko är för tung. Den åker ut!) ③ Det måste kunna delas i små bitar ④ Det får inte vara för vanligt ⑤ Alla måste tro att ”det här är riktiga pengar”.\n\nVåra hemmamynt har värde eftersom mamma och pappa inte tillverkar dem när det passar, utan håller sitt löfte."
           }
         },
         "th" : {
@@ -32318,7 +32318,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Из того, что тебе сейчас хочется купить, что — потребность, а что — желание?"
+            "value" : "Из того, что тебе сейчас хочется купить, что потребность, а что желание?"
           }
         },
         "sv" : {
@@ -33921,37 +33921,37 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dávejte kapesné, platte, získávejte úroky ze spoření\na dokonce investujte — ekonomický systém jen pro vaši rodinu."
+            "value" : "Dávejte kapesné, platte, získávejte úroky ze spoření\na dokonce investujte: ekonomický systém jen pro vaši rodinu."
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Giv lommepenge, betal, få renter af opsparingen,\nog prøv endda at investere – jeres families helt egen økonomi."
+            "value" : "Giv lommepenge, betal, få renter af opsparingen,\nog prøv endda at investere: jeres families helt egen økonomi."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Taschengeld geben, bezahlen, Sparzinsen bekommen\nund sogar anlegen – das Wirtschaftssystem nur für eure Familie."
+            "value" : "Taschengeld geben, bezahlen, Sparzinsen bekommen\nund sogar anlegen: das Wirtschaftssystem nur für eure Familie."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Δώστε χαρτζιλίκι, πληρώστε, πάρτε τόκους αποταμίευσης\nκαι επενδύστε – ένα οικονομικό σύστημα μόνο για την οικογένειά σας."
+            "value" : "Δώστε χαρτζιλίκι, πληρώστε, πάρτε τόκους αποταμίευσης\nκαι επενδύστε: ένα οικονομικό σύστημα μόνο για την οικογένειά σας."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Give allowance, pay, earn savings interest,\nand even invest – your family’s very own economy."
+            "value" : "Give allowance, pay, earn savings interest,\nand even invest: your family’s very own economy."
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Give pocket money, pay, earn savings interest,\nand even invest – your family’s very own economy."
+            "value" : "Give pocket money, pay, earn savings interest,\nand even invest: your family’s very own economy."
           }
         },
         "es" : {
@@ -33963,7 +33963,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Anna viikkorahaa, maksa, kerää säästöille korkoa\nja kokeile sijoittamista – perheesi ihan oma talousjärjestelmä."
+            "value" : "Anna viikkorahaa, maksa, kerää säästöille korkoa\nja kokeile sijoittamista: perheesi ihan oma talousjärjestelmä."
           }
         },
         "fr" : {
@@ -33975,7 +33975,7 @@
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Beri uang saku, bayar, terima bunga tabungan,\ndan bahkan berinvestasi – sistem ekonomi khusus untuk keluargamu."
+            "value" : "Beri uang saku, bayar, terima bunga tabungan,\ndan bahkan berinvestasi: sistem ekonomi khusus untuk keluargamu."
           }
         },
         "it" : {
@@ -33999,19 +33999,19 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Gi lommepenger, betal, få renter på sparingen\nog prøv til og med å investere – familiens helt eget økonomisystem."
+            "value" : "Gi lommepenger, betal, få renter på sparingen\nog prøv til og med å investere: familiens helt eget økonomisystem."
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Geef zakgeld, betaal, ontvang spaarrente\nen ga zelfs beleggen – een economisch systeem alleen voor jullie gezin."
+            "value" : "Geef zakgeld, betaal, ontvang spaarrente\nen ga zelfs beleggen: een economisch systeem alleen voor jullie gezin."
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dawaj kieszonkowe, płać, dostawaj odsetki od oszczędności\na nawet inwestuj – to gospodarka tylko waszej rodziny."
+            "value" : "Dawaj kieszonkowe, płać, dostawaj odsetki od oszczędności\na nawet inwestuj: to gospodarka tylko waszej rodziny."
           }
         },
         "pt-BR" : {
@@ -34023,19 +34023,19 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Выдавайте карманные деньги, платите, получайте проценты по накоплениям\nи даже инвестируйте — экономика только для вашей семьи."
+            "value" : "Выдавайте карманные деньги, платите, получайте проценты по накоплениям\nи даже инвестируйте: экономика только для вашей семьи."
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ge fickpengar, betala, få sparränta\noch till och med investera – ett ekonomiskt system bara för er familj."
+            "value" : "Ge fickpengar, betala, få sparränta\noch till och med investera: ett ekonomiskt system bara för er familj."
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ให้ค่าขนม จ่ายเงิน รับดอกเบี้ยเงินออม\nและลองลงทุนด้วย — ระบบเศรษฐกิจเฉพาะครอบครัวของเรา"
+            "value" : "ให้ค่าขนม จ่ายเงิน รับดอกเบี้ยเงินออม\nและลองลงทุนด้วย ระบบเศรษฐกิจเฉพาะครอบครัวของเรา"
           }
         },
         "tr" : {
@@ -34047,19 +34047,19 @@
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Phát tiền tiêu vặt, thanh toán, nhận lãi tiết kiệm\nvà cả đầu tư — hệ thống kinh tế chỉ của riêng gia đình bạn."
+            "value" : "Phát tiền tiêu vặt, thanh toán, nhận lãi tiết kiệm\nvà cả đầu tư: hệ thống kinh tế chỉ của riêng gia đình bạn."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "发零花钱、支付、拿储蓄利息，\n还能投资——这是只属于你们一家人的经济系统。"
+            "value" : "发零花钱、支付、拿储蓄利息，\n还能投资，这是只属于你们一家人的经济系统。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "發零用錢、付款、領儲蓄利息，\n還能投資——這是只屬於你們一家人的經濟系統。"
+            "value" : "發零用錢、付款、領儲蓄利息，\n還能投資，這是只屬於你們一家人的經濟系統。"
           }
         }
       }
@@ -36968,7 +36968,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Когда ты оставляешь деньги в банке, банк говорит: «Спасибо за доверие!» — и добавляет немного сверху. Эта добавка называется «процентами».\n\nДеньги в кошельке не растут, сколько ни жди. А если положить их на накопительный счёт, каждую неделю добавляются проценты, и деньги растут. Куда лучше положить деньги, которые не нужны прямо сейчас?"
+            "value" : "Когда ты оставляешь деньги в банке, банк говорит: «Спасибо за доверие!» и добавляет немного сверху. Эта добавка называется «процентами».\n\nДеньги в кошельке не растут, сколько ни жди. А если положить их на накопительный счёт, каждую неделю добавляются проценты, и деньги растут. Куда лучше положить деньги, которые не нужны прямо сейчас?"
           }
         },
         "sv" : {
@@ -40109,7 +40109,7 @@
         }
       }
     },
-    "일찍, 꾸준히 — 이게 복리의 비밀이에요." : {
+    "일찍, 꾸준히. 이게 복리의 비밀이에요." : {
       "comment" : "EducationView.swift:90",
       "localizations" : {
         "ar" : {
@@ -40121,37 +40121,37 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Začít brzy a vydržet — to je tajemství složeného úročení."
+            "value" : "Začít brzy a vydržet. To je tajemství složeného úročení."
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Start tidligt og hold ved – det er hemmeligheden bag renters rente."
+            "value" : "Start tidligt og hold ved. Det er hemmeligheden bag renters rente."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Früh anfangen, dranbleiben – das ist das Geheimnis des Zinseszinses."
+            "value" : "Früh anfangen, dranbleiben. Das ist das Geheimnis des Zinseszinses."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ξεκίνα νωρίς, συνέχισε σταθερά – αυτό είναι το μυστικό του ανατοκισμού."
+            "value" : "Ξεκίνα νωρίς, συνέχισε σταθερά. Αυτό είναι το μυστικό του ανατοκισμού."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Start early, keep going – that’s the secret of compound interest."
+            "value" : "Start early, keep going. That’s the secret of compound interest."
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Start early, keep going – that’s the secret of compound interest."
+            "value" : "Start early, keep going. That’s the secret of compound interest."
           }
         },
         "es" : {
@@ -40163,7 +40163,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Aloita ajoissa ja jatka sinnikkäästi – se on korkoa korolle -ilmiön salaisuus."
+            "value" : "Aloita ajoissa ja jatka sinnikkäästi. Se on korkoa korolle -ilmiön salaisuus."
           }
         },
         "fr" : {
@@ -40175,7 +40175,7 @@
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mulai lebih awal dan konsisten – itulah rahasia bunga majemuk."
+            "value" : "Mulai lebih awal dan konsisten. Itulah rahasia bunga majemuk."
           }
         },
         "it" : {
@@ -40193,25 +40193,25 @@
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "일찍, 꾸준히 — 이게 복리의 비밀이에요."
+            "value" : "일찍, 꾸준히. 이게 복리의 비밀이에요."
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Start tidlig og hold ut – det er hemmeligheten bak rentes rente."
+            "value" : "Start tidlig og hold ut. Det er hemmeligheten bak rentes rente."
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Vroeg beginnen en volhouden – dat is het geheim van rente op rente."
+            "value" : "Vroeg beginnen en volhouden. Dat is het geheim van rente op rente."
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Zacząć wcześnie i wytrwać – oto sekret procentu składanego."
+            "value" : "Zacząć wcześnie i wytrwać. Oto sekret procentu składanego."
           }
         },
         "pt-BR" : {
@@ -40223,19 +40223,19 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Начинать рано и не бросать — вот секрет сложных процентов."
+            "value" : "Начинать рано и не бросать. Вот секрет сложных процентов."
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Börja tidigt och håll i – det är hemligheten bakom ränta på ränta."
+            "value" : "Börja tidigt och håll i. Det är hemligheten bakom ränta på ränta."
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "เริ่มเร็ว ทำต่อเนื่อง — นี่คือความลับของดอกเบี้ยทบต้น"
+            "value" : "เริ่มเร็ว ทำต่อเนื่อง นี่คือความลับของดอกเบี้ยทบต้น"
           }
         },
         "tr" : {
@@ -40247,19 +40247,19 @@
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bắt đầu sớm, đều đặn — đó là bí quyết của lãi kép."
+            "value" : "Bắt đầu sớm, đều đặn. Đó là bí quyết của lãi kép."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "早开始、坚持下去——这就是复利的秘密。"
+            "value" : "早开始、坚持下去。这就是复利的秘密。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "早開始、堅持下去——這就是複利的秘密。"
+            "value" : "早開始、堅持下去。這就是複利的秘密。"
           }
         }
       }
@@ -41981,13 +41981,13 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Loni stála sladkost 1 000. Letos stojí 1 100. A sladkost není větší! Když ceny takhle rostou, říká se tomu „inflace“.\n\nČíslo na tvých penězích zůstalo stejné, ale koupíš za ně míň. Jako když z balónku uniká vzduch, síla peněz slábne. Proto když necháš peníze jen tak ležet v peněžence, pomalu na to doplácíš. Aby si peníze udržely sílu, musí jich přibývat rychleji, než rostou ceny — díky úrokům nebo investování."
+            "value" : "Loni stála sladkost 1 000. Letos stojí 1 100. A sladkost není větší! Když ceny takhle rostou, říká se tomu „inflace“.\n\nČíslo na tvých penězích zůstalo stejné, ale koupíš za ně míň. Jako když z balónku uniká vzduch, síla peněz slábne. Proto když necháš peníze jen tak ležet v peněžence, pomalu na to doplácíš. Aby si peníze udržely sílu, musí jich přibývat rychleji, než rostou ceny, díky úrokům nebo investování."
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sidste år kostede en slikpose 1.000. I år koster den 1.100. Og slikposen er ikke blevet større! Når priserne stiger sådan, kaldes det “inflation”.\n\nTallet på dine penge er det samme, men du kan købe mindre. Som luften, der siver ud af en ballon, bliver pengenes kraft svagere. Derfor taber du lidt, hvis pengene bare ligger i pungen. For at bevare deres kraft skal du få dem til at vokse hurtigere end priserne – med renter eller investering."
+            "value" : "Sidste år kostede en slikpose 1.000. I år koster den 1.100. Og slikposen er ikke blevet større! Når priserne stiger sådan, kaldes det “inflation”.\n\nTallet på dine penge er det samme, men du kan købe mindre. Som luften, der siver ud af en ballon, bliver pengenes kraft svagere. Derfor taber du lidt, hvis pengene bare ligger i pungen. For at bevare deres kraft skal du få dem til at vokse hurtigere end priserne, med renter eller investering."
           }
         },
         "de" : {
@@ -41999,19 +41999,19 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Πέρσι ένα γλυκό κόστιζε 1.000. Φέτος κοστίζει 1.100. Και το γλυκό δεν έγινε μεγαλύτερο! Όταν οι τιμές ανεβαίνουν έτσι, λέγεται «πληθωρισμός».\n\nΟ αριθμός στα χρήματά σου μένει ίδιος, αλλά αγοράζεις λιγότερα. Όπως ο αέρας που φεύγει από ένα μπαλόνι, η δύναμη των χρημάτων εξασθενεί. Γι’ αυτό, αν αφήνεις τα χρήματα ακίνητα στο πορτοφόλι, χάνεις σιγά σιγά. Για να διατηρήσεις τη δύναμή τους, πρέπει να τα μεγαλώνεις πιο γρήγορα από τις τιμές – με τόκους ή επένδυση."
+            "value" : "Πέρσι ένα γλυκό κόστιζε 1.000. Φέτος κοστίζει 1.100. Και το γλυκό δεν έγινε μεγαλύτερο! Όταν οι τιμές ανεβαίνουν έτσι, λέγεται «πληθωρισμός».\n\nΟ αριθμός στα χρήματά σου μένει ίδιος, αλλά αγοράζεις λιγότερα. Όπως ο αέρας που φεύγει από ένα μπαλόνι, η δύναμη των χρημάτων εξασθενεί. Γι’ αυτό, αν αφήνεις τα χρήματα ακίνητα στο πορτοφόλι, χάνεις σιγά σιγά. Για να διατηρήσεις τη δύναμή τους, πρέπει να τα μεγαλώνεις πιο γρήγορα από τις τιμές, με τόκους ή επένδυση."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Last year a snack cost 1,000. This year it costs 1,100. The snack didn’t get bigger! When prices go up like this, it’s called “inflation”.\n\nThe number on your money stays the same, but you can buy less with it. Like air leaking out of a balloon, your money gets weaker. So just leaving money in your wallet slowly loses value. To protect its power, you need to grow it faster than prices rise – with interest or investing."
+            "value" : "Last year a snack cost 1,000. This year it costs 1,100. The snack didn’t get bigger! When prices go up like this, it’s called “inflation”.\n\nThe number on your money stays the same, but you can buy less with it. Like air leaking out of a balloon, your money gets weaker. So just leaving money in your wallet slowly loses value. To protect its power, you need to grow it faster than prices rise, with interest or investing."
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Last year a snack cost 1,000. This year it costs 1,100. The snack didn’t get bigger! When prices go up like this, it’s called “inflation”.\n\nThe number on your money stays the same, but you can buy less with it. Like air leaking out of a balloon, your money gets weaker. So just leaving money in your wallet slowly loses value. To protect its power, you need to grow it faster than prices rise – with interest or investing."
+            "value" : "Last year a snack cost 1,000. This year it costs 1,100. The snack didn’t get bigger! When prices go up like this, it’s called “inflation”.\n\nThe number on your money stays the same, but you can buy less with it. Like air leaking out of a balloon, your money gets weaker. So just leaving money in your wallet slowly loses value. To protect its power, you need to grow it faster than prices rise, with interest or investing."
           }
         },
         "es" : {
@@ -42023,7 +42023,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Viime vuonna karkki maksoi 1 000. Tänä vuonna se maksaa 1 100. Eikä karkki ole tullut suuremmaksi! Kun hinnat nousevat näin, sitä kutsutaan ”inflaatioksi”.\n\nRahasummasi pysyy samana, mutta sillä saa vähemmän. Rahan voima heikkenee, kuin ilma karkaisi ilmapallosta. Siksi jos jätät rahat vain makaamaan lompakkoon, menetät pikkuhiljaa niiden arvoa. Jotta rahan voima säilyy, sen on kasvettava hintoja nopeammin – koron tai sijoittamisen avulla."
+            "value" : "Viime vuonna karkki maksoi 1 000. Tänä vuonna se maksaa 1 100. Eikä karkki ole tullut suuremmaksi! Kun hinnat nousevat näin, sitä kutsutaan ”inflaatioksi”.\n\nRahasummasi pysyy samana, mutta sillä saa vähemmän. Rahan voima heikkenee, kuin ilma karkaisi ilmapallosta. Siksi jos jätät rahat vain makaamaan lompakkoon, menetät pikkuhiljaa niiden arvoa. Jotta rahan voima säilyy, sen on kasvettava hintoja nopeammin, koron tai sijoittamisen avulla."
           }
         },
         "fr" : {
@@ -42035,7 +42035,7 @@
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tahun lalu sebungkus camilan harganya 1.000. Tahun ini 1.100. Padahal camilannya tidak jadi lebih besar! Kalau harga barang naik seperti ini, namanya “inflasi”.\n\nAngka di uangmu sama, tetapi yang bisa dibeli jadi lebih sedikit. Seperti udara yang keluar dari balon, kekuatan uang melemah. Jadi kalau uang hanya didiamkan di dompet, kamu rugi sedikit demi sedikit. Untuk menjaga kekuatannya, uang harus dikembangkan lebih cepat daripada kenaikan harga – lewat bunga atau investasi."
+            "value" : "Tahun lalu sebungkus camilan harganya 1.000. Tahun ini 1.100. Padahal camilannya tidak jadi lebih besar! Kalau harga barang naik seperti ini, namanya “inflasi”.\n\nAngka di uangmu sama, tetapi yang bisa dibeli jadi lebih sedikit. Seperti udara yang keluar dari balon, kekuatan uang melemah. Jadi kalau uang hanya didiamkan di dompet, kamu rugi sedikit demi sedikit. Untuk menjaga kekuatannya, uang harus dikembangkan lebih cepat daripada kenaikan harga, lewat bunga atau investasi."
           }
         },
         "it" : {
@@ -42059,19 +42059,19 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "I fjor kostet en godtepose 1000. I år koster den 1100. Og godteposen har ikke blitt større! Når prisene stiger slik, kalles det «inflasjon».\n\nTallet på pengene dine er det samme, men du kan kjøpe mindre. Akkurat som når luften siver ut av en ballong, blir pengenes kjøpekraft svakere. Derfor taper du litt hvis pengene bare ligger i lommeboken. For å bevare kjøpekraften må du la dem vokse raskere enn prisene – med renter eller investering."
+            "value" : "I fjor kostet en godtepose 1000. I år koster den 1100. Og godteposen har ikke blitt større! Når prisene stiger slik, kalles det «inflasjon».\n\nTallet på pengene dine er det samme, men du kan kjøpe mindre. Akkurat som når luften siver ut av en ballong, blir pengenes kjøpekraft svakere. Derfor taper du litt hvis pengene bare ligger i lommeboken. For å bevare kjøpekraften må du la dem vokse raskere enn prisene, med renter eller investering."
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Vorig jaar kostte een snoepje 1.000. Dit jaar kost het 1.100. En het snoepje is niet groter geworden! Als prijzen zo stijgen, heet dat ‘inflatie’.\n\nHet getal op je geld blijft hetzelfde, maar je kunt er minder mee kopen. Zoals lucht uit een ballon ontsnapt, wordt de kracht van geld zwakker. Als je geld dus gewoon in je portemonnee laat zitten, verlies je beetje bij beetje. Om de kracht te behouden, moet je het sneller laten groeien dan de prijzen stijgen – met rente of beleggen."
+            "value" : "Vorig jaar kostte een snoepje 1.000. Dit jaar kost het 1.100. En het snoepje is niet groter geworden! Als prijzen zo stijgen, heet dat ‘inflatie’.\n\nHet getal op je geld blijft hetzelfde, maar je kunt er minder mee kopen. Zoals lucht uit een ballon ontsnapt, wordt de kracht van geld zwakker. Als je geld dus gewoon in je portemonnee laat zitten, verlies je beetje bij beetje. Om de kracht te behouden, moet je het sneller laten groeien dan de prijzen stijgen, met rente of beleggen."
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "W zeszłym roku batonik kosztował 1000. W tym roku kosztuje 1100. A batonik wcale nie jest większy! Gdy ceny tak rosną, nazywa się to „inflacją”.\n\nLiczba na twoich pieniądzach jest ta sama, ale kupisz za nie mniej. Jak powietrze uchodzące z balonika, moc pieniędzy słabnie. Dlatego jeśli pieniądze po prostu leżą w portfelu, powoli na tym tracisz. Żeby zachować ich moc, trzeba pomnażać je szybciej, niż rosną ceny – odsetkami albo inwestowaniem."
+            "value" : "W zeszłym roku batonik kosztował 1000. W tym roku kosztuje 1100. A batonik wcale nie jest większy! Gdy ceny tak rosną, nazywa się to „inflacją”.\n\nLiczba na twoich pieniądzach jest ta sama, ale kupisz za nie mniej. Jak powietrze uchodzące z balonika, moc pieniędzy słabnie. Dlatego jeśli pieniądze po prostu leżą w portfelu, powoli na tym tracisz. Żeby zachować ich moc, trzeba pomnażać je szybciej, niż rosną ceny, odsetkami albo inwestowaniem."
           }
         },
         "pt-BR" : {
@@ -42083,13 +42083,13 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "В прошлом году сладость стоила 1000. В этом году она стоит 1100. А сладость не стала больше! Когда цены растут так, это называется «инфляцией».\n\nЧисло на твоих деньгах то же, а купить можно меньше. Как из шарика выходит воздух, сила денег слабеет. Поэтому если просто держать деньги в кошельке, потихоньку теряешь. Чтобы сохранить их силу, нужно увеличивать их быстрее, чем растут цены, — с помощью процентов или инвестиций."
+            "value" : "В прошлом году сладость стоила 1000. В этом году она стоит 1100. А сладость не стала больше! Когда цены растут так, это называется «инфляцией».\n\nЧисло на твоих деньгах то же, а купить можно меньше. Как из шарика выходит воздух, сила денег слабеет. Поэтому если просто держать деньги в кошельке, потихоньку теряешь. Чтобы сохранить их силу, нужно увеличивать их быстрее, чем растут цены, с помощью процентов или инвестиций."
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "I fjol kostade en påse godis 1 000. I år kostar den 1 100. Och påsen har inte blivit större! När priserna stiger så kallas det ”inflation”.\n\nSiffran på dina pengar är densamma, men du kan köpa mindre. Precis som när luften pyser ut ur en ballong blir pengarnas kraft svagare. Därför förlorar du lite om pengarna bara ligger i plånboken. För att behålla kraften måste du låta dem växa snabbare än priserna – med ränta eller genom att investera."
+            "value" : "I fjol kostade en påse godis 1 000. I år kostar den 1 100. Och påsen har inte blivit större! När priserna stiger så kallas det ”inflation”.\n\nSiffran på dina pengar är densamma, men du kan köpa mindre. Precis som när luften pyser ut ur en ballong blir pengarnas kraft svagare. Därför förlorar du lite om pengarna bara ligger i plånboken. För att behålla kraften måste du låta dem växa snabbare än priserna, med ränta eller genom att investera."
           }
         },
         "th" : {
@@ -53412,13 +53412,13 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "At investere er som at plante penge. Hvis frøet vokser godt, bliver det til et stort træ – men det kan også visne. Når man investerer, kan pengene både vokse og svinde – det er forskellen på at investere og at spare op.\n\nHusk den regel: Jo mere man kan vinde, jo mere kan man også tabe. Og hvis du lægger alle æggene i den samme kurv, går de alle i stykker, hvis du taber den. Fordel dem (spredning). Plant kun, hvad du kan tåle at miste."
+            "value" : "At investere er som at plante penge. Hvis frøet vokser godt, bliver det til et stort træ, men det kan også visne. Når man investerer, kan pengene både vokse og svinde, det er forskellen på at investere og at spare op.\n\nHusk den regel: Jo mere man kan vinde, jo mere kan man også tabe. Og hvis du lægger alle æggene i den samme kurv, går de alle i stykker, hvis du taber den. Fordel dem (spredning). Plant kun, hvad du kan tåle at miste."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Geld anzulegen ist, als würdest du Geld pflanzen. Wächst der Samen gut, wird ein großer Baum daraus – er kann aber auch verwelken. Anders als beim Sparen kann dein Geld bei der Geldanlage mehr oder weniger werden.\n\nMerk dir diese Regel: Wer viel gewinnen kann, kann auch viel verlieren. Und wenn du alle Eier in einen Korb legst, sind sie alle kaputt, sobald er fällt. Verteile sie (Streuung). Pflanze nur so viel, wie du verlieren kannst."
+            "value" : "Geld anzulegen ist, als würdest du Geld pflanzen. Wächst der Samen gut, wird ein großer Baum daraus, er kann aber auch verwelken. Anders als beim Sparen kann dein Geld bei der Geldanlage mehr oder weniger werden.\n\nMerk dir diese Regel: Wer viel gewinnen kann, kann auch viel verlieren. Und wenn du alle Eier in einen Korb legst, sind sie alle kaputt, sobald er fällt. Verteile sie (Streuung). Pflanze nur so viel, wie du verlieren kannst."
           }
         },
         "el" : {
@@ -53430,13 +53430,13 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Investing is like planting money. If the seed grows well, it becomes a big tree – but it can wither too. Unlike saving, investing can make your money grow or shrink.\n\nRemember this rule: the more you could gain, the more you could lose. And if you put all your eggs in one basket, they all break when you drop it. Spread them out (diversify). Only plant what you can afford to lose."
+            "value" : "Investing is like planting money. If the seed grows well, it becomes a big tree, but it can wither too. Unlike saving, investing can make your money grow or shrink.\n\nRemember this rule: the more you could gain, the more you could lose. And if you put all your eggs in one basket, they all break when you drop it. Spread them out (diversify). Only plant what you can afford to lose."
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Investing is like planting money. If the seed grows well, it becomes a big tree – but it can wither too. Unlike saving, investing can make your money grow or shrink.\n\nRemember this rule: the more you could gain, the more you could lose. And if you put all your eggs in one basket, they all break when you drop it. Spread them out (diversify). Only plant what you can afford to lose."
+            "value" : "Investing is like planting money. If the seed grows well, it becomes a big tree, but it can wither too. Unlike saving, investing can make your money grow or shrink.\n\nRemember this rule: the more you could gain, the more you could lose. And if you put all your eggs in one basket, they all break when you drop it. Spread them out (diversify). Only plant what you can afford to lose."
           }
         },
         "es" : {
@@ -53448,7 +53448,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sijoittaminen on kuin rahan istuttamista. Jos siemen kasvaa hyvin, siitä tulee iso puu – mutta se voi myös kuihtua. Toisin kuin säästäminen, sijoittaminen voi kasvattaa tai pienentää rahaa.\n\nMuista tämä sääntö: mitä enemmän voi ansaita, sitä enemmän voi myös menettää. Ja jos laitat kaikki munat samaan koriin, ne kaikki menevät rikki, kun kori putoaa. Jaa ne eri koreihin (hajautus). Istuta vain sen verran, minkä voit menettää."
+            "value" : "Sijoittaminen on kuin rahan istuttamista. Jos siemen kasvaa hyvin, siitä tulee iso puu, mutta se voi myös kuihtua. Toisin kuin säästäminen, sijoittaminen voi kasvattaa tai pienentää rahaa.\n\nMuista tämä sääntö: mitä enemmän voi ansaita, sitä enemmän voi myös menettää. Ja jos laitat kaikki munat samaan koriin, ne kaikki menevät rikki, kun kori putoaa. Jaa ne eri koreihin (hajautus). Istuta vain sen verran, minkä voit menettää."
           }
         },
         "fr" : {
@@ -53484,13 +53484,13 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Å investere er som å plante penger. Hvis frøet vokser godt, blir det et stort tre – men det kan også visne. I motsetning til sparing kan pengene øke eller minke når man investerer.\n\nHusk denne regelen: Jo mer du kan tjene, jo mer kan du også tape. Og hvis du legger alle eggene i én kurv, knuser alle hvis du mister den. Fordel dem (risikospredning). Plant bare det du tåler å tape."
+            "value" : "Å investere er som å plante penger. Hvis frøet vokser godt, blir det et stort tre, men det kan også visne. I motsetning til sparing kan pengene øke eller minke når man investerer.\n\nHusk denne regelen: Jo mer du kan tjene, jo mer kan du også tape. Og hvis du legger alle eggene i én kurv, knuser alle hvis du mister den. Fordel dem (risikospredning). Plant bare det du tåler å tape."
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Beleggen is als geld planten. Als het zaadje goed groeit, wordt het een grote boom – maar het kan ook verwelken. Anders dan bij sparen kan je geld bij beleggen groeien of krimpen.\n\nOnthoud deze regel: hoe meer je kunt winnen, hoe meer je ook kunt verliezen. En als je alle eieren in één mandje legt, zijn ze allemaal kapot als het valt. Verdeel ze (spreiden). Plant alleen wat je kunt missen."
+            "value" : "Beleggen is als geld planten. Als het zaadje goed groeit, wordt het een grote boom, maar het kan ook verwelken. Anders dan bij sparen kan je geld bij beleggen groeien of krimpen.\n\nOnthoud deze regel: hoe meer je kunt winnen, hoe meer je ook kunt verliezen. En als je alle eieren in één mandje legt, zijn ze allemaal kapot als het valt. Verdeel ze (spreiden). Plant alleen wat je kunt missen."
           }
         },
         "pl" : {
@@ -53508,7 +53508,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Вложить деньги — всё равно что посадить деньги. Если семечко хорошо растёт, вырастет большое дерево, но оно может и завять. В отличие от накоплений, при инвестициях деньги могут и вырасти, и уменьшиться.\n\nЗапомни главное правило: чем больше можно заработать, тем больше можно потерять. И если положить все яйца в одну корзину, при падении разобьются все. Раскладывай по разным корзинам (диверсификация). Сажай только столько, сколько не жалко потерять."
+            "value" : "Вложить деньги это всё равно что посадить деньги. Если семечко хорошо растёт, вырастет большое дерево, но оно может и завять. В отличие от накоплений, при инвестициях деньги могут и вырасти, и уменьшиться.\n\nЗапомни главное правило: чем больше можно заработать, тем больше можно потерять. И если положить все яйца в одну корзину, при падении разобьются все. Раскладывай по разным корзинам (диверсификация). Сажай только столько, сколько не жалко потерять."
           }
         },
         "sv" : {
@@ -55523,7 +55523,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Сильно колеблется — до ±15 %% в день! Можно много заработать и много потерять."
+            "value" : "Сильно колеблется: до ±15 %% в день! Можно много заработать и много потерять."
           }
         },
         "sv" : {
@@ -58003,7 +58003,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "🌱 %@, приглашаем вас в «Карманные деньги»!\n\nДавайте вместе пользоваться домашней валютой «%@»:\n• Копите карманные деньги и платите ими 💸\n• Если копить, каждую неделю начисляется %@%% 🏦\n• Узнавайте об экономике на примере инвестиций 📈\n\nОткройте приложение «Карманные деньги» на устройстве с той же учётной записью iCloud, что и у родителей, — и вы сразу сможете присоединиться!"
+            "value" : "🌱 %@, приглашаем вас в «Карманные деньги»!\n\nДавайте вместе пользоваться домашней валютой «%@»:\n• Копите карманные деньги и платите ими 💸\n• Если копить, каждую неделю начисляется %@%% 🏦\n• Узнавайте об экономике на примере инвестиций 📈\n\nОткройте приложение «Карманные деньги» на устройстве с той же учётной записью iCloud, что и у родителей, и вы сразу сможете присоединиться!"
           }
         },
         "sv" : {
@@ -59767,7 +59767,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "💡 Priserne ændrer sig én gang om dagen. Køber man billigt og sælger dyrt, får man gevinst – gør man det modsatte, får man tab!"
+            "value" : "💡 Priserne ændrer sig én gang om dagen. Køber man billigt og sælger dyrt, får man gevinst. Gør man det modsatte, får man tab!"
           }
         },
         "de" : {
@@ -59785,13 +59785,13 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "💡 Prices change once a day. Buy low and sell high to make a profit – the other way around is a loss!"
+            "value" : "💡 Prices change once a day. Buy low and sell high to make a profit. The other way around is a loss!"
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "💡 Prices change once a day. Buy low and sell high to make a profit – the other way round is a loss!"
+            "value" : "💡 Prices change once a day. Buy low and sell high to make a profit. The other way round is a loss!"
           }
         },
         "es" : {
@@ -59863,7 +59863,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "💡 Цены меняются раз в день. Купить дёшево и продать дорого — прибыль, наоборот — убыток!"
+            "value" : "💡 Цены меняются раз в день. Купишь дёшево и продашь дорого, будет прибыль, а наоборот будет убыток!"
           }
         },
         "sv" : {
@@ -62247,7 +62247,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kann stark steigen – oder stark fallen! Hier musst du ein Risiko eingehen."
+            "value" : "Kann stark steigen oder stark fallen! Hier musst du ein Risiko eingehen."
           }
         },
         "fr" : {
@@ -62295,7 +62295,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kan stige meget – eller falde meget! Kun for dem, der tør tage en risiko."
+            "value" : "Kan stige meget eller falde meget! Kun for dem, der tør tage en risiko."
           }
         },
         "el" : {
@@ -62319,7 +62319,7 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kan stige mye – eller falle mye! Et produkt der du må tåle risiko."
+            "value" : "Kan stige mye eller falle mye! Et produkt der du må tåle risiko."
           }
         },
         "nl" : {
@@ -62337,7 +62337,7 @@
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kan stiga mycket – eller falla mycket! Bara för dig som vågar ta en risk."
+            "value" : "Kan stiga mycket eller falla mycket! Bara för dig som vågar ta en risk."
           }
         },
         "tr" : {
@@ -68038,7 +68038,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Вы — центральный банк. Двое детей получают карманные деньги, копят и получают проценты"
+            "value" : "Вы в роли центрального банка. Двое детей получают карманные деньги, копят и получают проценты"
           }
         },
         "sv" : {
@@ -72260,7 +72260,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Бесплатно — не больше %lld детей. С Plus можно добавить всех."
+            "value" : "Бесплатно: не больше %lld детей. С Plus можно добавить всех."
           }
         },
         "sv" : {
@@ -74628,7 +74628,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Подписка продлевается автоматически по той же цене, если не отменить её минимум за 24 часа до конца периода; оплата списывается с вашего Аккаунта Apple. Если вы оформляете годовую подписку впервые, первый год стоит дешевле, а затем она продлевается по обычной цене. Отменить подписку и управлять ею можно в настройках учётной записи App Store. «Навсегда» — это разовый платёж, а не подписка."
+            "value" : "Подписка продлевается автоматически по той же цене, если не отменить её минимум за 24 часа до конца периода; оплата списывается с вашего Аккаунта Apple. Если вы оформляете годовую подписку впервые, первый год стоит дешевле, а затем она продлевается по обычной цене. Отменить подписку и управлять ею можно в настройках учётной записи App Store. «Навсегда» это разовый платёж, а не подписка."
           }
         },
         "sv" : {

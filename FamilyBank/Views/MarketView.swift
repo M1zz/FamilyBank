@@ -76,7 +76,7 @@ struct MarketView: View {
                             .chartYScale(domain: .automatic(includesZero: false))
                             .frame(height: 140)
                             Text("물가가 오르면 같은 돈으로 살 수 있는 게 줄어들어요")
-                                .font(.caption)
+                                .font(.body)
                                 .foregroundStyle(.secondary)
                         }
                         .card()
@@ -90,7 +90,7 @@ struct MarketView: View {
                                 .accessibilityAddTraits(.isHeader)
                             Spacer()
                             Text("≈ \(settings.wonValue(ofCoins: totalCirculation).comma)원")
-                                .font(.caption)
+                                .font(.body)
                                 .foregroundStyle(.secondary)
                         }
                         MoneyText(amount: totalCirculation, currencyName: settings.currencyName, font: .title2)
@@ -118,7 +118,7 @@ struct MarketView: View {
                                 Text(activeItemCount > 0
                                      ? String(localized: "물품 \(activeItemCount)개 판매 중 · 환율 자동 반영", locale: AppLocale.current)
                                      : String(localized: "아직 물품이 없어요 · 액션 탭에서 추가"))
-                                    .font(.caption)
+                                    .font(.body)
                                     .foregroundStyle(.secondary)
                             }
                             Spacer()
@@ -157,7 +157,7 @@ struct MarketView: View {
                 Text(emoji)
                     .accessibilityHidden(true)
                 Text(title)
-                    .font(.caption)
+                    .font(.body)
                     .foregroundStyle(.secondary)
             }
             Text(value)
@@ -167,7 +167,7 @@ struct MarketView: View {
                 .minimumScaleFactor(0.6)
                 .foregroundStyle(color)
             Text(caption)
-                .font(.caption2)
+                .font(.body)
                 .foregroundStyle(.secondary)
         }
         .frame(maxWidth: .infinity, alignment: .leading)
@@ -180,10 +180,10 @@ struct MarketView: View {
     private func supplyChip(_ label: String, _ amount: Int, _ color: Color) -> some View {
         VStack(spacing: 2) {
             Text(label)
-                .font(.caption2)
+                .font(.body)
                 .foregroundStyle(.secondary)
             Text(amount.comma)
-                .font(.footnote.weight(.bold))
+                .font(.body.weight(.bold))
                 .leeoRolling(amount)
                 .foregroundStyle(color)
         }

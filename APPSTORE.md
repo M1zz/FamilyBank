@@ -536,7 +536,7 @@ Die Familienwährung
 Du bestimmst den Namen deiner Währung, zum Beispiel Bohnen, Sterne oder Münzen. Taschengeld geben oder abziehen geht nur im Elternmodus, der mit einer PIN gesperrt ist.
 
 Bezahlen und Familienladen
-Die Eltern legen fest, was es zu Hause gibt – etwa Snacks, Spielzeit oder Fernsehzeit – und versehen es mit einem Preis.
+Die Eltern legen fest, was es zu Hause gibt, etwa Snacks, Spielzeit oder Fernsehzeit, und versehen es mit einem Preis.
 Kinder suchen sich im Laden etwas aus und bezahlen sofort, oder sie scannen mit der Kamera einen Barcode, den ein Elternteil anzeigt.
 
 Sparen und Zinsen
@@ -550,7 +550,7 @@ Im Tab „Markt“ siehst du Preise, Wechselkurs, Zinssatz, Geldmenge und Anlage
 Jede Geldbewegung wird im Kassenbuch festgehalten und lässt sich nach Datum, Mitglied und Art nachvollziehen.
 
 Lernen
-Ein Elternratgeber in 10 Schritten – von „Wozu braucht man Geld?“ über Bedürfnisse und Wünsche, Opportunitätskosten, Sparen und Zinsen, Zinseszins, Inflation und Geldanlage mit Risiko bis zum Budget – hilft euch, miteinander ins Gespräch zu kommen.
+Ein Elternratgeber in 10 Schritten, von „Wozu braucht man Geld?“ über Bedürfnisse und Wünsche, Opportunitätskosten, Sparen und Zinsen, Zinseszins, Inflation und Geldanlage mit Risiko bis zum Budget, hilft euch, miteinander ins Gespräch zu kommen.
 Mit dem Zinseszins-Rechner und dem Inflations-Experiment kannst du selbst Zahlen ändern und ausprobieren.
 
 Kinderhandy-Modus
@@ -809,7 +809,7 @@ https://m1zz.github.io/FamilyBank/ru/
 
 ### 프로모션 텍스트
 
-Родители — центральный банк, дети — клиенты. Выдавайте карманные деньги в домашней валюте: дети на деле узнают, что такое проценты, и попробуют вкладывать.
+Родители становятся центральным банком, а дети клиентами. Выдавайте карманные деньги в домашней валюте: дети на деле узнают, что такое проценты, и попробуют вкладывать.
 
 ### 설명
 
@@ -820,7 +820,7 @@ https://m1zz.github.io/FamilyBank/ru/
 Название валюты вы выбираете сами: Бобы, Звёзды, Монеты… Выдавать и списывать карманные деньги можно только в родительском режиме, защищённом PIN-кодом.
 
 Оплата и домашний магазин
-Родители задают то, чем пользуются дома, — перекусы, время игр, время у телевизора — и назначают цены.
+Родители задают то, чем пользуются дома (перекусы, время игр, время у телевизора), и назначают цены.
 Ребёнок выбирает в магазине и сразу платит либо сканирует камерой штрихкод, который показывает родитель.
 
 Накопления и проценты
@@ -834,7 +834,7 @@ https://m1zz.github.io/FamilyBank/ru/
 Каждое движение денег записывается в журнал, и его можно просмотреть по датам, участникам и видам операций.
 
 Учёба
-Руководство для родителей из 10 шагов — от вопроса «Зачем нужны деньги?» через нужды и желания, альтернативную стоимость, накопления и проценты, сложные проценты, инфляцию, вложения и риск до составления бюджета — поможет поговорить с ребёнком.
+Руководство для родителей из 10 шагов, от вопроса «Зачем нужны деньги?» через нужды и желания, альтернативную стоимость, накопления и проценты, сложные проценты, инфляцию, вложения и риск до составления бюджета, поможет поговорить с ребёнком.
 В калькуляторе сложных процентов и в опыте с инфляцией можно самим менять числа и экспериментировать.
 
 Режим телефона ребёнка
@@ -848,7 +848,7 @@ Plus: Сколько угодно детей · Сколько угодно то
 Pro: Всё из Plus · Автовыдача карманных денег · Цель накоплений · Оплата по штрихкоду · Рост цен на практике · Синхронизация устройств через iCloud
 
 Подписки
-Карманные деньги Plus и Pro — подписки с автопродлением. Оплата списывается с вашего Apple Account, а подписка продлевается, если не отменить её минимум за 24 часа до конца периода. Управлять подпиской и отменить её можно в Настройках.
+Карманные деньги Plus и Pro это подписки с автопродлением. Оплата списывается с вашего Apple Account, а подписка продлевается, если не отменить её минимум за 24 часа до конца периода. Управлять подпиской и отменить её можно в Настройках.
 Условия использования (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 Политика конфиденциальности: https://m1zz.github.io/FamilyBank/ru/privacy.html
 
@@ -1260,7 +1260,7 @@ Markkina-välilehti näyttää yhdellä silmäyksellä kotinne hinnat, valuuttak
 Jokainen rahan liike kirjataan kirjanpitoon, ja sitä voi selata päivän, jäsenen ja tyypin mukaan.
 
 Opi
-Vanhempien opas 10 vaiheessa – kysymyksestä ”Miksi rahaa tarvitaan?” tarpeisiin ja toiveisiin, vaihtoehtoiskustannukseen, säästämiseen ja korkoon, korkoa korolle -ilmiöön, inflaatioon, sijoittamiseen ja riskiin sekä budjetin tekemiseen – auttaa keskustelemaan lapsen kanssa.
+Vanhempien opas 10 vaiheessa, kysymyksestä ”Miksi rahaa tarvitaan?” tarpeisiin ja toiveisiin, vaihtoehtoiskustannukseen, säästämiseen ja korkoon, korkoa korolle -ilmiöön, inflaatioon, sijoittamiseen ja riskiin sekä budjetin tekemiseen, auttaa keskustelemaan lapsen kanssa.
 Korkoa korolle -laskimessa ja inflaatiokokeessa voit itse muuttaa lukuja ja kokeilla.
 
 Lapsen puhelimen tila
@@ -1544,7 +1544,7 @@ Karta Rynek pokazuje na jednym ekranie ceny w domu, kurs wymiany, odsetki, iloś
 Każdy ruch pieniędzy trafia do księgi i można go przejrzeć według daty, członka i rodzaju.
 
 Nauka
-Przewodnik dla rodziców w 10 krokach – od pytania „Po co nam pieniądze?” przez potrzeby i zachcianki, koszt alternatywny, oszczędzanie i odsetki, procent składany, inflację, inwestowanie i ryzyko aż po budżet – pomaga rozmawiać z dzieckiem.
+Przewodnik dla rodziców w 10 krokach, od pytania „Po co nam pieniądze?” przez potrzeby i zachcianki, koszt alternatywny, oszczędzanie i odsetki, procent składany, inflację, inwestowanie i ryzyko aż po budżet, pomaga rozmawiać z dzieckiem.
 W kalkulatorze procentu składanego i eksperymencie z inflacją możesz sam zmieniać liczby i eksperymentować.
 
 Tryb telefonu dziecka

@@ -40,7 +40,7 @@ struct ItemBarcodeListSheet: View {
             List {
                 if activeItems.isEmpty {
                     Text("등록된 물품이 없어요. 먼저 '물품 추가'로 가게에 물품을 등록해 주세요.")
-                        .font(.subheadline)
+                        .font(.body)
                         .foregroundStyle(.secondary)
                 } else {
                     ForEach(activeItems) { item in
@@ -53,9 +53,9 @@ struct ItemBarcodeListSheet: View {
                                     .accessibilityHidden(true)
                                 VStack(alignment: .leading, spacing: 2) {
                                     Text(item.name)
-                                        .font(.subheadline.weight(.medium))
+                                        .font(.body.weight(.medium))
                                     Text("\(settings.coinPrice(forWon: item.priceWon).comma) \(settings.currencyName)")
-                                        .font(.caption)
+                                        .font(.body)
                                         .foregroundStyle(.secondary)
                                 }
                             }
@@ -104,7 +104,7 @@ struct ItemBarcodeView: View {
                     .font(.title3.weight(.semibold))
                     .foregroundStyle(.tint)
                 Text("실제 가격 \(item.priceWon.comma)원")
-                    .font(.caption)
+                    .font(.body)
                     .foregroundStyle(.secondary)
             }
 
@@ -122,7 +122,7 @@ struct ItemBarcodeView: View {
             }
 
             Text("자녀가 '찍어서 결제'로 이 바코드를 찍으면\n지갑에서 \(settings.currencyName)이 빠져나가요")
-                .font(.subheadline)
+                .font(.body)
                 .foregroundStyle(.secondary)
                 .multilineTextAlignment(.center)
 
@@ -172,7 +172,7 @@ struct ScanPayView: View {
                         .frame(width: 240, height: 240)
                         .accessibilityHidden(true)
                     Text("물품 바코드를 네모 안에 맞춰 주세요")
-                        .font(.subheadline.weight(.semibold))
+                        .font(.body.weight(.semibold))
                         .foregroundStyle(.white)
                         .padding(.horizontal, 14)
                         .padding(.vertical, 8)
@@ -180,7 +180,7 @@ struct ScanPayView: View {
                         .padding(.top, 16)
                     Spacer()
                     Text("내 지갑: \(payer.balance.comma) \(settings.currencyName)")
-                        .font(.subheadline.weight(.bold))
+                        .font(.body.weight(.bold))
                         .leeoRolling(payer.balance)
                         .foregroundStyle(.white)
                         .padding(.horizontal, 16)
@@ -215,7 +215,7 @@ struct ScanPayView: View {
 
     private var confirmTitle: String {
         guard let item = scannedItem else { return "" }
-        return String(localized: "\(item.emoji) \(item.name) — \(settings.coinPrice(forWon: item.priceWon).comma) \(settings.currencyName)을(를) 낼까요?")
+        return String(localized: "\(item.emoji) \(item.name): \(settings.coinPrice(forWon: item.priceWon).comma) \(settings.currencyName)을(를) 낼까요?")
     }
 
     private func handleScan(_ code: String) {

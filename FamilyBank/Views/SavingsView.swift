@@ -114,7 +114,7 @@ struct SavingsView: View {
 
                         if let last = projection.last {
                             Text("12주 뒤 예상: \(last.value.comma) \(settings.currencyName) (+\((last.value - member.savings).comma))")
-                                .font(.subheadline.weight(.semibold))
+                                .font(.body.weight(.semibold))
                                 .foregroundStyle(Color("Plum"))
                         }
                     }
