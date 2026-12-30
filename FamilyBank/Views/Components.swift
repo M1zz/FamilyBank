@@ -167,7 +167,7 @@ struct MoneyText: View {
                 .font(font.weight(.bold))
                 .leeoRolling(amount)
             Text(currencyName)
-                .font(.subheadline)
+                .font(.body)
                 .foregroundStyle(.secondary)
         }
     }
@@ -226,22 +226,22 @@ struct TransactionRow: View {
 
             VStack(alignment: .leading, spacing: 2) {
                 Text(tx.displayMemo)
-                    .font(.subheadline.weight(.medium))
+                    .font(.body.weight(.medium))
                     .lineLimit(1)
                 HStack(spacing: 6) {
                     if showMemberName, let name = tx.member?.name {
                         Text(name)
-                            .font(.caption.weight(.semibold))
+                            .font(.body.weight(.semibold))
                             .foregroundStyle(.secondary)
                     }
                     Text(tx.date, format: .dateTime.month().day().hour().minute())
-                        .font(.caption)
+                        .font(.body)
                         .foregroundStyle(.secondary)
                 }
             }
             Spacer()
             Text(verbatim: "\(tx.kind.isIncome ? "+" : "-")\(tx.amount.comma)".ltr)
-                .font(.subheadline.weight(.bold))
+                .font(.body.weight(.bold))
                 .monospacedDigit()
                 .foregroundStyle(tx.kind.isIncome ? Color("Leaf") : Color("Berry"))
         }

@@ -58,7 +58,7 @@ struct OnboardingView: View {
                 .accessibilityAddTraits(.isHeader)
                 .multilineTextAlignment(.center)
             Text("용돈을 주고, 결제하고, 저축 이자를 받고,\n투자도 해 보는 우리 가족만의 경제 시스템이에요.")
-                .font(.subheadline)
+                .font(.body)
                 .foregroundStyle(.secondary)
                 .multilineTextAlignment(.center)
 
@@ -68,7 +68,7 @@ struct OnboardingView: View {
                 TextField("예: 콩, 별, 코인", text: $currencyName)
                     .textFieldStyle(.roundedBorder)
                 Text("예시: 1,000 \(currencyName.isEmpty ? String(localized: "코인") : currencyName)")
-                    .font(.caption)
+                    .font(.body)
                     .foregroundStyle(.secondary)
             }
             .card()
@@ -102,7 +102,7 @@ struct OnboardingView: View {
                 .accessibilityAddTraits(.isHeader)
                 .multilineTextAlignment(.center)
             Text("용돈 지급, 이자율 설정 등은\n이 PIN을 아는 사람만 할 수 있어요.")
-                .font(.subheadline)
+                .font(.body)
                 .foregroundStyle(.secondary)
                 .multilineTextAlignment(.center)
 
@@ -121,7 +121,7 @@ struct OnboardingView: View {
 
             if let errorMessage {
                 Text(errorMessage)
-                    .font(.caption)
+                    .font(.body)
                     .foregroundStyle(Color("Berry"))
             }
 
@@ -162,7 +162,7 @@ struct OnboardingView: View {
                 .font(.title3.weight(.bold))
                 .accessibilityAddTraits(.isHeader)
             Text("부모는 은행(중앙은행) 역할, 자녀는 고객이 돼요.")
-                .font(.subheadline)
+                .font(.body)
                 .foregroundStyle(.secondary)
 
             List {
@@ -173,7 +173,7 @@ struct OnboardingView: View {
                         Text(m.name)
                         Spacer()
                         Text(LocalizedStringKey(m.role.rawValue))
-                            .font(.caption.weight(.semibold))
+                            .font(.body.weight(.semibold))
                             .padding(.horizontal, 8)
                             .padding(.vertical, 4)
                             .background(m.role == .parent ? Color.indigo.opacity(0.15) : Color.green.opacity(0.15))
@@ -190,7 +190,7 @@ struct OnboardingView: View {
 
             if let errorMessage {
                 Text(errorMessage)
-                    .font(.caption)
+                    .font(.body)
                     .foregroundStyle(Color("Berry"))
             }
 

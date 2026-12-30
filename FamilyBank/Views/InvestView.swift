@@ -56,7 +56,7 @@ struct InvestSectionView: View {
                             Spacer()
                             Text("투자 평가액: \(fixedInvestor.investValue.comma) \(settings.currencyName)")
                         }
-                        .font(.caption)
+                        .font(.body)
                         .foregroundStyle(.secondary)
                         .card()
                     } else if !children.isEmpty {
@@ -74,7 +74,7 @@ struct InvestSectionView: View {
                                     Spacer()
                                     Text("투자 평가액: \(investor.investValue.comma) \(settings.currencyName)")
                                 }
-                                .font(.caption)
+                                .font(.body)
                                 .foregroundStyle(.secondary)
                             }
                         }
@@ -88,10 +88,10 @@ struct InvestSectionView: View {
                                 .font(.system(size: 48))
                                 .accessibilityHidden(true)
                             Text("판매 중인 투자 상품이 없어요")
-                                .font(.subheadline)
+                                .font(.body)
                                 .foregroundStyle(.secondary)
                             Text("부모 모드에서 상품을 추가할 수 있어요")
-                                .font(.caption)
+                                .font(.body)
                                 .foregroundStyle(.secondary)
                         }
                         .frame(maxWidth: .infinity)
@@ -109,7 +109,7 @@ struct InvestSectionView: View {
                     }
 
                     Text("💡 시세는 하루에 한 번 바뀌어요. 값이 쌀 때 사서 비쌀 때 팔면 이익, 반대면 손해예요!")
-                        .font(.caption)
+                        .font(.body)
                         .foregroundStyle(.secondary)
                         .frame(maxWidth: .infinity, alignment: .leading)
                         .padding(.horizontal, 4)
@@ -136,7 +136,7 @@ struct ProductCard: View {
                     Text(product.displayName)
                         .font(.headline)
                     Text(product.riskLabel)
-                        .font(.caption)
+                        .font(.body)
                         .foregroundStyle(.secondary)
                 }
                 Spacer()
@@ -145,7 +145,7 @@ struct ProductCard: View {
                         .font(.headline)
                         .monospacedDigit()
                     Text("\(product.changeRate >= 0 ? "▲" : "▼") \(String(format: "%.1f", abs(product.changeRate)))%")
-                        .font(.caption.weight(.bold))
+                        .font(.body.weight(.bold))
                         .foregroundStyle(product.changeRate >= 0 ? Color("Berry") : Color("Piggy"))
                 }
             }
@@ -205,13 +205,13 @@ struct ProductDetailView: View {
                             .font(.title2.weight(.bold))
                             .accessibilityAddTraits(.isHeader)
                         Text(product.riskLabel)
-                            .font(.caption.weight(.semibold))
+                            .font(.body.weight(.semibold))
                             .padding(.horizontal, 10)
                             .padding(.vertical, 4)
                             .background(Color(.tertiarySystemGroupedBackground))
                             .clipShape(Capsule())
                         Text(product.displayDetail)
-                            .font(.subheadline)
+                            .font(.body)
                             .foregroundStyle(.secondary)
                             .multilineTextAlignment(.center)
                     }
@@ -221,14 +221,14 @@ struct ProductDetailView: View {
                     VStack(alignment: .leading, spacing: 8) {
                         AdaptiveStack(alignment: .leading, verticalAlignment: .firstTextBaseline) {
                             Text("현재 가격")
-                                .font(.subheadline.weight(.semibold))
+                                .font(.body.weight(.semibold))
                                 .foregroundStyle(.secondary)
                             Spacer()
                             Text("\(product.price.comma) \(settings.currencyName)")
                                 .font(.title3.weight(.bold))
                                 .monospacedDigit()
                             Text("\(product.changeRate >= 0 ? "▲" : "▼") \(String(format: "%.1f", abs(product.changeRate)))%")
-                                .font(.caption.weight(.bold))
+                                .font(.body.weight(.bold))
                                 .foregroundStyle(product.changeRate >= 0 ? Color("Berry") : Color("Piggy"))
                         }
 
@@ -246,7 +246,7 @@ struct ProductDetailView: View {
                             .frame(height: 180)
                         } else {
                             Text("아직 가격 기록이 부족해요. 내일 다시 확인해 보세요!")
-                                .font(.caption)
+                                .font(.body)
                                 .foregroundStyle(.secondary)
                         }
                     }
@@ -256,28 +256,28 @@ struct ProductDetailView: View {
                     if let investor {
                         VStack(alignment: .leading, spacing: 8) {
                             Text("\(investor.emoji) \(investor.name)의 보유 현황")
-                                .font(.subheadline.weight(.semibold))
+                                .font(.body.weight(.semibold))
                             if let holding, holding.quantity > 0 {
                                 HStack {
                                     Text("\(holding.quantity)주 · 평균 \(holding.avgPrice.comma)")
-                                        .font(.subheadline)
+                                        .font(.body)
                                     Spacer(minLength: 8)
                                     Text(verbatim: "\(holding.profit >= 0 ? "+" : "")\(holding.profit.comma) (\(String(format: "%.1f", holding.profitRate))%)".ltr)
-                                        .font(.subheadline.weight(.bold))
+                                        .font(.body.weight(.bold))
                                         .foregroundStyle(holding.profit >= 0 ? Color("Berry") : Color("Piggy"))
                                 }
                             } else {
                                 Text("아직 보유하고 있지 않아요")
-                                    .font(.subheadline)
+                                    .font(.body)
                                     .foregroundStyle(.secondary)
                             }
                             HStack {
                                 Text("지갑 잔액")
-                                    .font(.caption)
+                                    .font(.body)
                                     .foregroundStyle(.secondary)
                                 Spacer()
                                 Text("\(investor.balance.comma) \(settings.currencyName)")
-                                    .font(.caption.weight(.semibold))
+                                    .font(.body.weight(.semibold))
                                     .leeoRolling(investor.balance)
                             }
                         }
@@ -293,7 +293,7 @@ struct ProductDetailView: View {
                                     .fontWeight(.bold)
                                     .leeoRolling(product.price * quantity)
                             }
-                            .font(.subheadline)
+                            .font(.body)
 
                             HStack(spacing: 12) {
                                 Button {
@@ -321,7 +321,7 @@ struct ProductDetailView: View {
                         .card()
                     } else {
                         Text("투자하려면 먼저 홈에서 자녀를 등록해 주세요.")
-                            .font(.subheadline)
+                            .font(.body)
                             .foregroundStyle(.secondary)
                             .card()
                     }

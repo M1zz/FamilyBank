@@ -46,21 +46,21 @@ struct RowsWidgetView: View {
             case .accessoryRectangular:
                 VStack(alignment: .leading, spacing: 0) {
                     Text(first.title).font(.headline).lineLimit(first.value.isEmpty ? 2 : 1).widgetAccentable()
-                    Text(first.value.isEmpty ? first.detail : first.value).font(.caption).lineLimit(1)
+                    Text(first.value.isEmpty ? first.detail : first.value).font(.body).lineLimit(1)
                 }
                 .privacySensitive()
                 .accessibilityElement(children: .combine)
             case .systemSmall:
                 VStack(alignment: .leading, spacing: 4) {
                     label
-                    Text(first.title).font(.headline).lineLimit(first.value.isEmpty ? 3 : 2).minimumScaleFactor(0.8)
+                    Text(first.title).font(.headline).lineLimit(first.value.isEmpty ? 2 : 1)
                     if !first.value.isEmpty {
                         Text(first.value)
                             .font(.system(.title2, design: .rounded, weight: .bold))
                             .monospacedDigit().lineLimit(1).minimumScaleFactor(0.5)
                     }
                     Spacer(minLength: 0)
-                    Text(first.detail).font(.caption).foregroundStyle(.secondary).lineLimit(2)
+                    Text(first.detail).font(.body).foregroundStyle(.secondary).lineLimit(2)
                 }
                 .accessibilityElement(children: .combine)
             default:
@@ -69,9 +69,10 @@ struct RowsWidgetView: View {
                     ForEach(rows.prefix(family == .systemLarge ? 7 : 3), id: \.id) { row in
                         HStack(alignment: .firstTextBaseline) {
                             VStack(alignment: .leading, spacing: 0) {
-                                Text(row.title).font(.subheadline.weight(.semibold)).lineLimit(1)
-                                if !row.detail.isEmpty {
-                                    Text(row.detail).font(.caption).foregroundStyle(.secondary).lineLimit(1)
+                                Text(row.title).font(.body.weight(.semibold)).lineLimit(1)
+                                // 중간 칸은 본문 크기 세 줄이면 꽉 찬다. 아이가 셋이면 이자 줄을 뺀다.
+                                if !row.detail.isEmpty, family == .systemLarge || rows.count <= 2 {
+                                    Text(row.detail).font(.body).foregroundStyle(.secondary).lineLimit(1)
                                 }
                             }
                             Spacer(minLength: 8)
@@ -85,14 +86,14 @@ struct RowsWidgetView: View {
             }
         } else {
             Text("등록된 자녀가 없어요")
-                .font(family == .accessoryRectangular ? .caption : .subheadline)
+                .font(.body)
                 .foregroundStyle(.secondary)
         }
     }
 
     private var label: some View {
         Text("지갑 잔액")
-            .font(.caption.weight(.semibold))
+            .font(.body.weight(.semibold))
             .foregroundStyle(tint)
             .lineLimit(1)
             .widgetAccentable()

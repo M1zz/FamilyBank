@@ -87,7 +87,7 @@ struct EducationView: View {
                 String(localized: "저축을 일찍 시작한 사람과 늦게 시작한 사람, 나중에 누가 더 부자가 될까?")
                ],
                activity: String(localized: "아래 '복리 계산기'에서 기간을 4주에서 52주로 늘려 보세요. 그래프가 점점 가팔라지는 걸 함께 관찰!"),
-               keyPoint: String(localized: "일찍, 꾸준히 — 이게 복리의 비밀이에요.")),
+               keyPoint: String(localized: "일찍, 꾸준히. 이게 복리의 비밀이에요.")),
 
         Lesson(step: 7, emoji: "🎈", title: String(localized: "인플레이션"),
                goal: String(localized: "물가가 오르면 돈의 힘이 줄어든다는 것 알기"),
@@ -144,9 +144,9 @@ struct EducationView: View {
                                     .accessibilityHidden(true)
                                 VStack(alignment: .leading, spacing: 2) {
                                     Text("\(lesson.step)단계 · \(lesson.title)")
-                                        .font(.subheadline.weight(.semibold))
+                                        .font(.body.weight(.semibold))
                                     Text(lesson.goal)
-                                        .font(.caption)
+                                        .font(.body)
                                         .foregroundStyle(.secondary)
                                 }
                             }
@@ -189,7 +189,7 @@ struct LessonDetailView: View {
                         .accessibilityHidden(true)
                     VStack(alignment: .leading) {
                         Text("\(lesson.step)단계")
-                            .font(.caption.weight(.bold))
+                            .font(.body.weight(.bold))
                             .foregroundStyle(.tint)
                         Text(lesson.title)
                             .font(.title2.weight(.bold))
@@ -201,7 +201,7 @@ struct LessonDetailView: View {
                 // 학습 목표
                 guideCard(icon: "🎯", title: String(localized: "오늘 배울 것")) {
                     Text(lesson.goal)
-                        .font(.subheadline)
+                        .font(.body)
                 }
 
                 // 설명 스크립트
@@ -221,7 +221,7 @@ struct LessonDetailView: View {
                                     .foregroundStyle(.tint)
                                     .accessibilityHidden(true)
                                 Text(q)
-                                    .font(.subheadline)
+                                    .font(.body)
                             }
                         }
                     }
@@ -230,7 +230,7 @@ struct LessonDetailView: View {
                 // 함께 해보기
                 guideCard(icon: "🙌", title: String(localized: "앱으로 함께 해보기"), tint: Color("Leaf")) {
                     Text(lesson.activity)
-                        .font(.subheadline)
+                        .font(.body)
                         .lineSpacing(4)
                 }
 
@@ -240,7 +240,7 @@ struct LessonDetailView: View {
                         .font(.title3)
                         .accessibilityHidden(true)
                     Text(lesson.keyPoint)
-                        .font(.subheadline.weight(.bold))
+                        .font(.body.weight(.bold))
                 }
                 .frame(maxWidth: .infinity, alignment: .leading)
                 .padding()
@@ -260,7 +260,7 @@ struct LessonDetailView: View {
                 Text(icon)
                     .accessibilityHidden(true)
                 Text(title)
-                    .font(.subheadline.weight(.bold))
+                    .font(.body.weight(.bold))
                     .foregroundStyle(tint)
                     .accessibilityAddTraits(.isHeader)
             }
@@ -298,7 +298,7 @@ struct CompoundCalculatorView: View {
         VStack(alignment: .leading, spacing: 14) {
             VStack(alignment: .leading, spacing: 4) {
                 Text("처음 금액: \(Int(principal).comma) \(settings.currencyName)")
-                    .font(.subheadline.weight(.medium))
+                    .font(.body.weight(.medium))
                     .accessibilityHidden(true)
                 Slider(value: $principal, in: 100...50000, step: 100)
                     .accessibilityLabel(Text("처음 금액"))
@@ -306,7 +306,7 @@ struct CompoundCalculatorView: View {
             }
             VStack(alignment: .leading, spacing: 4) {
                 Text("주간 이자율: \(rate.cleanPercent)%")
-                    .font(.subheadline.weight(.medium))
+                    .font(.body.weight(.medium))
                     .accessibilityHidden(true)
                 Slider(value: $rate, in: 1...20, step: 0.5)
                     .accessibilityLabel(Text("주간 이자율"))
@@ -314,7 +314,7 @@ struct CompoundCalculatorView: View {
             }
             VStack(alignment: .leading, spacing: 4) {
                 Text("기간: \(Int(weeks))주")
-                    .font(.subheadline.weight(.medium))
+                    .font(.body.weight(.medium))
                     .accessibilityHidden(true)
                 Slider(value: $weeks, in: 4...52, step: 1)
                     .accessibilityLabel(Text("기간"))
@@ -344,7 +344,7 @@ struct CompoundCalculatorView: View {
                     .font(.headline)
                     .foregroundStyle(Color("Plum"))
                 Text("이자로만 \((finalAmount - Int(principal)).comma) \(settings.currencyName)을(를) 벌었어요!")
-                    .font(.caption)
+                    .font(.body)
                     .foregroundStyle(.secondary)
             }
         }
@@ -400,11 +400,11 @@ struct InflationSimulatorView: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 14) {
             Text("1,000 \(settings.currencyName)의 '진짜 힘'은 어떻게 변할까요?")
-                .font(.subheadline.weight(.medium))
+                .font(.body.weight(.medium))
 
             VStack(alignment: .leading, spacing: 4) {
                 Text("주간 물가 상승률: \(inflationRate.cleanPercent)%")
-                    .font(.subheadline.weight(.medium))
+                    .font(.body.weight(.medium))
                     .accessibilityHidden(true)
                 Slider(value: $inflationRate, in: 0.5...10, step: 0.5)
                     .accessibilityLabel(Text("주간 물가 상승률"))
@@ -412,7 +412,7 @@ struct InflationSimulatorView: View {
             }
             VStack(alignment: .leading, spacing: 4) {
                 Text("주간 저축 이자율: \(interestRate.cleanPercent)%")
-                    .font(.subheadline.weight(.medium))
+                    .font(.body.weight(.medium))
                     .accessibilityHidden(true)
                 Slider(value: $interestRate, in: 0.5...20, step: 0.5)
                     .accessibilityLabel(Text("주간 저축 이자율"))
@@ -420,7 +420,7 @@ struct InflationSimulatorView: View {
             }
             VStack(alignment: .leading, spacing: 4) {
                 Text("기간: \(Int(weeks))주")
-                    .font(.subheadline.weight(.medium))
+                    .font(.body.weight(.medium))
                     .accessibilityHidden(true)
                 Slider(value: $weeks, in: 4...52, step: 1)
                     .accessibilityLabel(Text("기간"))
@@ -452,20 +452,20 @@ struct InflationSimulatorView: View {
 
             VStack(alignment: .leading, spacing: 4) {
                 Text("\(Int(weeks))주 뒤 살 수 있는 것의 가치")
-                    .font(.caption)
+                    .font(.body)
                     .foregroundStyle(.secondary)
                 AdaptiveStack(alignment: .leading, spacing: 16) {
                     Label("지갑: \(walletFinal.comma)", systemImage: "wallet.pass.fill")
-                        .font(.subheadline.weight(.bold))
+                        .font(.body.weight(.bold))
                         .foregroundStyle(Color("Coin"))
                     Label("저축: \(savedFinal.comma)", systemImage: "building.columns.fill")
-                        .font(.subheadline.weight(.bold))
+                        .font(.body.weight(.bold))
                         .foregroundStyle(Color("Piggy"))
                 }
                 Text(savedFinal > walletFinal
                      ? String(localized: "지갑에 그냥 둔 돈은 힘이 줄었지만, 저축한 돈은 지켜냈어요! 💪")
                      : String(localized: "이자율이 물가 상승률보다 낮으면 저축해도 돈의 힘이 줄어요. 이자율을 올려 보세요!"))
-                    .font(.caption)
+                    .font(.body)
                     .foregroundStyle(.secondary)
             }
         }

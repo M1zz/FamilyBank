@@ -85,7 +85,7 @@ struct ParentDashboardView: View {
                         Text(member.name)
                         Spacer()
                         Text(LocalizedStringKey(member.role.rawValue))
-                            .font(.caption)
+                            .font(.body)
                             .foregroundStyle(.secondary)
                     }
                 }
@@ -123,9 +123,9 @@ struct ParentDashboardView: View {
                         Text(product.emoji)
                         VStack(alignment: .leading, spacing: 2) {
                             Text(product.displayName)
-                                .font(.subheadline)
+                                .font(.body)
                             Text("\(product.price.comma) · \(product.riskLabel)")
-                                .font(.caption)
+                                .font(.body)
                                 .foregroundStyle(.secondary)
                         }
                         Spacer()
@@ -164,9 +164,9 @@ struct ParentDashboardView: View {
                         Text(item.emoji)
                         VStack(alignment: .leading, spacing: 2) {
                             Text(item.name)
-                                .font(.subheadline)
+                                .font(.body)
                             Text("\(item.priceWon.comma)원 → \(settings.coinPrice(forWon: item.priceWon).comma) \(settings.currencyName)")
-                                .font(.caption)
+                                .font(.body)
                                 .foregroundStyle(.secondary)
                         }
                         Spacer()
@@ -214,7 +214,7 @@ struct ParentDashboardView: View {
                         Text("원")
                     }
                     Text("예: 실제 1,000원짜리 물건 = \(settings.coinPrice(forWon: exampleAmount).comma) \(settings.currencyName). 가게 물품의 \(settings.currencyName) 가격이 이 환율로 자동 계산돼요.")
-                        .font(.caption)
+                        .font(.body)
                         .foregroundStyle(.secondary)
                 }
                 HStack {
@@ -248,7 +248,7 @@ struct ParentDashboardView: View {
                         .accessibilityLabel(Text("주간 물가 상승률"))
                         .accessibilityValue(Text(verbatim: "\(settings.weeklyInflationRate.cleanPercent)%"))
                         Text("매주 우리집 물가지수가 이만큼 올라요 (현재 지수 \(Int(settings.priceIndex.rounded()))). 0%로 두면 인플레이션이 없어요. 물가에 맞춰 실제 간식·장난감 가격도 조금씩 올려 주면 아이가 돈의 가치 변화를 몸으로 배워요.")
-                            .font(.caption)
+                            .font(.body)
                             .foregroundStyle(.secondary)
                     }
                 } else {
@@ -559,7 +559,7 @@ struct GiveMoneyView: View {
                             amountText = "\((Int(amountText) ?? 0) + preset)"
                         }
                         .buttonStyle(.bordered)
-                        .font(.caption)
+                        .font(.body)
                     }
                 }
             }
@@ -571,7 +571,7 @@ struct GiveMoneyView: View {
                         ForEach(quickMemos, id: \.self) { q in
                             Button(q) { memo = q }
                                 .buttonStyle(.bordered)
-                                .font(.caption)
+                                .font(.body)
                         }
                     }
                 }
@@ -776,11 +776,11 @@ struct AddStoreItemSheet: View {
                             Text("우리집 가격")
                             Spacer()
                             Text("\(settings.coinPrice(forWon: priceWon).comma) \(settings.currencyName)")
-                                .font(.subheadline.weight(.bold))
+                                .font(.body.weight(.bold))
                                 .foregroundStyle(.tint)
                         }
                         Text("환율 1 \(settings.currencyName) = \(Int(settings.wonPerCoin).comma)원 기준으로 자동 계산돼요.")
-                            .font(.caption)
+                            .font(.body)
                             .foregroundStyle(.secondary)
                     }
                 }
@@ -876,7 +876,7 @@ struct AddProductSheet: View {
                     }
                     .pickerStyle(.segmented)
                     Text(riskDescription)
-                        .font(.caption)
+                        .font(.body)
                         .foregroundStyle(.secondary)
                 }
             }

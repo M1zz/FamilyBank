@@ -224,7 +224,7 @@ struct ActionGridView: View {
                 .font(.headline)
                 .foregroundStyle(.primary)
             Text(subtitle)
-                .font(.caption)
+                .font(.body)
                 .foregroundStyle(.secondary)
         }
         .frame(maxWidth: .infinity, alignment: .leading)

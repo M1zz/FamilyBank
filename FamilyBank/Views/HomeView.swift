@@ -84,7 +84,7 @@ struct MemberCard: View {
                 Spacer()
                 VStack(alignment: .trailing, spacing: 2) {
                     Text("총자산")
-                        .font(.caption2)
+                        .font(.body)
                         .foregroundStyle(.secondary)
                     MoneyText(amount: member.totalAssets, currencyName: settings.currencyName, font: .title3)
                 }
@@ -103,10 +103,10 @@ struct MemberCard: View {
     private func assetChip(_ label: String, _ amount: Int, _ color: Color) -> some View {
         VStack(spacing: 2) {
             Text(label)
-                .font(.caption2)
+                .font(.body)
                 .foregroundStyle(.secondary)
             Text(amount.comma)
-                .font(.footnote.weight(.bold))
+                .font(.body.weight(.bold))
                 .leeoRolling(amount)
                 .foregroundStyle(color)
         }

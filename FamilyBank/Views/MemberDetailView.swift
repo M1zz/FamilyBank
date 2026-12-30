@@ -35,7 +35,7 @@ struct MemberDetailView: View {
                         .accessibilityHidden(true)
                     MoneyText(amount: member.totalAssets, currencyName: settings.currencyName, font: .largeTitle)
                     Text("총자산 · 실제 돈으로 약 \(settings.wonValue(ofCoins: member.totalAssets).comma)원")
-                        .font(.caption)
+                        .font(.body)
                         .foregroundStyle(.secondary)
 
                     AdaptiveStack(spacing: 12) {
@@ -103,18 +103,18 @@ struct MemberDetailView: View {
                                     .accessibilityHidden(true)
                                 VStack(alignment: .leading, spacing: 2) {
                                     Text(holding.product?.displayName ?? String(localized: "상품"))
-                                        .font(.subheadline.weight(.medium))
+                                        .font(.body.weight(.medium))
                                     Text("\(holding.quantity)주 · 평균 \(holding.avgPrice.comma)")
-                                        .font(.caption)
+                                        .font(.body)
                                         .foregroundStyle(.secondary)
                                 }
                                 Spacer()
                                 VStack(alignment: .trailing, spacing: 2) {
                                     Text(holding.currentValue.comma)
-                                        .font(.subheadline.weight(.bold))
+                                        .font(.body.weight(.bold))
                                         .monospacedDigit()
                                     Text(verbatim: "\(holding.profit >= 0 ? "+" : "")\(holding.profit.comma) (\(String(format: "%.1f", holding.profitRate))%)".ltr)
-                                        .font(.caption.weight(.semibold))
+                                        .font(.body.weight(.semibold))
                                         .foregroundStyle(holding.profit >= 0 ? Color("Berry") : Color("Piggy"))
                                 }
                             }
@@ -132,7 +132,7 @@ struct MemberDetailView: View {
                         .accessibilityAddTraits(.isHeader)
                     if recentTransactions.isEmpty {
                         Text("아직 거래가 없어요")
-                            .font(.subheadline)
+                            .font(.body)
                             .foregroundStyle(.secondary)
                             .frame(maxWidth: .infinity, alignment: .center)
                             .padding(.vertical, 20)
@@ -171,7 +171,7 @@ struct MemberDetailView: View {
                 .font(.title3)
                 .accessibilityHidden(true)
             Text(title)
-                .font(.subheadline.weight(.semibold))
+                .font(.body.weight(.semibold))
                 .lineLimit(1)
                 .minimumScaleFactor(0.7)
         }
@@ -182,10 +182,10 @@ struct MemberDetailView: View {
     private func summaryBox(_ label: String, _ amount: Int) -> some View {
         VStack(spacing: 4) {
             Text(label)
-                .font(.caption)
+                .font(.body)
                 .foregroundStyle(.secondary)
             Text(amount.comma)
-                .font(.subheadline.weight(.bold))
+                .font(.body.weight(.bold))
                 .leeoRolling(amount)
         }
         .frame(maxWidth: .infinity)

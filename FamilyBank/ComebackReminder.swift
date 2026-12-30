@@ -97,7 +97,7 @@ struct ComebackReminderRows: View {
             Button("알림이 꺼져 있어요. 설정에서 켜 주세요.") {
                 if let url = URL(string: UIApplication.openSettingsURLString) { UIApplication.shared.open(url) }
             }
-            .font(.footnote)
+            .font(.body)
         }
     }
 
@@ -118,7 +118,7 @@ struct ComebackReminderRows: View {
                     ComebackReminder.refresh()
                 } label: {
                     Text(symbols[day - 1])
-                        .font(.subheadline.weight(.semibold))
+                        .font(.body.weight(.semibold))
                         .frame(maxWidth: .infinity, minHeight: 36)
                         .background(isOn ? AnyShapeStyle(.tint) : AnyShapeStyle(Color.secondary.opacity(0.15)),
                                     in: Capsule())

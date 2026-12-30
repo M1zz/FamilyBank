@@ -53,7 +53,7 @@ struct StoreListView: View {
             Section("가격표 🏷️") {
                 if activeItems.isEmpty {
                     Text("아직 등록된 물품이 없어요.\n부모 모드에서 우리집 물품을 등록해 보세요!")
-                        .font(.subheadline)
+                        .font(.body)
                         .foregroundStyle(.secondary)
                 } else {
                     ForEach(activeItems) { item in
@@ -63,15 +63,15 @@ struct StoreListView: View {
                                 .accessibilityHidden(true)
                             VStack(alignment: .leading, spacing: 2) {
                                 Text(item.name)
-                                    .font(.subheadline.weight(.medium))
+                                    .font(.body.weight(.medium))
                                 Text("실제 가격 \(item.priceWon.comma)원")
-                                    .font(.caption)
+                                    .font(.body)
                                     .foregroundStyle(.secondary)
                             }
                             Spacer()
                             VStack(alignment: .trailing, spacing: 4) {
                                 Text("\(settings.coinPrice(forWon: item.priceWon).comma) \(settings.currencyName)")
-                                    .font(.subheadline.weight(.bold))
+                                    .font(.body.weight(.bold))
                                     .monospacedDigit()
                                 if payer != nil {
                                     Button("사기") { buyTarget = item }

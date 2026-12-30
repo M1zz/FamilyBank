@@ -56,7 +56,7 @@ struct InviteCardView: View {
                         .font(.title3.weight(.bold))
                         .multilineTextAlignment(.center)
                     Text("화폐 '\(settings.currencyName)' · 주간 이자 \(settings.weeklyInterestRate.cleanPercent)%")
-                        .font(.subheadline)
+                        .font(.body)
                         .foregroundStyle(.secondary)
                 }
                 .frame(maxWidth: .infinity)
@@ -82,7 +82,7 @@ struct InviteCardView: View {
                             .accessibilityLabel(Text("QR 코드"))
                     }
                     Text("자녀 기기의 카메라로 스캔하면 초대장이 보여요")
-                        .font(.caption)
+                        .font(.body)
                         .foregroundStyle(.secondary)
                 }
 
@@ -97,7 +97,7 @@ struct InviteCardView: View {
                 .foregroundStyle(Color("OnFill"))
 
                 Text("💡 메시지, 카카오톡 등으로 초대장을 보낼 수 있어요.\n같은 iCloud 계정으로 로그인한 기기라면 데이터가 자동으로 함께 보여요.")
-                    .font(.caption)
+                    .font(.body)
                     .foregroundStyle(.secondary)
                     .multilineTextAlignment(.center)
             }
