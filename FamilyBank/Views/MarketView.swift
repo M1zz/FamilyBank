@@ -51,6 +51,7 @@ struct MarketView: View {
                                       String(localized: "저축통장에 매주 복리"),
                                       Color("Piggy"))
                     }
+                    .leeoStagger(0)   // 컷의 호흡: 핵심 지표 → 물가 추이 → 통화량 → 가게
 
                     // 물가 추이
                     if settings.priceIndexHistory.count >= 2 {
@@ -80,6 +81,7 @@ struct MarketView: View {
                                 .foregroundStyle(.secondary)
                         }
                         .card()
+                        .leeoStagger(1)
                     }
 
                     // 통화량
@@ -101,6 +103,7 @@ struct MarketView: View {
                         }
                     }
                     .card()
+                    .leeoStagger(2)
 
                     // 우리집 가게
                     NavigationLink {
@@ -131,6 +134,7 @@ struct MarketView: View {
                     }
                     .buttonStyle(.plain)
                     .accessibilityInputLabels([Text("우리집 가게")])
+                    .leeoStagger(3)
 
                     // 투자 시세
                     if embedInvest {

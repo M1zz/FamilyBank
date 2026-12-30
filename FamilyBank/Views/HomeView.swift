@@ -16,6 +16,8 @@ struct HomeView: View {
     private var children: [FamilyMember] { members.filter { $0.isChild } }
     private var parents: [FamilyMember] { members.filter { !$0.isChild } }
     @State private var demoOpensChild = ScreenshotDemo.opensChild
+    /// 다가가기: 누른 카드가 그대로 그 사람의 화면이 된다.
+    @Namespace private var camera
 
     var body: some View {
         NavigationStack {
@@ -26,8 +28,10 @@ struct HomeView: View {
                         ForEach(children) { member in
                             NavigationLink {
                                 MemberDetailView(member: member, settings: settings)
+                                    .leeoPushIn(id: member.persistentModelID, in: camera)
                             } label: {
                                 MemberCard(member: member, settings: settings)
+                                    .leeoPushInSource(id: member.persistentModelID, in: camera)
                             }
                             .buttonStyle(.plain)
                             .accessibilityInputLabels([member.name])
@@ -39,8 +43,10 @@ struct HomeView: View {
                         ForEach(parents) { member in
                             NavigationLink {
                                 MemberDetailView(member: member, settings: settings)
+                                    .leeoPushIn(id: member.persistentModelID, in: camera)
                             } label: {
                                 MemberCard(member: member, settings: settings)
+                                    .leeoPushInSource(id: member.persistentModelID, in: camera)
                             }
                             .buttonStyle(.plain)
                             .accessibilityInputLabels([member.name])
