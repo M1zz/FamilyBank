@@ -6,6 +6,7 @@
 //
 
 import SwiftUI
+import LeeoKit
 import SwiftData
 import LocalAuthentication
 
@@ -160,6 +161,8 @@ struct ActionGridView: View {
             }
             .padding()
         }
+        // 피사계 심도: 시트가 뜬 동안 액션 격자가 뒤로 물러난다(선택 창에는 걸지 않는다).
+        .leeoDepth(paywallFeature != nil || showBarcodeList || showAddItem || showAddMember || inviteTarget != nil)
         .background(Color(.systemGroupedBackground))
         .navigationTitle("⚡️ 액션")
         .navigationBarTitleDisplayMode(.inline)

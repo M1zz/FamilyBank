@@ -6,6 +6,7 @@
 //
 
 import SwiftUI
+import LeeoKit
 import SwiftData
 
 /// 부모 모드의 아이 한 줄. 자동 용돈이 켜져 있으면 요일과 금액을 보인다.
@@ -100,6 +101,8 @@ struct GoalRows: View {
             VStack(alignment: .leading, spacing: 8) {
                 ProgressView(value: progress)
                     .tint(Color("Piggy"))
+                    // 슬로 모션: 목표에 닿는 마지막 한 칸만 느리게 찬다.
+                    .animation(progress >= 1 ? .leeoSlowFinish : .default, value: progress)
                     .accessibilityHidden(true)
                 Text(progress >= 1
                      ? String(localized: "목표를 다 모았어요! 🎉")
