@@ -6,6 +6,7 @@
 //
 
 import SwiftUI
+import LeeoKit
 import SwiftData
 
 struct MemberDetailView: View {
@@ -185,7 +186,7 @@ struct MemberDetailView: View {
                 .foregroundStyle(.secondary)
             Text(amount.comma)
                 .font(.subheadline.weight(.bold))
-                .monospacedDigit()
+                .leeoRolling(amount)
         }
         .frame(maxWidth: .infinity)
         .padding(.vertical, 10)

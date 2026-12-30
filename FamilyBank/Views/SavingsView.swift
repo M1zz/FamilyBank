@@ -6,6 +6,7 @@
 //
 
 import SwiftUI
+import LeeoKit
 import SwiftData
 import Charts
 
@@ -60,6 +61,7 @@ struct SavingsView: View {
                         Spacer()
                         Text("\(member.balance.comma) \(settings.currencyName)")
                             .foregroundStyle(.secondary)
+                            .leeoRolling(member.balance)
                     }
                 }
 

@@ -537,6 +537,7 @@ struct GiveMoneyView: View {
                             Spacer()
                             Text("\(target.balance.comma) \(settings.currencyName)")
                                 .foregroundStyle(.secondary)
+                                .leeoRolling(target.balance)
                         }
                     }
                 }

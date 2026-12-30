@@ -6,6 +6,7 @@
 //
 
 import SwiftUI
+import LeeoKit
 import SwiftData
 
 // MARK: - 가게 목록 (payer가 있으면 구매 가능, 없으면 구경만)
@@ -44,6 +45,7 @@ struct StoreListView: View {
                         Spacer()
                         Text("\(payer.balance.comma) \(settings.currencyName)")
                             .foregroundStyle(.secondary)
+                            .leeoRolling(payer.balance)
                     }
                 }
             }

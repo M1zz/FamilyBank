@@ -6,6 +6,7 @@
 //
 
 import SwiftUI
+import LeeoKit
 import SwiftData
 import Charts
 
@@ -277,6 +278,7 @@ struct ProductDetailView: View {
                                 Spacer()
                                 Text("\(investor.balance.comma) \(settings.currencyName)")
                                     .font(.caption.weight(.semibold))
+                                    .leeoRolling(investor.balance)
                             }
                         }
                         .card()
@@ -289,7 +291,7 @@ struct ProductDetailView: View {
                                 Spacer()
                                 Text("\((product.price * quantity).comma) \(settings.currencyName)")
                                     .fontWeight(.bold)
-                                    .monospacedDigit()
+                                    .leeoRolling(product.price * quantity)
                             }
                             .font(.subheadline)
 
