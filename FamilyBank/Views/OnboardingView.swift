@@ -18,6 +18,7 @@ struct OnboardingView: View {
     @State private var pinConfirm = ""
     @State private var draftMembers: [DraftMember] = []
     @State private var errorMessage: String?
+    @State private var failures = 0
 
     struct DraftMember: Identifiable {
         let id = UUID()
@@ -116,6 +117,7 @@ struct OnboardingView: View {
                     .onChange(of: pinConfirm) { _, v in pinConfirm = String(v.asciiDigits.prefix(4)) }
             }
             .card()
+            .leeoShake(trigger: failures)
 
             if let errorMessage {
                 Text(errorMessage)
@@ -130,11 +132,11 @@ struct OnboardingView: View {
                     .controlSize(.large)
                 Button {
                     guard pin.count == 4 else {
-                        errorMessage = String(localized: "PIN은 숫자 4자리여야 해요.")
+                        fail(String(localized: "PIN은 숫자 4자리여야 해요."))
                         return
                     }
                     guard pin == pinConfirm else {
-                        errorMessage = String(localized: "두 번 입력한 PIN이 서로 달라요.")
+                        fail(String(localized: "두 번 입력한 PIN이 서로 달라요."))
                         return
                     }
                     errorMessage = nil
@@ -204,23 +206,30 @@ struct OnboardingView: View {
                 .buttonStyle(.borderedProminent)
                 .foregroundStyle(Color("OnFill"))
                 .controlSize(.large)
+                .leeoShake(trigger: failures)
             }
         }
     }
 
+    /// 틀린 입력: 빨간 안내 글을 띄우고 입력 칸(마지막 단계는 누른 단추)을 살짝 흔든다.
+    private func fail(_ message: String) {
+        errorMessage = message
+        failures += 1
+    }
+
     private func finishSetup() {
         guard draftMembers.contains(where: { $0.role == .parent }) else {
-            errorMessage = String(localized: "부모를 한 명 이상 등록해 주세요.")
+            fail(String(localized: "부모를 한 명 이상 등록해 주세요."))
             return
         }
         guard draftMembers.contains(where: { $0.role == .child }) else {
-            errorMessage = String(localized: "자녀를 한 명 이상 등록해 주세요.")
+            fail(String(localized: "자녀를 한 명 이상 등록해 주세요."))
             return
         }
         // 무료로는 자녀 2명까지. 처음 설정은 부모 모드 밖이라 페이월을 띄우지 않고 알리기만 한다.
         let childCount = draftMembers.filter { $0.role == .child }.count
         guard PurchaseManager.shared.allows(.moreChildren) || childCount <= ProEntitlement.freeChildLimit else {
-            errorMessage = String(localized: "무료로는 자녀 \(ProEntitlement.freeChildLimit)명까지 시작해요. 다른 자녀는 시작한 뒤 부모 모드에서 Plus로 더할 수 있어요.")
+            fail(String(localized: "무료로는 자녀 \(ProEntitlement.freeChildLimit)명까지 시작해요. 다른 자녀는 시작한 뒤 부모 모드에서 Plus로 더할 수 있어요."))
             return
         }
 

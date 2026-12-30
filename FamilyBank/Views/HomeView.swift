@@ -6,6 +6,7 @@
 //
 
 import SwiftUI
+import LeeoKit
 import SwiftData
 
 struct HomeView: View {
@@ -106,7 +107,7 @@ struct MemberCard: View {
                 .foregroundStyle(.secondary)
             Text(amount.comma)
                 .font(.footnote.weight(.bold))
-                .monospacedDigit()
+                .leeoRolling(amount)
                 .foregroundStyle(color)
         }
         .frame(maxWidth: .infinity)

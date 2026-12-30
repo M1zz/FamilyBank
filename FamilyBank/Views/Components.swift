@@ -6,6 +6,7 @@
 //
 
 import SwiftUI
+import LeeoKit
 import UIKit
 import Charts
 
@@ -164,7 +165,7 @@ struct MoneyText: View {
         HStack(alignment: .firstTextBaseline, spacing: 4) {
             Text(amount.comma)
                 .font(font.weight(.bold))
-                .monospacedDigit()
+                .leeoRolling(amount)
             Text(currencyName)
                 .font(.subheadline)
                 .foregroundStyle(.secondary)
@@ -257,8 +258,7 @@ struct PINEntryView: View {
     let onSuccess: () -> Void
 
     @State private var input = ""
-    @State private var shake = false
-    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+    @State private var failures = 0
 
     var body: some View {
         VStack(spacing: 24) {
@@ -279,7 +279,7 @@ struct PINEntryView: View {
                         .frame(width: 16, height: 16)
                 }
             }
-            .offset(x: shake ? -8 : 0)
+            .leeoShake(trigger: failures)
             .accessibilityElement()
             .accessibilityLabel(Text("입력한 숫자"))
             .accessibilityValue(Text(verbatim: "\(input.count)/4"))
@@ -333,11 +333,8 @@ struct PINEntryView: View {
             } else {
                 // 흔들림은 눈으로만 알 수 있으니 VoiceOver 에는 말로 알린다
                 AccessibilityNotification.Announcement(String(localized: "PIN이 맞지 않아요. 다시 입력해 주세요.")).post()
-                if !reduceMotion {
-                    withAnimation(.spring(duration: 0.15)) { shake = true }
-                }
+                failures += 1
                 DispatchQueue.main.asyncAfter(deadline: .now() + 0.2) {
-                    withAnimation { shake = false }
                     input = ""
                 }
             }

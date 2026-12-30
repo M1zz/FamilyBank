@@ -6,6 +6,7 @@
 //
 
 import SwiftUI
+import LeeoKit
 import SwiftData
 import UIKit
 import AVFoundation
@@ -180,6 +181,7 @@ struct ScanPayView: View {
                     Spacer()
                     Text("내 지갑: \(payer.balance.comma) \(settings.currencyName)")
                         .font(.subheadline.weight(.bold))
+                        .leeoRolling(payer.balance)
                         .foregroundStyle(.white)
                         .padding(.horizontal, 16)
                         .padding(.vertical, 10)
