@@ -7,7 +7,9 @@ App Store 의 "이 버전의 새로운 기능" 에 그대로 올라가는 글이
 
 ### 앱스토어 (한국어)
 
-작던 글자를 키워 더 읽기 편해졌어요
+첫 이자 카드가 더 읽기 편해졌어요
+가게 물품을 무료로 몇 개까지 올리는지 알려 드려요
+앱과 위젯의 글자가 더 커졌어요
 
 ### App Store (Arabic)
 
@@ -15,11 +17,15 @@ App Store 의 "이 버전의 새로운 기능" 에 그대로 올라가는 글이
 
 ### App Store (en)
 
-Small text is now larger, easier to read
+The first interest card is easier to read
+See how many shop items you get for free
+Larger text in the app and widgets
 
 ### App Store (en-GB)
 
-Small text is now larger, easier to read
+The first interest card is easier to read
+See how many shop items you get for free
+Larger text in the app and widgets
 
 ### App Store (zh-Hans)
 
